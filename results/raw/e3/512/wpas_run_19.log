@@ -1,0 +1,20 @@
+Usage: scripts/lab.sh <subcommand> [args...]
+
+Subcommands:
+  up                     Load mac80211_hwsim radios=3, setup netns 'sta', assign IPs
+  down                   Stop all processes, remove netns 'sta', unload mac80211_hwsim
+  run-once [<exp_name>]  Run single WPA3-SAE handshake + ping with full capture & logs
+  capture [file|start|stop]
+                         Capture traffic on hwsim0 monitor interface
+
+Environment Variables:
+  FLAVOR                 stock | pqc (default: pqc)
+  SSID                   SSID for handshake (default: pq-sae-test)
+  PASSWORD               Password for SAE (default: secretpassword123)
+  SAE_PWE                SAE PWE derivation (default: 2)
+  SAE_PQC                PQC enable flag for pqc flavor (default: 1)
+  SAE_PQC_LEVEL          PQC security level (default: 768)
+
+Binaries used (FLAVOR=pqc):
+  hostapd        : /home/akr/Dev/pq-sae/build/pqc/hostapd
+  wpa_supplicant : /home/akr/Dev/pq-sae/build/pqc/wpa_supplicant

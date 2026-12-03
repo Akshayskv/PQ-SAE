@@ -1,0 +1,150 @@
+[15661.532644] wlo1: disconnect from AP c0:c7:0a:91:b3:50 for new auth to c8:a6:08:98:8f:70
+[15661.575396] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[15661.740846] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[15661.744146] wlo1: authenticated
+[15661.745291] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[15661.753516] wlo1: RX ReassocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=2)
+[15661.758369] wlo1: associated
+[15661.991885] wlo1: Limiting TX power to 36 (36 - 0) dBm as advertised by c8:a6:08:98:8f:70
+[15772.829533] wlo1: disconnect from AP c8:a6:08:98:8f:70 for new auth to c0:c7:0a:91:b3:50
+[15772.872051] wlo1: authenticate with c0:c7:0a:91:b3:50 (local address=4c:23:38:32:d1:87)
+[15772.880229] wlo1: send auth to c0:c7:0a:91:b3:50 (try 1/3)
+[15772.883464] wlo1: authenticated
+[15772.885451] wlo1: associate with c0:c7:0a:91:b3:50 (try 1/3)
+[15772.893625] wlo1: RX ReassocResp from c0:c7:0a:91:b3:50 (capab=0x1511 status=0 aid=3)
+[15772.901531] wlo1: associated
+[15772.988627] wlo1: Limiting TX power to 30 (30 - 0) dBm as advertised by c0:c7:0a:91:b3:50
+[17523.731147] wlo1: disconnect from AP c0:c7:0a:91:b3:50 for new auth to c8:a6:08:98:8f:70
+[17523.782321] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[17523.791241] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[17523.795138] wlo1: authenticated
+[17523.795439] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[17523.804928] wlo1: RX ReassocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=5)
+[17523.811510] wlo1: associated
+[17523.868679] wlo1: Limiting TX power to 36 (36 - 0) dBm as advertised by c8:a6:08:98:8f:70
+[17569.082516] wlo1: deauthenticating from c8:a6:08:98:8f:70 by local choice (Reason: 3=DEAUTH_LEAVING)
+[17574.127443] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[17574.135634] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[17574.138904] wlo1: authenticated
+[17574.140093] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[17574.148026] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=5)
+[17574.156854] wlo1: associated
+[17574.216669] wlo1: deauthenticated from c8:a6:08:98:8f:70 (Reason: 23=IEEE8021X_FAILED)
+[17587.330522] wlo1: authenticate with c0:c7:0a:91:b3:50 (local address=4c:23:38:32:d1:87)
+[17587.337972] wlo1: send auth to c0:c7:0a:91:b3:50 (try 1/3)
+[17587.369433] wlo1: authenticated
+[17587.370583] wlo1: associate with c0:c7:0a:91:b3:50 (try 1/3)
+[17587.379473] wlo1: RX AssocResp from c0:c7:0a:91:b3:50 (capab=0x1511 status=0 aid=3)
+[17587.390312] wlo1: associated
+[17587.446254] wlo1: Limiting TX power to 30 (30 - 0) dBm as advertised by c0:c7:0a:91:b3:50
+[17587.604876] wlo1: deauthenticated from c0:c7:0a:91:b3:50 (Reason: 23=IEEE8021X_FAILED)
+[17601.616710] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[17601.625286] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[17601.628623] wlo1: authenticated
+[17601.628969] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[17601.637478] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=5)
+[17601.647984] wlo1: associated
+[17601.689492] wlo1: deauthenticated from c8:a6:08:98:8f:70 (Reason: 23=IEEE8021X_FAILED)
+[17626.592771] wlo1: authenticate with c0:c7:0a:91:b3:50 (local address=4c:23:38:32:d1:87)
+[17626.600652] wlo1: send auth to c0:c7:0a:91:b3:50 (try 1/3)
+[17626.604066] wlo1: authenticated
+[17626.604796] wlo1: associate with c0:c7:0a:91:b3:50 (try 1/3)
+[17626.612885] wlo1: RX AssocResp from c0:c7:0a:91:b3:50 (capab=0x1511 status=0 aid=3)
+[17626.622035] wlo1: associated
+[17626.665461] wlo1: Limiting TX power to 30 (30 - 0) dBm as advertised by c0:c7:0a:91:b3:50
+[17628.659220] wlo1: deauthenticated from c0:c7:0a:91:b3:50 (Reason: 23=IEEE8021X_FAILED)
+[22876.424312] wlo1: authenticate with c0:c7:0a:91:b3:50 (local address=4c:23:38:32:d1:87)
+[22876.431791] wlo1: send auth to c0:c7:0a:91:b3:50 (try 1/3)
+[22876.435073] wlo1: authenticated
+[22876.435823] wlo1: associate with c0:c7:0a:91:b3:50 (try 1/3)
+[22876.443533] wlo1: RX AssocResp from c0:c7:0a:91:b3:50 (capab=0x1511 status=0 aid=3)
+[22876.451404] wlo1: associated
+[22876.495437] wlo1: Limiting TX power to 30 (30 - 0) dBm as advertised by c0:c7:0a:91:b3:50
+[22913.218806] wlo1: disconnect from AP c0:c7:0a:91:b3:50 for new auth to c8:a6:08:98:8f:70
+[22913.270409] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[22913.278908] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[22913.282778] wlo1: authenticated
+[22913.283625] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[22913.291448] wlo1: RX ReassocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=1)
+[22913.298282] wlo1: associated
+[22913.406175] wlo1: Limiting TX power to 36 (36 - 0) dBm as advertised by c8:a6:08:98:8f:70
+[23219.139151] wlo1: disconnect from AP c8:a6:08:98:8f:70 for new auth to c0:c7:0a:91:b3:50
+[23219.187052] wlo1: authenticate with c0:c7:0a:91:b3:50 (local address=4c:23:38:32:d1:87)
+[23219.194695] wlo1: send auth to c0:c7:0a:91:b3:50 (try 1/3)
+[23219.198392] wlo1: authenticated
+[23219.198880] wlo1: associate with c0:c7:0a:91:b3:50 (try 1/3)
+[23219.206892] wlo1: RX ReassocResp from c0:c7:0a:91:b3:50 (capab=0x1511 status=0 aid=3)
+[23219.211077] wlo1: associated
+[23219.233821] wlo1: Limiting TX power to 30 (30 - 0) dBm as advertised by c0:c7:0a:91:b3:50
+[23283.022672] wlo1: disconnect from AP c0:c7:0a:91:b3:50 for new auth to c8:a6:08:98:8f:70
+[23283.069278] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[23283.077781] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[23283.081126] wlo1: authenticated
+[23283.083236] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[23283.092096] wlo1: RX ReassocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=1)
+[23283.096846] wlo1: associated
+[23283.180062] wlo1: Limiting TX power to 36 (36 - 0) dBm as advertised by c8:a6:08:98:8f:70
+[24198.753507] wlo1: disconnect from AP c8:a6:08:98:8f:70 for new auth to c0:c7:0a:91:b3:50
+[24198.811137] wlo1: authenticate with c0:c7:0a:91:b3:50 (local address=4c:23:38:32:d1:87)
+[24198.820255] wlo1: send auth to c0:c7:0a:91:b3:50 (try 1/3)
+[24198.823896] wlo1: authenticated
+[24198.824182] wlo1: associate with c0:c7:0a:91:b3:50 (try 1/3)
+[24198.833457] wlo1: RX ReassocResp from c0:c7:0a:91:b3:50 (capab=0x1511 status=0 aid=3)
+[24198.840776] wlo1: associated
+[24198.902264] wlo1: deauthenticated from c0:c7:0a:91:b3:50 (Reason: 23=IEEE8021X_FAILED)
+[24211.085546] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[24211.093929] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[24211.128654] wlo1: authenticated
+[24211.130934] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[24211.140698] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=1)
+[24211.151318] wlo1: associated
+[24211.151444] wlo1: Limiting TX power to 36 (36 - 0) dBm as advertised by c8:a6:08:98:8f:70
+[24211.361867] wlo1: deauthenticated from c8:a6:08:98:8f:70 (Reason: 23=IEEE8021X_FAILED)
+[24219.347430] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[24219.355652] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[24219.361141] wlo1: authenticated
+[24219.362646] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[24219.372938] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=1)
+[24219.386150] wlo1: associated
+[24219.444208] wlo1: Limiting TX power to 36 (36 - 0) dBm as advertised by c8:a6:08:98:8f:70
+[24219.527939] wlo1: deauthenticated from c8:a6:08:98:8f:70 (Reason: 23=IEEE8021X_FAILED)
+[24232.719251] wlo1: authenticate with c0:c7:0a:91:b3:50 (local address=4c:23:38:32:d1:87)
+[24232.727126] wlo1: send auth to c0:c7:0a:91:b3:50 (try 1/3)
+[24232.730499] wlo1: authenticated
+[24232.731864] wlo1: associate with c0:c7:0a:91:b3:50 (try 1/3)
+[24232.740000] wlo1: RX AssocResp from c0:c7:0a:91:b3:50 (capab=0x1511 status=0 aid=3)
+[24232.749175] wlo1: associated
+[24232.805792] wlo1: Limiting TX power to 30 (30 - 0) dBm as advertised by c0:c7:0a:91:b3:50
+[24232.812436] wlo1: deauthenticated from c0:c7:0a:91:b3:50 (Reason: 23=IEEE8021X_FAILED)
+[24246.763345] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[24246.772231] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[24246.775798] wlo1: authenticated
+[24246.776154] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[24246.784862] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=1)
+[24246.793281] wlo1: associated
+[24246.831810] wlo1: deauthenticated from c8:a6:08:98:8f:70 (Reason: 23=IEEE8021X_FAILED)
+[24271.767060] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[24271.776001] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[24271.779327] wlo1: authenticated
+[24271.780875] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[24271.789061] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=1)
+[24271.799001] wlo1: associated
+[24271.834916] wlo1: deauthenticated from c8:a6:08:98:8f:70 (Reason: 23=IEEE8021X_FAILED)
+[27241.639915] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[27241.648080] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[27241.652876] wlo1: authenticated
+[27241.653208] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[27241.661838] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=4)
+[27241.671320] wlo1: associated
+[27241.747335] wlo1: Limiting TX power to 36 (36 - 0) dBm as advertised by c8:a6:08:98:8f:70
+[27314.587054] hwsim0: entered promiscuous mode
+[27315.348453] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27315.348459] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27315.499024] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27315.499032] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27316.040989] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27316.040997] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27317.082290] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27317.082298] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27319.087776] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27319.663285] hwsim0: left promiscuous mode

@@ -1,0 +1,5 @@
+tx_side=ap
+payload_len=200
+frame_len=230
+delivered=yes
+error=none

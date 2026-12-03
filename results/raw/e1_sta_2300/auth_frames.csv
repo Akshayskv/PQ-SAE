@@ -1,0 +1,4 @@
+frame_number,timestamp,direction,auth_seq,status_code,frame_length
+10,1791827443.290507000,STA->AP,1,0,2330
+32,1791827445.326545000,STA->AP,1,0,2330
+54,1791827447.374665000,STA->AP,1,0,2330

@@ -1,0 +1,644 @@
+1791916143.545597: random: Trying to read entropy from /dev/random
+1791916143.545639: Configuration file: /home/akr/Dev/pq-sae/results/raw/e3_512_run17/hostapd.conf
+1791916143.545902: ctrl_interface_group=0
+1791916143.545938: nl80211: Kernel version: Linux 7.2.8-arch1-2 (#1 SMP PREEMPT_DYNAMIC Thu, 01 Oct 2026 17:24:20 +0000; x86_64)
+1791916143.546416: nl80211: Maximum supported attribute ID: 366
+1791916143.546461: nl80211: Initialize interface wlan0 (driver: mac80211_hwsim)
+1791916143.546516: nl80211: wlan0 wdev_id=0x100000001
+1791916143.546800: nl80211: TDLS supported
+1791916143.546807: nl80211: TDLS external setup
+1791916143.546811: nl80211: Supported cipher 00-0f-ac:1
+1791916143.546815: nl80211: Supported cipher 00-0f-ac:5
+1791916143.546817: nl80211: Supported cipher 00-0f-ac:2
+1791916143.546820: nl80211: Supported cipher 00-0f-ac:4
+1791916143.546822: nl80211: Supported cipher 00-0f-ac:10
+1791916143.546825: nl80211: Supported cipher 00-0f-ac:8
+1791916143.546827: nl80211: Supported cipher 00-0f-ac:9
+1791916143.546830: nl80211: Supported cipher 00-0f-ac:6
+1791916143.546832: nl80211: Supported cipher 00-0f-ac:13
+1791916143.546835: nl80211: Supported cipher 00-0f-ac:11
+1791916143.546838: nl80211: Supported cipher 00-0f-ac:12
+1791916143.546871: nl80211: Using driver-based off-channel TX
+1791916143.546879: nl80211: Driver-advertised extended capabilities (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1791916143.546883: nl80211: Driver-advertised extended capabilities mask (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1791916143.546886: nl80211: Supported vendor command: vendor_id=0x1374 subcmd=1
+1791916143.546889: nl80211: Supported vendor event: vendor_id=0x1374 subcmd=1
+1791916143.546893: mbssid: max interfaces 8, max profile periodicity 3
+1791916143.546901: nl80211: Use separate P2P group interface (driver advertised support)
+1791916143.546904: nl80211: use P2P_DEVICE support
+1791916143.546906: nl80211: key_mgmt=0x1f37ff2f enc=0xfef auth=0x7 flags=0xe5000d31fb5bfbe0 flags2=0xe0f008503 rrm_flags=0x10 probe_resp_offloads=0x0 max_stations=0 max_remain_on_chan=5000 max_scan_ssids=4
+1791916143.546910: nl80211: interface wlan0 in phy phy1
+1791916143.546929: nl80211: Set mode ifindex 8 iftype 3 (AP)
+1791916143.558887: nl80211: Setup AP(wlan0) - device_ap_sme=0
+1791916143.558923: nl80211: Subscribe to mgmt frames with AP handle 0x562e861a8300
+1791916143.558931: nl80211: Register frame type=0xb0 (WLAN_FC_STYPE_AUTH) nl_handle=0x562e861a8300 match= multicast=0
+1791916143.558963: nl80211: Register frame type=0x0 (WLAN_FC_STYPE_ASSOC_REQ) nl_handle=0x562e861a8300 match= multicast=0
+1791916143.558988: nl80211: Register frame type=0x20 (WLAN_FC_STYPE_REASSOC_REQ) nl_handle=0x562e861a8300 match= multicast=0
+1791916143.559011: nl80211: Register frame type=0xa0 (WLAN_FC_STYPE_DISASSOC) nl_handle=0x562e861a8300 match= multicast=0
+1791916143.559035: nl80211: Register frame type=0xc0 (WLAN_FC_STYPE_DEAUTH) nl_handle=0x562e861a8300 match= multicast=0
+1791916143.559061: nl80211: Register frame type=0x40 (WLAN_FC_STYPE_PROBE_REQ) nl_handle=0x562e861a8300 match= multicast=0
+1791916143.559085: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=04 multicast=0
+1791916143.559108: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=0501 multicast=0
+1791916143.559136: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=0503 multicast=0
+1791916143.559160: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=0504 multicast=0
+1791916143.559183: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=06 multicast=0
+1791916143.559209: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=08 multicast=0
+1791916143.559232: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=09 multicast=0
+1791916143.559255: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=0a multicast=0
+1791916143.559294: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=11 multicast=0
+1791916143.559310: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=7e multicast=0
+1791916143.559325: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x562e861a8300 match=7f multicast=0
+1791916143.559577: rfkill: initial event: idx=4 type=1 op=0 soft=0 hard=0
+1791916143.559617: nl80211: QCA vendor test command response received
+1791916143.559621: nl80211: Received QCA vendor test command response - hexdump(len=8): 08 00 08 00 7d 00 00 00
+1791916143.559635: nl80211: QCA vendor test command returned 0 (Success)
+1791916143.559832: nl80211: Add own interface ifindex 8 (ifidx_reason -1)
+1791916143.559838: nl80211: if_indices[16]: 8(-1)
+1791916143.559841: nl80211: Do not open EAPOL RX socket - using control port for RX
+1791916143.559849: phy: phy1
+1791916143.559852: BSS count 1, BSSID mask 00:00:00:00:00:00 (0 bits)
+1791916143.559861: Using existing control interface directory.
+1791916143.560183: nl80211: No channel number found for frequency 5900 MHz
+1791916143.560191: nl80211: No channel number found for frequency 5905 MHz
+1791916143.560195: nl80211: No channel number found for frequency 5910 MHz
+1791916143.560198: nl80211: No channel number found for frequency 5915 MHz
+1791916143.560201: nl80211: No channel number found for frequency 5920 MHz
+1791916143.560204: nl80211: No channel number found for frequency 5925 MHz
+1791916143.560244: nl80211: No channel number found for frequency 902 MHz
+1791916143.560247: nl80211: No channel number found for frequency 903 MHz
+1791916143.560251: nl80211: No channel number found for frequency 904 MHz
+1791916143.560254: nl80211: No channel number found for frequency 905 MHz
+1791916143.560257: nl80211: No channel number found for frequency 906 MHz
+1791916143.560260: nl80211: No channel number found for frequency 907 MHz
+1791916143.560263: nl80211: No channel number found for frequency 908 MHz
+1791916143.560266: nl80211: No channel number found for frequency 909 MHz
+1791916143.560269: nl80211: No channel number found for frequency 910 MHz
+1791916143.560272: nl80211: No channel number found for frequency 911 MHz
+1791916143.560275: nl80211: No channel number found for frequency 912 MHz
+1791916143.560278: nl80211: No channel number found for frequency 913 MHz
+1791916143.560281: nl80211: No channel number found for frequency 914 MHz
+1791916143.560284: nl80211: No channel number found for frequency 915 MHz
+1791916143.560287: nl80211: No channel number found for frequency 916 MHz
+1791916143.560290: nl80211: No channel number found for frequency 917 MHz
+1791916143.560293: nl80211: No channel number found for frequency 918 MHz
+1791916143.560296: nl80211: No channel number found for frequency 919 MHz
+1791916143.560299: nl80211: No channel number found for frequency 920 MHz
+1791916143.560302: nl80211: No channel number found for frequency 921 MHz
+1791916143.560311: nl80211: No channel number found for frequency 922 MHz
+1791916143.560314: nl80211: No channel number found for frequency 923 MHz
+1791916143.560317: nl80211: No channel number found for frequency 924 MHz
+1791916143.560320: nl80211: No channel number found for frequency 925 MHz
+1791916143.560323: nl80211: No channel number found for frequency 926 MHz
+1791916143.560328: nl80211: No channel number found for frequency 927 MHz
+1791916143.560362: nl80211: Regulatory information - country=00
+1791916143.560366: nl80211: 2402-2472 @ 40 MHz 20 mBm
+1791916143.560370: nl80211: 2457-2482 @ 20 MHz 20 mBm (no IR)
+1791916143.560374: nl80211: 2474-2494 @ 20 MHz 20 mBm (no OFDM) (no IR)
+1791916143.560378: nl80211: 5170-5250 @ 80 MHz 20 mBm (no IR)
+1791916143.560381: nl80211: 5250-5330 @ 80 MHz 20 mBm (DFS) (no IR)
+1791916143.560385: nl80211: 5490-5730 @ 160 MHz 20 mBm (DFS) (no IR)
+1791916143.560389: nl80211: 5735-5835 @ 80 MHz 20 mBm (no IR)
+1791916143.560392: nl80211: 57240-63720 @ 2160 MHz 0 mBm
+1791916143.560405: nl80211: Remove unsupported mode
+1791916143.560408: nl80211: Added 802.11b mode based on 802.11g information
+1791916143.560418: nl80211: Mode IEEE 802.11g: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1791916143.560427: nl80211: Mode IEEE 802.11a: 5180[NO_IR] 5200[NO_IR] 5220[NO_IR] 5240[NO_IR] 5260[NO_IR][RADAR] 5280[NO_IR][RADAR] 5300[NO_IR][RADAR] 5320[NO_IR][RADAR] 5500[NO_IR][RADAR] 5520[NO_IR][RADAR] 5540[NO_IR][RADAR] 5560[NO_IR][RADAR] 5580[NO_IR][RADAR] 5600[NO_IR][RADAR] 5620[NO_IR][RADAR] 5640[NO_IR][RADAR] 5660[NO_IR][RADAR] 5680[NO_IR][RADAR] 5700[NO_IR][RADAR] 5745[NO_IR] 5765[NO_IR] 5785[NO_IR] 5805[NO_IR] 5825[NO_IR] 5845[DISABLED] 5855[DISABLED] 5860[DISABLED] 5865[DISABLED] 5870[DISABLED] 5875[DISABLED] 5880[DISABLED] 5885[DISABLED] 5890[DISABLED] 5895[DISABLED] 5900[DISABLED] 5905[DISABLED] 5910[DISABLED] 5915[DISABLED] 5920[DISABLED] 5925[DISABLED]
+1791916143.560436: nl80211: Mode IEEE 802.11a: 5955[DISABLED] 5975[DISABLED] 5995[DISABLED] 6015[DISABLED] 6035[DISABLED] 6055[DISABLED] 6075[DISABLED] 6095[DISABLED] 6115[DISABLED] 6135[DISABLED] 6155[DISABLED] 6175[DISABLED] 6195[DISABLED] 6215[DISABLED] 6235[DISABLED] 6255[DISABLED] 6275[DISABLED] 6295[DISABLED] 6315[DISABLED] 6335[DISABLED] 6355[DISABLED] 6375[DISABLED] 6395[DISABLED] 6415[DISABLED] 6435[DISABLED] 6455[DISABLED] 6475[DISABLED] 6495[DISABLED] 6515[DISABLED] 6535[DISABLED] 6555[DISABLED] 6575[DISABLED] 6595[DISABLED] 6615[DISABLED] 6635[DISABLED] 6655[DISABLED] 6675[DISABLED] 6695[DISABLED] 6715[DISABLED] 6735[DISABLED] 6755[DISABLED] 6775[DISABLED] 6795[DISABLED] 6815[DISABLED] 6835[DISABLED] 6855[DISABLED] 6875[DISABLED] 6895[DISABLED] 6915[DISABLED] 6935[DISABLED] 6955[DISABLED] 6975[DISABLED] 6995[DISABLED] 7015[DISABLED] 7035[DISABLED] 7055[DISABLED] 7075[DISABLED] 7095[DISABLED] 7115[DISABLED]
+1791916143.560440: nl80211: Mode IEEE 802.11b: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1791916143.560443: Allowed channel: mode=1 chan=1 freq=2412 MHz max_tx_power=20 dBm
+1791916143.560446: Allowed channel: mode=1 chan=2 freq=2417 MHz max_tx_power=20 dBm
+1791916143.560448: Allowed channel: mode=1 chan=3 freq=2422 MHz max_tx_power=20 dBm
+1791916143.560451: Allowed channel: mode=1 chan=4 freq=2427 MHz max_tx_power=20 dBm
+1791916143.560453: Allowed channel: mode=1 chan=5 freq=2432 MHz max_tx_power=20 dBm
+1791916143.560456: Allowed channel: mode=1 chan=6 freq=2437 MHz max_tx_power=20 dBm
+1791916143.560458: Allowed channel: mode=1 chan=7 freq=2442 MHz max_tx_power=20 dBm
+1791916143.560461: Allowed channel: mode=1 chan=8 freq=2447 MHz max_tx_power=20 dBm
+1791916143.560463: Allowed channel: mode=1 chan=9 freq=2452 MHz max_tx_power=20 dBm
+1791916143.560466: Allowed channel: mode=1 chan=10 freq=2457 MHz max_tx_power=20 dBm
+1791916143.560468: Allowed channel: mode=1 chan=11 freq=2462 MHz max_tx_power=20 dBm
+1791916143.560471: Allowed channel: mode=0 chan=1 freq=2412 MHz max_tx_power=20 dBm
+1791916143.560474: Allowed channel: mode=0 chan=2 freq=2417 MHz max_tx_power=20 dBm
+1791916143.560477: Allowed channel: mode=0 chan=3 freq=2422 MHz max_tx_power=20 dBm
+1791916143.560479: Allowed channel: mode=0 chan=4 freq=2427 MHz max_tx_power=20 dBm
+1791916143.560482: Allowed channel: mode=0 chan=5 freq=2432 MHz max_tx_power=20 dBm
+1791916143.560484: Allowed channel: mode=0 chan=6 freq=2437 MHz max_tx_power=20 dBm
+1791916143.560487: Allowed channel: mode=0 chan=7 freq=2442 MHz max_tx_power=20 dBm
+1791916143.560490: Allowed channel: mode=0 chan=8 freq=2447 MHz max_tx_power=20 dBm
+1791916143.560493: Allowed channel: mode=0 chan=9 freq=2452 MHz max_tx_power=20 dBm
+1791916143.560495: Allowed channel: mode=0 chan=10 freq=2457 MHz max_tx_power=20 dBm
+1791916143.560498: Allowed channel: mode=0 chan=11 freq=2462 MHz max_tx_power=20 dBm
+1791916143.560503: Completing interface initialization
+1791916143.560506: Mode: IEEE 802.11g  Channel: 1  Frequency: 2412 MHz
+1791916143.560509: DFS 0 channels required radar detection
+1791916143.560513: nl80211: Set freq 2412 (ht_enabled=0, vht_enabled=0, he_enabled=0, eht_enabled=0, bandwidth=20 MHz, cf1=2412 MHz, cf2=0 MHz)
+1791916143.560520:   * freq=2412
+1791916143.560523:   * eht_enabled=0
+1791916143.560525:   * he_enabled=0
+1791916143.560529:   * vht_enabled=0
+1791916143.560531:   * ht_enabled=0
+1791916143.560534:   * radar_background=0
+1791916143.560536:   * channel_type=0
+1791916143.560550: hostapd_setup_bss(hapd=0x562e8619ef50 (wlan0), first=1)
+1791916143.560554: RATE[0] rate=10 flags=0x1
+1791916143.560558: RATE[1] rate=20 flags=0x1
+1791916143.560560: RATE[2] rate=55 flags=0x1
+1791916143.560563: RATE[3] rate=110 flags=0x1
+1791916143.560565: RATE[4] rate=60 flags=0x0
+1791916143.560568: RATE[5] rate=90 flags=0x0
+1791916143.560570: RATE[6] rate=120 flags=0x0
+1791916143.560573: RATE[7] rate=180 flags=0x0
+1791916143.560575: RATE[8] rate=240 flags=0x0
+1791916143.560577: RATE[9] rate=360 flags=0x0
+1791916143.560580: RATE[10] rate=480 flags=0x0
+1791916143.560582: RATE[11] rate=540 flags=0x0
+1791916143.560585: nl80211: flush -> DEL_STATION wlan0 (all)
+1791916143.560598: Using interface wlan0 with hwaddr 02:00:00:00:00:00 and ssid "pq-sae-test"
+1791916143.560602: SAE: Derive PT - group 19
+1791916143.560662: SAE: SSID - hexdump_ascii(len=11):
+     70 71 2d 73 61 65 2d 74 65 73 74                  pq-sae-test     
+1791916143.560672: SAE: password - hexdump_ascii(len=17):
+     73 65 63 72 65 74 70 61 73 73 77 6f 72 64 31 32   secretpassword12
+     33                                                3               
+1791916143.561673: SAE: pwd-seed - hexdump(len=32): eb fb f8 36 ef 90 66 c1 25 29 c3 41 63 48 45 41 0b 3c e0 14 c6 2c 45 93 1d e2 51 e2 e9 b6 a4 3a
+1791916143.561689: SAE: pwd-value (u1 P1) - hexdump(len=48): f8 74 94 9e 7b a6 61 e0 31 7f f9 fd a4 25 21 ff ae 20 c9 f4 42 c8 55 e7 84 cf e6 c5 fd ce bb 07 2d 3d bb 9e f6 a9 13 50 7c 2e 45 56 6e 11 6f fe
+1791916143.561699: SAE: u1 - hexdump(len=32): de 2a f5 73 6d 23 39 eb 10 b4 f0 47 50 a8 5f 2b 48 81 c8 e1 6a c4 09 cf 29 54 a1 33 4b 41 f7 5b
+1791916143.561712: SSWU: m - hexdump(len=32): 68 a3 a4 6b b9 00 d6 64 51 40 d7 83 0e 63 8e 6f fc 22 a1 20 37 17 d3 77 4a d9 12 76 d9 08 64 18
+1791916143.561744: SSWU: t - hexdump(len=32): ce cf 5a e0 07 13 91 77 b3 61 95 07 a1 8a cb d4 d3 76 c4 37 51 61 ce e4 bd 90 5d ff 75 4b 8e 55
+1791916143.561753: SSWU: x1a = b / (z * a) - hexdump(len=32): a5 28 bd 86 96 bd af 99 6c 65 b9 82 d9 49 59 d3 14 6f e6 a0 20 69 30 90 bd ba 13 13 23 75 f2 24
+1791916143.561763: SSWU: x1b = (-b/a) * (1 + t) - hexdump(len=32): e0 5c ef 29 01 64 cd bd 9e 50 23 be c2 61 86 9e a6 52 01 02 8f 31 72 73 06 27 ee 95 fa 02 03 7a
+1791916143.561768: SSWU: x1 = CSEL(l, x1a, x1b) - hexdump(len=32): e0 5c ef 29 01 64 cd bd 9e 50 23 be c2 61 86 9e a6 52 01 02 8f 31 72 73 06 27 ee 95 fa 02 03 7a
+1791916143.561784: SSWU: gx1 = x1^3 + a * x1 + b - hexdump(len=32): 38 bd 87 30 c7 d5 95 52 da 4f b7 97 c5 9d d4 ec 7f 8f 00 c1 97 75 40 81 ad 06 3f 6b 08 8a c8 2b
+1791916143.561792: SSWU: x2 = z * u^2 * x1 - hexdump(len=32): 6f 02 e3 9b 25 8b a2 03 10 7c 40 30 5b 15 32 03 b1 db e7 d8 90 4c f2 ca 8a db 3c b5 d9 77 37 a9
+1791916143.561807: SSWU: gx2 = x2^3 + a * x2 + b - hexdump(len=32): cb 8a e4 84 72 e1 f6 50 11 3a a8 01 07 c1 50 79 00 64 d2 aa 96 dc ed a5 cd 25 a2 4f 6a f7 8d 73
+1791916143.561834: SSWU: gx1^((p-1)/2) modulo p - hexdump(len=32): ff ff ff ff 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff ff ff ff ff ff ff ff fe
+1791916143.561841: SSWU: v = CSEL(l, gx1, gx2) - hexdump(len=32): cb 8a e4 84 72 e1 f6 50 11 3a a8 01 07 c1 50 79 00 64 d2 aa 96 dc ed a5 cd 25 a2 4f 6a f7 8d 73
+1791916143.561846: SSWU: x = CSEL(l, x1, x2) - hexdump(len=32): 6f 02 e3 9b 25 8b a2 03 10 7c 40 30 5b 15 32 03 b1 db e7 d8 90 4c f2 ca 8a db 3c b5 d9 77 37 a9
+1791916143.561876: SSWU: y = sqrt(v) - hexdump(len=32): 3e df d3 bf ca d4 3f ce 40 5c c2 68 e1 a0 c8 82 7f 0e ae da 46 ee cf 13 83 2b c0 70 25 09 6a ac
+1791916143.561882: SSWU: p - y - hexdump(len=32): c1 20 2c 3f 35 2b c0 32 bf a3 3d 97 1e 5f 37 7d 80 f1 51 26 b9 11 30 ec 7c d4 3f 8f da f6 95 53
+1791916143.561887: SSWU: P.x - hexdump(len=32): 6f 02 e3 9b 25 8b a2 03 10 7c 40 30 5b 15 32 03 b1 db e7 d8 90 4c f2 ca 8a db 3c b5 d9 77 37 a9
+1791916143.561897: SSWU: P.y - hexdump(len=32): c1 20 2c 3f 35 2b c0 32 bf a3 3d 97 1e 5f 37 7d 80 f1 51 26 b9 11 30 ec 7c d4 3f 8f da f6 95 53
+1791916143.561911: SAE: pwd-value (u2 P2) - hexdump(len=48): 1a e0 bd b2 5a 7a 2e 48 54 dd ef fb 85 ed a8 ce fe a2 bd ba 39 d7 18 da d5 b6 88 6b e8 2c 25 f2 37 d6 1c 4e e0 28 49 f8 72 d5 d9 21 f8 73 03 eb
+1791916143.561919: SAE: u2 - hexdump(len=32): 0f 35 7a 8e 5f 0b 80 10 60 5b 9c 71 38 d4 07 ae 92 cb fe e9 55 83 35 f3 22 2d f7 65 b8 5d df 03
+1791916143.561927: SSWU: m - hexdump(len=32): 24 75 02 94 9e 09 c4 e2 51 fe dc 1d 65 03 a5 21 67 d0 9c 4f bb 73 e9 9d 83 b2 f9 16 04 30 a5 e8
+1791916143.561954: SSWU: t - hexdump(len=32): 23 c4 c3 ce 5d 70 cb b4 2f a6 11 86 09 56 a9 26 14 38 61 f4 ca c0 5e 73 f1 5b 61 68 fc 2e 4b 6c
+1791916143.561963: SSWU: x1a = b / (z * a) - hexdump(len=32): a5 28 bd 86 96 bd af 99 6c 65 b9 82 d9 49 59 d3 14 6f e6 a0 20 69 30 90 bd ba 13 13 23 75 f2 24
+1791916143.561970: SSWU: x1b = (-b/a) * (1 + t) - hexdump(len=32): 2a d3 99 09 fa f8 e8 f2 41 e1 8c bd 3e f3 37 04 26 45 91 90 67 ae d6 be c5 1a 41 4e 88 a1 31 6a
+1791916143.561976: SSWU: x1 = CSEL(l, x1a, x1b) - hexdump(len=32): 2a d3 99 09 fa f8 e8 f2 41 e1 8c bd 3e f3 37 04 26 45 91 90 67 ae d6 be c5 1a 41 4e 88 a1 31 6a
+1791916143.561991: SSWU: gx1 = x1^3 + a * x1 + b - hexdump(len=32): 26 f5 8d 4c 3b 8d a4 fb 94 ec eb 46 de 6d 0d f0 7b 12 b0 02 13 c7 ce 9a 27 93 e7 71 2e 21 45 e7
+1791916143.561997: SSWU: x2 = z * u^2 * x1 - hexdump(len=32): 50 60 28 73 54 9b 47 c7 36 ce 4e 58 9b 0b fb 1d 22 1c 81 53 ef 84 5c a0 a7 28 f8 de ea 72 e5 34
+1791916143.562013: SSWU: gx2 = x2^3 + a * x2 + b - hexdump(len=32): 52 a9 cc bd cc 14 4e a8 37 58 1a 41 da 66 b7 2b e2 0c 05 72 fb 9d 85 4f 9e c0 ac 0a eb 53 17 bc
+1791916143.562040: SSWU: gx1^((p-1)/2) modulo p - hexdump(len=32): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01
+1791916143.562046: SSWU: v = CSEL(l, gx1, gx2) - hexdump(len=32): 26 f5 8d 4c 3b 8d a4 fb 94 ec eb 46 de 6d 0d f0 7b 12 b0 02 13 c7 ce 9a 27 93 e7 71 2e 21 45 e7
+1791916143.562051: SSWU: x = CSEL(l, x1, x2) - hexdump(len=32): 2a d3 99 09 fa f8 e8 f2 41 e1 8c bd 3e f3 37 04 26 45 91 90 67 ae d6 be c5 1a 41 4e 88 a1 31 6a
+1791916143.562078: SSWU: y = sqrt(v) - hexdump(len=32): 99 1a 33 e6 4f 08 a0 35 68 1c 04 aa 95 22 36 ea 22 cb 26 94 e3 7d 02 f8 1e 27 8b fa 43 d6 89 11
+1791916143.562084: SSWU: p - y - hexdump(len=32): 66 e5 cc 18 b0 f7 5f cb 97 e3 fb 55 6a dd c9 15 dd 34 d9 6c 1c 82 fd 07 e1 d8 74 05 bc 29 76 ee
+1791916143.562088: SSWU: P.x - hexdump(len=32): 2a d3 99 09 fa f8 e8 f2 41 e1 8c bd 3e f3 37 04 26 45 91 90 67 ae d6 be c5 1a 41 4e 88 a1 31 6a
+1791916143.562094: SSWU: P.y - hexdump(len=32): 99 1a 33 e6 4f 08 a0 35 68 1c 04 aa 95 22 36 ea 22 cb 26 94 e3 7d 02 f8 1e 27 8b fa 43 d6 89 11
+1791916143.562104: Deriving WPA PSK based on passphrase
+1791916143.562107: SSID - hexdump_ascii(len=11):
+     70 71 2d 73 61 65 2d 74 65 73 74                  pq-sae-test     
+1791916143.562114: PSK (ASCII passphrase) - hexdump_ascii(len=17):
+     73 65 63 72 65 74 70 61 73 73 77 6f 72 64 31 32   secretpassword12
+     33                                                3               
+1791916143.563606: PSK (from passphrase) - hexdump(len=32): 50 84 97 bc 84 e8 7e b8 91 80 76 91 d6 aa 45 dd f1 76 b9 37 be 92 c4 dd 1d dc 9e 41 96 91 25 97
+1791916143.563622: RSN: Own IEs - hexdump(len=25): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 f4 01 20
+1791916143.563637: random: Got 20/20 random bytes
+1791916143.563640: Get randomness: len=32 entropy=0
+1791916143.563676: GMK - hexdump(len=32): 7e 9e 9e 93 4a 11 71 ab 91 cd 16 ef e2 55 27 ac ac 38 bc 26 ed e9 2c ae 0f 89 b0 f5 cb 0c 7a 9b
+1791916143.563681: Get randomness: len=32 entropy=0
+1791916143.563714: Key Counter - hexdump(len=32): c1 ee 5e 96 18 fc b3 66 e0 4b 67 06 ef f1 bf b7 88 3f 85 49 6c 7e 72 70 67 e1 8a 62 b5 b2 84 01
+1791916143.563720: WPA: Delay group state machine start until Beacon frames have been configured
+1791916143.563724: PTKSA: Initializing
+1791916143.563756: nl80211: Set beacon (beacon_set=0)
+1791916143.563814: nl80211: Beacon head - hexdump(len=62): 80 00 00 00 ff ff ff ff ff ff 02 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 64 00 11 04 00 0b 70 71 2d 73 61 65 2d 74 65 73 74 01 08 82 84 8b 96 0c 12 18 24 03 01 01
+1791916143.563824: nl80211: Beacon tail - hexdump(len=48): 2a 01 04 32 04 30 48 60 6c 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 3b 02 51 00 7f 08 04 00 00 00 00 00 00 40 f4 01 20
+1791916143.563830: nl80211: ifindex=8
+1791916143.563833: nl80211: beacon_int=100
+1791916143.563835: nl80211: beacon_rate=0
+1791916143.563838: nl80211: rate_type=0
+1791916143.563840: nl80211: dtim_period=2
+1791916143.563843: nl80211: ssid=pq-sae-test
+1791916143.563849:   * beacon_int=100
+1791916143.563851:   * dtim_period=2
+1791916143.563854: nl80211: hidden SSID not in use
+1791916143.563856: nl80211: privacy=2
+1791916143.563859: nl80211: auth_algs=0x1
+1791916143.563861: nl80211: wpa_version=0x4
+1791916143.563864: nl80211: key_mgmt_suites=0x400
+1791916143.563866: nl80211: pairwise_ciphers=0x10
+1791916143.563869: nl80211: group_cipher=0x10
+1791916143.563873: nl80211: beacon_ies - hexdump(len=10): 7f 08 04 00 00 00 00 00 00 40
+1791916143.563876: nl80211: proberesp_ies - hexdump(len=10): 7f 08 04 00 00 00 00 00 00 40
+1791916143.563879: nl80211: assocresp_ies - hexdump(len=13): 7f 08 04 00 00 00 00 00 00 40 f4 01 20
+1791916143.563883:   * freq=2412
+1791916143.563885:   * eht_enabled=0
+1791916143.563888:   * he_enabled=0
+1791916143.563890:   * vht_enabled=0
+1791916143.563892:   * ht_enabled=0
+1791916143.563895:   * radar_background=0
+1791916143.563897:   * channel_type=0
+1791916143.563900: nl80211: sae_pwe=2
+1791916143.563954: nl80211: multicast to unicast disabled on interface wlan0
+1791916143.563961: wlan0: Deauthenticate all stations at BSS start
+1791916143.563966: nl80211: send_mlme - da=ff:ff:ff:ff:ff:ff sa=02:00:00:00:00:00 bssid=02:00:00:00:00:00 noack=0 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0xc0 (WLAN_FC_STYPE_DEAUTH) nlmode=3
+1791916143.563971: nl80211: send_mlme - Use bss->freq=2412
+1791916143.563973: nl80211: send_mlme -> send_frame_cmd
+1791916143.563976: nl80211: CMD_FRAME freq=2412 wait=0 no_cck=0 no_ack=0 offchanok=0
+1791916143.563979: CMD_FRAME - hexdump(len=26): c0 00 00 00 ff ff ff ff ff ff 02 00 00 00 00 00 02 00 00 00 00 00 00 00 02 00
+1791916143.564114: nl80211: Frame TX command accepted; cookie 0x3a9
+1791916143.564124: nl80211: Set wlan0 operstate 0->1 (UP)
+1791916143.564128: netlink: Operstate: ifindex=8 linkmode=-1 (no change), operstate=6 (IF_OPER_UP)
+1791916143.564140: WPA: Start group state machine to set initial keys
+1791916143.564144: WPA: group state machine entering state GTK_INIT (VLAN-ID 0)
+1791916143.564148: Get randomness: len=16 entropy=0
+1791916143.564231: GTK - hexdump(len=16): 3d 37 b9 1b 83 b7 36 1b eb 12 c3 83 00 9e b3 3d
+1791916143.564241: Get randomness: len=16 entropy=0
+1791916143.564281: IGTK - hexdump(len=16): 6b ab e9 44 06 ce b4 58 a5 8e 80 8f d6 ea b8 e6
+1791916143.564287: WPA: group state machine entering state SETKEYSDONE (VLAN-ID 0)
+1791916143.564306: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=3 addr=0x562e5dbe1808 key_idx=1 set_tx=1 seq_len=0 key_len=16 key_flag=0x1a link_id=-1
+1791916143.564315: nl80211: NEW_KEY
+1791916143.564326: nl80211: KEY_DATA - hexdump(len=16): 3d 37 b9 1b 83 b7 36 1b eb 12 c3 83 00 9e b3 3d
+1791916143.564332:    broadcast key
+1791916143.572443: nl80211: NL80211_CMD_SET_KEY - default key
+1791916143.572487: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=4 addr=0x562e5dbe1808 key_idx=4 set_tx=1 seq_len=0 key_len=16 key_flag=0x1a link_id=-1
+1791916143.572493: nl80211: NEW_KEY
+1791916143.572497: nl80211: KEY_DATA - hexdump(len=16): 6b ab e9 44 06 ce b4 58 a5 8e 80 8f d6 ea b8 e6
+1791916143.572501:    broadcast key
+1791916143.572541: nl80211: NL80211_CMD_SET_KEY - default key
+1791916143.572575: nl80211: link=-1: TX queue param set: queue=0 aifs=1 cw_min=3 cw_max=7 burst_time=15 --> res=0
+1791916143.572590: nl80211: link=-1: TX queue param set: queue=1 aifs=1 cw_min=7 cw_max=15 burst_time=30 --> res=0
+1791916143.572612: nl80211: link=-1: TX queue param set: queue=2 aifs=3 cw_min=15 cw_max=63 burst_time=0 --> res=0
+1791916143.572626: nl80211: link=-1: TX queue param set: queue=3 aifs=7 cw_min=15 cw_max=1023 burst_time=0 --> res=0
+1791916143.572630: wlan0: interface state UNINITIALIZED->ENABLED
+1791916143.572634: wlan0: AP-ENABLED 
+1791916143.572638: wlan0: Setup of interface done.
+1791916143.572642: ctrl_iface not configured!
+1791916143.572662: RTM_NEWLINK: ifi_index=8 ifname=wlan0 operstate=6 linkmode=0 ifi_family=0 ifi_flags=0x11043 ([UP][RUNNING][LOWER_UP])
+1791916143.572680: nl80211: Event message available
+1791916143.572689: nl80211: Drv Event 103 (NL80211_CMD_VENDOR) received for wlan0
+1791916143.572693: nl80211: Vendor event: wiphy=1 vendor_id=0x1374 subcmd=1
+1791916143.572696: nl80211: Vendor data - hexdump(len=8): 08 00 08 00 7c 00 00 00
+1791916143.572728: nl80211: QCA test event - hexdump(len=8): 08 00 08 00 7c 00 00 00
+1791916143.572740: nl80211: Event message available
+1791916143.572747: nl80211: Drv Event 15 (NL80211_CMD_START_AP) received for wlan0
+1791916143.572755: nl80211: Event message available
+1791916143.572762: nl80211: Drv Event 60 (NL80211_CMD_FRAME_TX_STATUS) received for wlan0
+1791916143.572766: nl80211: MLME event 60 (NL80211_CMD_FRAME_TX_STATUS) on wlan0(02:00:00:00:00:00) A1=ff:ff:ff:ff:ff:ff A2=02:00:00:00:00:00 on link_id=-1
+1791916143.572771: nl80211: MLME event frame - hexdump(len=26): c0 00 00 00 ff ff ff ff ff ff 02 00 00 00 00 00 02 00 00 00 00 00 00 00 02 00
+1791916143.572777: nl80211: Frame TX status event A1=ff:ff:ff:ff:ff:ff stype=12 cookie=0x3a9 ack=0
+1791916143.572783: wlan0: Event TX_STATUS (16) received
+1791916143.572787: mgmt::deauth cb
+1791916144.187413: nl80211: Event message available
+1791916144.187445: nl80211: BSS Event 59 (NL80211_CMD_FRAME) received for wlan0
+1791916144.187455: nl80211: MLME event 59 (NL80211_CMD_FRAME) on wlan0(02:00:00:00:00:00) A1=ff:ff:ff:ff:ff:ff A2=02:00:00:00:01:00 on link_id=-1
+1791916144.187460: nl80211: MLME event frame - hexdump(len=278): 40 00 00 00 ff ff ff ff ff ff 02 00 00 00 01 00 ff ff ff ff ff ff 60 77 00 00 01 08 02 04 0b 16 0c 12 18 24 32 04 30 48 60 6c 03 01 01 2d 1a fe 13 1b ff ff 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 7f 0b 04 00 4a 02 01 40 40 40 00 00 20 ff 16 23 01 78 c8 1a 40 00 02 bf ce 00 00 00 00 00 00 00 00 fa ff fa ff ff 11 6c 07 00 7c 00 00 fe ff ff 7f 01 00 88 88 88 00 00 ff 0c 98 10 00 00 00 00 00 c0 00 00 00 00 dd 69 00 50 f2 04 10 4a 00 01 10 10 3a 00 01 00 10 08 00 02 31 08 10 47 00 10 57 2c f8 2f c9 57 56 53 9b 16 b5 cf b2 98 ab f1 10 54 00 08 00 00 00 00 00 00 00 00 10 3c 00 01 03 10 02 00 02 00 00 10 09 00 02 00 00 10 12 00 02 00 00 10 21 00 01 20 10 23 00 01 20 10 24 00 01 20 10 11 00 01 20 10 49 00 06 00 37 2a 00 01 20 dd 11 50 6f 9a 09 02 02 00 25 00 06 05 00 58 58 04 51 0b dd 07 50 6f 9a 16 03 01 03
+1791916144.187487: nl80211: Frame event
+1791916144.187490: nl80211: RX frame da=ff:ff:ff:ff:ff:ff sa=02:00:00:00:01:00 bssid=ff:ff:ff:ff:ff:ff freq=2412 ssi_signal=-30 fc=0x40 seq_ctrl=0x7760 stype=4 (WLAN_FC_STYPE_PROBE_REQ) len=278
+1791916144.187514: nl80211: send_mlme - da=02:00:00:00:01:00 sa=02:00:00:00:00:00 bssid=02:00:00:00:00:00 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=3
+1791916144.187522: nl80211: send_mlme - Use bss->freq=2412
+1791916144.187525: nl80211: send_mlme -> send_frame_cmd
+1791916144.187528: nl80211: CMD_FRAME freq=2412 wait=0 no_cck=0 no_ack=1 offchanok=0
+1791916144.187532: CMD_FRAME - hexdump(len=110): 50 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 64 00 11 04 00 0b 70 71 2d 73 61 65 2d 74 65 73 74 01 08 82 84 8b 96 0c 12 18 24 03 01 01 2a 01 04 32 04 30 48 60 6c 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 3b 02 51 00 7f 08 04 00 00 00 00 00 00 40 f4 01 20
+1791916144.187614: nl80211: Frame TX command accepted (no ACK); cookie 0x0
+1791916147.898666: nl80211: Event message available
+1791916147.898713: nl80211: BSS Event 59 (NL80211_CMD_FRAME) received for wlan0
+1791916147.898741: nl80211: MLME event 59 (NL80211_CMD_FRAME) on wlan0(02:00:00:00:00:00) A1=02:00:00:00:00:00 A2=02:00:00:00:01:00 on link_id=-1
+1791916147.898754: nl80211: MLME event frame - hexdump(len=930): b0 00 3a 01 02 00 00 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 10 78 03 00 01 00 7e 00 13 00 1b 5c ad ff 30 dc f9 67 cf 3c d2 bf 0f 1d f3 2c a5 28 e9 64 47 17 1b 7e 4d e4 e9 62 04 d9 ba 23 17 3f b7 7b ba 15 9f a9 4d c1 2b 6c 27 be 47 b5 13 c0 5f c9 0d 2c 3d 0c 56 5a 8a d8 f6 70 9f 10 c3 c5 da 45 05 a5 01 f7 94 85 3b c0 3c 82 49 80 a2 c4 77 de 35 20 11 17 3e ea 1a 6b 70 28 25 79 20 03 71 58 1e 5e a9 a9 21 0b 5b 41 01 ae e5 c9 1e 2e 94 37 49 56 69 08 c0 c4 89 82 14 7a 2a 4d b7 c1 0b 79 43 19 0d 4a bb 66 10 4f bf 24 72 2a 94 7d a0 aa 70 b4 77 76 81 f5 8e d9 a6 44 de 23 2c 3a 6b 9b 70 73 74 eb 27 3f bc e9 53 8a 61 9d 0a 04 5b ec cb 94 24 8c 18 d0 40 b3 cb 11 63 63 44 ca 26 d9 14 87 0c 3f d6 74 0e cb 51 63 86 37 38 2a c8 99 79 c7 3c 69 d9 87 12 b0 3a 5c 39 ca 34 88 24 3d 11 10 b0 74 47 50 a1 bc 4e 05 63 13 83 0e 75 4c cf e0 11 0b 64 50 5e fd d5 33 20 6c 15 cf d8 45 0c 52 0f 34 67 ae 6c 57 4a 76 e7 8c 54 d9 7b 9c 25 18 65 30 a1 eb ec cd 60 f0 31 b5 e4 a7 b7 41 bf 36 55 5d b6 e9 56 3f 0c a9 55 a7 cf 95 d3 1e b6 aa 25 9d 51 ad 57 13 cb f8 75 b8 90 f9 14 55 97 5d 8d 01 b3 a6 23 a3 4d 47 b4 b0 47 ad ad a8 1f 80 c9 7e f8 3c 7d bf 17 b3 bc 73 aa ac f1 86 1c 42 a6 65 38 70 63 a3 5a 5e 33 04 60 97 b2 dc 03 ab 31 fa 0b ea a9 0b 5c e1 bf 49 d1 20 2a 2c b1 ce 42 2f b5 38 6c 69 36 96 07 28 57 e3 b9 32 a2 7a 37 56 cc 82 78 db 30 ff f1 cd 84 fc 21 45 a1 cb fa 6c 25 a0 85 71 8f d8 6c d8 69 95 9c 42 6f af c6 2a 1b 45 ba 43 75 9d e1 58 81 5f e6 c6 4c db ac 02 58 47 05 d6 5b 32 da 56 29 33 59 4d c7 c2 fc d4 31 6a 78 50 ff 48 92 48 12 29 2c c2 8b 77 b0 81 98 c4 cd 33 06 36 16 c0 35 a9 f3 0d 05 10 58 17 40 5f 54 db 2d 7c a4 bc 4b d0 69 b0 c5 70 e5 f2 25 f3 85 30 4b 02 54 3d db a6 c9 73 90 6f c2 52 10 2a 4e a7 69 96 25 9a 4e 6c b8 b5 d6 28 94 e4 d8 0f 38 0b 55 07 3b 3f 32 95 a3 a0 b4 77 15 d5 98 10 19 b9 dc 06 d0 98 f5 ad c2 94 29 58 ec 25 cf 7c 4f 31 89 87 04 f8 3d 0f 15 7c 92 7a b3 46 b7 3e 15 1c b6 32 52 50 92 69 c2 a9 d7 a3 b1 37 bf 64 aa a3 db cc af eb c6 79 ce 3a 5a 8e e6 c4 9b f9 9e 12 16 75 8b 38 cb 36 80 61 ef 75 c3 2d c2 9f 98 f6 ce 34 03 30 56 3c b2 5f e5 59 40 75 35 41 70 04 f3 58 17 00 c8 98 69 36 64 54 8b bf 69 f1 cb 50 5a a0 cc f9 4f 4f a3 2c 9e 9b 8d 05 68 b9 83 c1 00 c0 0a 42 a3 03 c8 d7 da cb 72 42 af a9 ba 7f f5 db 95 0d 32 11 72 65 53 f6 b8 17 a5 00 cb 32 c6 a0 70 39 64 7a b0 bd 0a 4a 4d 33 69 32 59 58 27 22 bb 2b 0d 12 28 ab 33 a9 b0 55 05 14 05 09 89 a2 6b 6a c2 b7 79 18 b8 d2 51 25 d7 fc 51 44 0a 2a e1 68 c3 4f 73 7a d3 e1 30 95 21 cf 02 63 55 ec a0 6e 00 a5 92 98 35 cd a4 fb 1a 4f 99 51 48 cc 36 2e 4a 4a d0 03 40 1a 45 89 56 fa 44 f5 63 85 0e 74 a0 6e c0 37 cc 8a 90 d0 b4 09 f1 33 17 4b 63 1c 35 80 27 c6 b2 82 c3 36 06 2d a6 ab 01 d9 2a ba a6 ce 60 96 50 25 db 89 5b 9e 37 59 3d 1b 60 bc 48 3b f4 00 b1 dc 29 a8 ac 0a bd d3 9a 03 27 e1 78 f0
+1791916147.898897: nl80211: Frame event
+1791916147.898904: nl80211: RX frame da=02:00:00:00:00:00 sa=02:00:00:00:01:00 bssid=02:00:00:00:00:00 freq=2412 ssi_signal=-30 fc=0xb0 seq_ctrl=0x7810 stype=11 (WLAN_FC_STYPE_AUTH) len=930
+1791916147.898917: wlan0: Event RX_MGMT (18) received
+1791916147.898926: mgmt::auth
+1791916147.898933: authentication: STA=02:00:00:00:01:00 auth_alg=3 auth_transaction=1 status_code=126 protected=0 seq_ctrl=0x7810
+1791916147.898946: SAE: Queue Authentication message from 02:00:00:00:01:00 for processing (queue_len 0)
+1791916147.898964: SAE: Process next available message from queue
+1791916147.898973: authentication: STA=02:00:00:00:01:00 auth_alg=3 auth_transaction=1 status_code=126 protected=0 seq_ctrl=0x7810 (from queue)
+1791916147.898981:   New STA
+1791916147.899052: ap_sta_add: register ap_handle_timer timeout for 02:00:00:00:01:00 (300 seconds - ap_max_inactivity)
+1791916147.899104: nl80211: sta_remove -> DEL_STATION wlan0 02:00:00:00:01:00 --> -2 (No such file or directory)
+1791916147.899116: nl80211: NL80211_CMD_NEW_STATION STA 02:00:00:00:01:00
+1791916147.899133:   * supported rates - hexdump(len=4): 02 04 0b 16
+1791916147.899140:   * capability=0x0
+1791916147.899146:   * aid=1 (UNASSOC_STA workaround)
+1791916147.899153:   * listen_interval=0
+1791916147.899162:   * flags set=0x0 mask=0xa0
+1791916147.899289: SAE: State Nothing -> Nothing for peer 02:00:00:00:01:00 (Init)
+1791916147.899307: 1791916147.899307: wlan0: STA 02:00:00:00:01:00 IEEE 802.11: start SAE authentication (RX commit, status=126 (SAE_HASH_TO_ELEMENT))
+1791916147.899357: SAE: Selecting supported ECC group 19
+1791916147.899372: SAE: Peer commit-scalar - hexdump(len=32): 1b 5c ad ff 30 dc f9 67 cf 3c d2 bf 0f 1d f3 2c a5 28 e9 64 47 17 1b 7e 4d e4 e9 62 04 d9 ba 23
+1791916147.899389: SAE: Peer commit-element(x) - hexdump(len=32): 17 3f b7 7b ba 15 9f a9 4d c1 2b 6c 27 be 47 b5 13 c0 5f c9 0d 2c 3d 0c 56 5a 8a d8 f6 70 9f 10
+1791916147.899400: SAE: Peer commit-element(y) - hexdump(len=32): c3 c5 da 45 05 a5 01 f7 94 85 3b c0 3c 82 49 80 a2 c4 77 de 35 20 11 17 3e ea 1a 6b 70 28 25 79
+1791916147.899457: SAE-PQC: AP received STA public key (len=800)
+1791916147.899468: SAE: Peer 02:00:00:00:01:00 state=Nothing auth_trans=1
+1791916147.899479: SAE: Derive PWE from PT
+1791916147.899499: SAE: PT.x - hexdump(len=32): 0f 61 bd 4b 7d aa 3c 48 12 7a 29 d1 8e 99 b3 3d 93 e4 72 1c 9c b0 90 6d 94 04 5a 8b 2f 27 43 b9
+1791916147.899513: SAE: PT.y - hexdump(len=32): de ff fa 17 af 95 16 61 d7 0c 67 b0 ba 0a 71 d3 84 02 98 f7 af 08 f0 95 39 9e 3a ae cb 69 ca b6
+1791916147.899523: SAE: val = H(0^n, MAX(addrs) || MIN(addrs))
+1791916147.899546: SAE: val - hexdump(len=32): 5d 09 11 0e e1 b0 4d 66 b6 a0 de 4f 49 41 21 4d 0a ee 7d f1 e2 5b b2 32 91 d7 a0 5e 3c 7c 71 03
+1791916147.899564: SAE: val(reduced to 1..q-1) - hexdump(len=32): 5d 09 11 0e e1 b0 4d 66 b6 a0 de 4f 49 41 21 4d 0a ee 7d f1 e2 5b b2 32 91 d7 a0 5e 3c 7c 71 04
+1791916147.899711: SAE: PWE.x - hexdump(len=32): 45 59 b2 49 c9 43 42 36 b3 91 f1 d0 07 c3 97 e1 26 6a cf aa 4d 7b 67 88 37 ef c0 ef df f9 a3 fa
+1791916147.899725: SAE: PWE.y - hexdump(len=32): 58 dd 66 7e ba bc 11 21 ca 3f a4 db a1 e2 90 88 19 9b 57 75 4a b2 9d d8 43 5c d7 4d 81 93 f5 6e
+1791916147.900392: SAE-PQC-BENCH op=encaps level=512 us=69
+1791916147.900400: SAE-PQC: AP encapsulated ML-KEM-512 (ct_len=768)
+1791916147.900407: SAE: own commit-scalar - hexdump(len=32): f8 8c 6b ca fe 88 e9 08 69 53 83 49 70 6d 7e 73 89 bf 0b 22 e9 25 b6 48 5f c1 2b 95 14 58 50 a3
+1791916147.900417: SAE: own commit-element(x) - hexdump(len=32): 2b 0a a3 0b 6d b7 fd 97 c1 f9 6f f2 c9 25 70 64 87 c3 ac f9 68 cf bc e1 0a 7c eb 21 3a 2d e1 ed
+1791916147.900422: SAE: own commit-element(y) - hexdump(len=32): e4 7e 8e ac ff 6a 1c 4b f6 49 7f 00 76 6f 14 be 64 3b 59 5a 33 94 bf 7c 6e 43 30 9a 21 ba 88 62
+1791916147.900428: SAE-PQC: write ct (len=768)
+1791916147.900431: authentication reply: STA=02:00:00:00:01:00 auth_alg=3 auth_transaction=1 resp=126 (IE len=868) (dbg=sae-send-commit)
+1791916147.900436: nl80211: send_mlme - da=02:00:00:00:01:00 sa=02:00:00:00:00:00 bssid=02:00:00:00:00:00 noack=0 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0xb0 (WLAN_FC_STYPE_AUTH) nlmode=3
+1791916147.900440: nl80211: send_mlme - Use bss->freq=2412
+1791916147.900442: nl80211: send_mlme -> send_frame_cmd
+1791916147.900445: nl80211: CMD_FRAME freq=2412 wait=0 no_cck=0 no_ack=0 offchanok=0
+1791916147.900448: CMD_FRAME - hexdump(len=898): b0 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 02 00 00 00 00 00 00 00 03 00 01 00 7e 00 13 00 f8 8c 6b ca fe 88 e9 08 69 53 83 49 70 6d 7e 73 89 bf 0b 22 e9 25 b6 48 5f c1 2b 95 14 58 50 a3 2b 0a a3 0b 6d b7 fd 97 c1 f9 6f f2 c9 25 70 64 87 c3 ac f9 68 cf bc e1 0a 7c eb 21 3a 2d e1 ed e4 7e 8e ac ff 6a 1c 4b f6 49 7f 00 76 6f 14 be 64 3b 59 5a 33 94 bf 7c 6e 43 30 9a 21 ba 88 62 00 03 1a 71 1c 9c 4f 69 dd 19 9d 98 a0 6f a5 81 00 aa cb f1 36 8a 0e 28 34 52 36 f0 eb af 7d 3e d4 8f ec 48 ae 9d 13 08 26 74 84 ca ff 6e 78 ee 02 5c 08 63 4b b0 16 1b 6e 6e 1a 3e 37 1d 9b 57 6b 3d 7d 92 c2 ca f4 05 3f c2 d9 10 d0 5e 80 38 6e 66 46 bd a0 4e 2e 1d ef a6 af a5 3e 29 60 a3 74 94 9e 17 78 61 15 7c de 95 94 76 a6 c8 b2 eb b3 c8 b9 a3 b3 24 b2 84 24 7b e5 8a 23 3a fa c7 6e e6 38 6c 3a 93 4c c4 be a8 84 9c 29 29 d7 f1 ca 63 d1 2e 30 c6 ed 0c 33 ad a6 02 36 c9 b4 4c 0b 54 6f 63 ed df 80 f9 38 56 ab ba ab 3c 34 d7 60 98 aa 9c 37 90 9d 13 90 8b e0 4f 01 62 17 d8 a3 99 df 3d d8 01 fc 1d 56 5f 28 70 ed 30 96 4a af aa 51 65 59 fb 81 e8 5d a4 e7 97 15 0d 76 d5 db 61 ab 9e 3d 9d 34 49 0c 64 58 f1 45 92 74 d2 cc 80 03 7d 19 04 ec 8c 58 41 6a 1c 20 57 1c f6 db 68 67 6a 34 30 c4 37 09 e6 5b d6 a9 59 a5 24 44 13 ca 78 8a 28 33 30 54 96 2e 07 cb 5c 63 b8 b1 ec c8 b6 73 7d f9 cb c8 6e e6 74 91 18 5d 08 0e 61 be fb 47 ff fb f6 f9 8f 8a f6 da 27 57 cf 12 43 4a 89 0e 60 23 41 d3 32 01 fe 5b 72 07 40 19 01 3b 19 8d 10 43 ce 9d f9 92 6e ed a0 c9 d7 86 3f 67 22 59 76 39 e7 fc 2d 3c f9 1c 53 3b e1 64 c3 35 1b 7d 5d b4 06 5e 43 47 68 48 32 84 69 f7 2a ad 14 95 71 d0 7d 96 ee e7 05 27 20 86 6e 22 3f 0d 29 b6 58 88 ee 03 51 a0 de 30 64 90 c8 c9 d9 9e 69 5c a7 28 2c 6b 80 f5 da c1 18 23 94 96 52 e2 dc d5 4b ac 48 6a 5e f7 b6 8d 38 63 c5 66 51 75 d1 67 4c 08 14 19 02 4f a2 54 00 50 cb 95 30 04 ca cf 52 92 c1 26 4b 1c 38 85 59 21 1a a6 02 d7 bb dc 6f 05 3e f5 38 dc ce 81 cf d1 ff e5 f5 54 36 46 34 ba f6 85 95 42 d9 97 48 f8 90 6a 84 74 99 83 df 63 cf 24 30 60 7b 87 40 5c 8f 0f 8f 7e dd ec 01 ba 9e 77 62 19 25 73 a7 58 8d cc 28 cb 46 ba 47 ad 18 b7 64 88 67 d0 d7 89 21 6e 99 d4 88 18 c9 97 b6 a9 db 0f 58 7d 6c a2 92 30 cd 61 6b 21 f6 b9 d5 a7 42 4b 5f 5a da 87 8f 0e 00 63 69 2c 11 e6 62 c1 79 18 65 c2 6d ec a8 0e 3d c1 93 33 b3 67 de 06 b8 cf 16 0b e7 5a 46 59 0d 85 ee f5 e3 73 be 66 d0 37 9e 91 65 ae 8b 1b c1 d7 96 61 65 0e 6c b7 14 01 6c b3 aa e0 83 fe 40 0e ff e2 26 7a 05 b5 c0 ab fe 94 84 2d b1 c2 0a b5 24 17 8d 0c 08 2d 5b 5d dc ba 39 40 88 1e 03 98 bf aa df 9c 44 bf 0d 45 3c 58 e1 8e 18 4b c3 4c fc 7d 5a 13 d4 d7 eb d8 49 14 61 76 21 d1 24 8e fa e1 80 4a a5 a8 23 f1 4a 97 46 93 9c 06 75 ad 68 8c db ac b9 d7 c9 46 f8 6c 37 91 dd 4a 06 9a e4 dd f1 fe 75 dd 8c 08 7b 60 6c 1f 66 f5 6e
+1791916147.900572: nl80211: Frame TX command accepted; cookie 0x3aa
+1791916147.900579: SAE: State Nothing -> Committed for peer 02:00:00:00:01:00 (Sent Commit)
+1791916147.900704: SAE-PQC-BENCH op=k_ecc level=0 us=121
+1791916147.900708: SAE: k - hexdump(len=32): 69 5b dc db 26 47 21 a7 25 96 eb ac ad 1a cf 77 f1 6e cb 0c 32 c9 69 4c 7c 2c de b0 40 ad 06 77
+1791916147.900713: SAE: Derive keys - H2E=1 AKMP=0x0 = 00000000 (UNKNOWN)
+1791916147.900717: SAE: salt for keyseed derivation - hexdump(len=32): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791916147.900721: SAE-PQC: ML-KEM secret for keyseed - hexdump(len=32): 66 08 ac ae 44 a6 a7 d7 1e 26 a9 a2 06 07 01 ef f0 02 05 f9 de b4 8d 45 4f e9 e2 44 62 d8 30 e6
+1791916147.900731: SAE: keyseed - hexdump(len=32): a3 0e cf 28 fe 56 2c 07 d1 12 ee 57 2b a2 28 f6 56 21 9f d2 b6 e8 f7 b0 f6 58 0a 20 6b 94 71 3d
+1791916147.900737: SAE: PMKID - hexdump(len=16): 13 e9 19 cb 2f 65 e2 6f 38 90 56 08 7f 8b 71 a0
+1791916147.900745: SAE: KCK - hexdump(len=32): d1 d7 9e e8 80 54 2a a5 80 d8 44 a1 91 19 79 42 ad 1e c0 1c 0f fd 26 a4 62 06 23 68 ff f0 62 03
+1791916147.900750: SAE: PMK - hexdump(len=32): c9 7b d9 52 4e 7b c3 d8 40 fb 70 bf 76 7f 47 bf 58 98 90 df 54 a6 f4 67 b6 03 e8 ee dd dc 96 e6
+1791916147.900754: SAE-PQC: PMK - hexdump(len=32): c9 7b d9 52 4e 7b c3 d8 40 fb 70 bf 76 7f 47 bf 58 98 90 df 54 a6 f4 67 b6 03 e8 ee dd dc 96 e6
+1791916147.900763: nl80211: Event message available
+1791916147.900772: nl80211: Drv Event 19 (NL80211_CMD_NEW_STATION) received for wlan0
+1791916147.900777: nl80211: New station 02:00:00:00:01:00
+1791916147.900783: nl80211: Event message available
+1791916147.900789: nl80211: Drv Event 60 (NL80211_CMD_FRAME_TX_STATUS) received for wlan0
+1791916147.900793: nl80211: MLME event 60 (NL80211_CMD_FRAME_TX_STATUS) on wlan0(02:00:00:00:00:00) A1=02:00:00:00:01:00 A2=02:00:00:00:00:00 on link_id=-1
+1791916147.900797: nl80211: MLME event frame - hexdump(len=898): b0 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 02 00 00 00 00 00 00 00 03 00 01 00 7e 00 13 00 f8 8c 6b ca fe 88 e9 08 69 53 83 49 70 6d 7e 73 89 bf 0b 22 e9 25 b6 48 5f c1 2b 95 14 58 50 a3 2b 0a a3 0b 6d b7 fd 97 c1 f9 6f f2 c9 25 70 64 87 c3 ac f9 68 cf bc e1 0a 7c eb 21 3a 2d e1 ed e4 7e 8e ac ff 6a 1c 4b f6 49 7f 00 76 6f 14 be 64 3b 59 5a 33 94 bf 7c 6e 43 30 9a 21 ba 88 62 00 03 1a 71 1c 9c 4f 69 dd 19 9d 98 a0 6f a5 81 00 aa cb f1 36 8a 0e 28 34 52 36 f0 eb af 7d 3e d4 8f ec 48 ae 9d 13 08 26 74 84 ca ff 6e 78 ee 02 5c 08 63 4b b0 16 1b 6e 6e 1a 3e 37 1d 9b 57 6b 3d 7d 92 c2 ca f4 05 3f c2 d9 10 d0 5e 80 38 6e 66 46 bd a0 4e 2e 1d ef a6 af a5 3e 29 60 a3 74 94 9e 17 78 61 15 7c de 95 94 76 a6 c8 b2 eb b3 c8 b9 a3 b3 24 b2 84 24 7b e5 8a 23 3a fa c7 6e e6 38 6c 3a 93 4c c4 be a8 84 9c 29 29 d7 f1 ca 63 d1 2e 30 c6 ed 0c 33 ad a6 02 36 c9 b4 4c 0b 54 6f 63 ed df 80 f9 38 56 ab ba ab 3c 34 d7 60 98 aa 9c 37 90 9d 13 90 8b e0 4f 01 62 17 d8 a3 99 df 3d d8 01 fc 1d 56 5f 28 70 ed 30 96 4a af aa 51 65 59 fb 81 e8 5d a4 e7 97 15 0d 76 d5 db 61 ab 9e 3d 9d 34 49 0c 64 58 f1 45 92 74 d2 cc 80 03 7d 19 04 ec 8c 58 41 6a 1c 20 57 1c f6 db 68 67 6a 34 30 c4 37 09 e6 5b d6 a9 59 a5 24 44 13 ca 78 8a 28 33 30 54 96 2e 07 cb 5c 63 b8 b1 ec c8 b6 73 7d f9 cb c8 6e e6 74 91 18 5d 08 0e 61 be fb 47 ff fb f6 f9 8f 8a f6 da 27 57 cf 12 43 4a 89 0e 60 23 41 d3 32 01 fe 5b 72 07 40 19 01 3b 19 8d 10 43 ce 9d f9 92 6e ed a0 c9 d7 86 3f 67 22 59 76 39 e7 fc 2d 3c f9 1c 53 3b e1 64 c3 35 1b 7d 5d b4 06 5e 43 47 68 48 32 84 69 f7 2a ad 14 95 71 d0 7d 96 ee e7 05 27 20 86 6e 22 3f 0d 29 b6 58 88 ee 03 51 a0 de 30 64 90 c8 c9 d9 9e 69 5c a7 28 2c 6b 80 f5 da c1 18 23 94 96 52 e2 dc d5 4b ac 48 6a 5e f7 b6 8d 38 63 c5 66 51 75 d1 67 4c 08 14 19 02 4f a2 54 00 50 cb 95 30 04 ca cf 52 92 c1 26 4b 1c 38 85 59 21 1a a6 02 d7 bb dc 6f 05 3e f5 38 dc ce 81 cf d1 ff e5 f5 54 36 46 34 ba f6 85 95 42 d9 97 48 f8 90 6a 84 74 99 83 df 63 cf 24 30 60 7b 87 40 5c 8f 0f 8f 7e dd ec 01 ba 9e 77 62 19 25 73 a7 58 8d cc 28 cb 46 ba 47 ad 18 b7 64 88 67 d0 d7 89 21 6e 99 d4 88 18 c9 97 b6 a9 db 0f 58 7d 6c a2 92 30 cd 61 6b 21 f6 b9 d5 a7 42 4b 5f 5a da 87 8f 0e 00 63 69 2c 11 e6 62 c1 79 18 65 c2 6d ec a8 0e 3d c1 93 33 b3 67 de 06 b8 cf 16 0b e7 5a 46 59 0d 85 ee f5 e3 73 be 66 d0 37 9e 91 65 ae 8b 1b c1 d7 96 61 65 0e 6c b7 14 01 6c b3 aa e0 83 fe 40 0e ff e2 26 7a 05 b5 c0 ab fe 94 84 2d b1 c2 0a b5 24 17 8d 0c 08 2d 5b 5d dc ba 39 40 88 1e 03 98 bf aa df 9c 44 bf 0d 45 3c 58 e1 8e 18 4b c3 4c fc 7d 5a 13 d4 d7 eb d8 49 14 61 76 21 d1 24 8e fa e1 80 4a a5 a8 23 f1 4a 97 46 93 9c 06 75 ad 68 8c db ac b9 d7 c9 46 f8 6c 37 91 dd 4a 06 9a e4 dd f1 fe 75 dd 8c 08 7b 60 6c 1f 66 f5 6e
+1791916147.900861: nl80211: Frame TX status event A1=02:00:00:00:01:00 stype=11 cookie=0x3aa ack=1
+1791916147.900865: wlan0: Event TX_STATUS (16) received
+1791916147.900869: mgmt::auth cb
+1791916147.901332: nl80211: Event message available
+1791916147.901355: nl80211: BSS Event 59 (NL80211_CMD_FRAME) received for wlan0
+1791916147.901359: nl80211: MLME event 59 (NL80211_CMD_FRAME) on wlan0(02:00:00:00:00:00) A1=02:00:00:00:00:00 A2=02:00:00:00:01:00 on link_id=-1
+1791916147.901363: nl80211: MLME event frame - hexdump(len=64): b0 00 3a 01 02 00 00 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 20 78 03 00 02 00 00 00 01 00 49 87 28 96 e5 80 26 39 b8 c4 0d da aa 16 48 cc 87 24 42 e0 4a b3 bf 42 5c 65 e3 c5 bc 6b c7 76
+1791916147.901372: nl80211: Frame event
+1791916147.901375: nl80211: RX frame da=02:00:00:00:00:00 sa=02:00:00:00:01:00 bssid=02:00:00:00:00:00 freq=2412 ssi_signal=-30 fc=0xb0 seq_ctrl=0x7820 stype=11 (WLAN_FC_STYPE_AUTH) len=64
+1791916147.901382: wlan0: Event RX_MGMT (18) received
+1791916147.901387: mgmt::auth
+1791916147.901390: authentication: STA=02:00:00:00:01:00 auth_alg=3 auth_transaction=2 status_code=0 protected=0 seq_ctrl=0x7820
+1791916147.901400: 1791916147.901400: wlan0: STA 02:00:00:00:01:00 IEEE 802.11: SAE authentication (RX confirm, status=0 (SUCCESS))
+1791916147.901403: SAE: peer-send-confirm 1
+1791916147.901428: SAE-PQC: transcript hash - hexdump(len=32): f5 83 66 9f 1e b6 b8 4a c1 7d 4d 9f 90 58 1a a5 d4 7b f6 01 f0 00 d9 e5 ff d5 30 2f af ec 1c 1c
+1791916147.901447: SAE: Peer 02:00:00:00:01:00 state=Committed auth_trans=2
+1791916147.901463: SAE-PQC: transcript hash - hexdump(len=32): f5 83 66 9f 1e b6 b8 4a c1 7d 4d 9f 90 58 1a a5 d4 7b f6 01 f0 00 d9 e5 ff d5 30 2f af ec 1c 1c
+1791916147.901471: authentication reply: STA=02:00:00:00:01:00 auth_alg=3 auth_transaction=2 resp=0 (IE len=34) (dbg=sae-send-confirm)
+1791916147.901475: nl80211: send_mlme - da=02:00:00:00:01:00 sa=02:00:00:00:00:00 bssid=02:00:00:00:00:00 noack=0 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0xb0 (WLAN_FC_STYPE_AUTH) nlmode=3
+1791916147.901479: nl80211: send_mlme - Use bss->freq=2412
+1791916147.901482: nl80211: send_mlme -> send_frame_cmd
+1791916147.901484: nl80211: CMD_FRAME freq=2412 wait=0 no_cck=0 no_ack=0 offchanok=0
+1791916147.901487: CMD_FRAME - hexdump(len=64): b0 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 02 00 00 00 00 00 00 00 03 00 02 00 00 00 01 00 05 fd 6b 0a 6b cc 6a 69 02 e1 61 9c ed dd 65 af ea cc 5c 42 3f 9d c1 e2 64 3f 47 f7 05 0f 2a 8d
+1791916147.901544: nl80211: Frame TX command accepted; cookie 0x3ab
+1791916147.901554: SAE: State Committed -> Confirmed for peer 02:00:00:00:01:00 (Sent Confirm)
+1791916147.901557: SAE: Peer 02:00:00:00:01:00 state=Confirmed auth_trans=2
+1791916147.901563: 1791916147.901563: wlan0: STA 02:00:00:00:01:00 MLME: MLME-AUTHENTICATE.indication(02:00:00:00:01:00, unknown)
+1791916147.901567: 1791916147.901568: wlan0: STA 02:00:00:00:01:00 MLME: MLME-DELETEKEYS.request(02:00:00:00:01:00)
+1791916147.901570: SAE: State Confirmed -> Accepted for peer 02:00:00:00:01:00 (Accept Confirm)
+1791916147.901574: RSN: Cache PMK from SAE - hexdump(len=32): c9 7b d9 52 4e 7b c3 d8 40 fb 70 bf 76 7f 47 bf 58 98 90 df 54 a6 f4 67 b6 03 e8 ee dd dc 96 e6
+1791916147.901580: RSN: added PMKSA cache entry for 02:00:00:00:01:00
+1791916147.901583: RSN: added PMKID - hexdump(len=16): 13 e9 19 cb 2f 65 e2 6f 38 90 56 08 7f 8b 71 a0
+1791916147.901597: nl80211: Event message available
+1791916147.901604: nl80211: Drv Event 60 (NL80211_CMD_FRAME_TX_STATUS) received for wlan0
+1791916147.901607: nl80211: MLME event 60 (NL80211_CMD_FRAME_TX_STATUS) on wlan0(02:00:00:00:00:00) A1=02:00:00:00:01:00 A2=02:00:00:00:00:00 on link_id=-1
+1791916147.901612: nl80211: MLME event frame - hexdump(len=64): b0 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 02 00 00 00 00 00 00 00 03 00 02 00 00 00 01 00 05 fd 6b 0a 6b cc 6a 69 02 e1 61 9c ed dd 65 af ea cc 5c 42 3f 9d c1 e2 64 3f 47 f7 05 0f 2a 8d
+1791916147.901620: nl80211: Frame TX status event A1=02:00:00:00:01:00 stype=11 cookie=0x3ab ack=1
+1791916147.901626: wlan0: Event TX_STATUS (16) received
+1791916147.901629: mgmt::auth cb
+1791916147.902468: nl80211: Event message available
+1791916147.902505: nl80211: BSS Event 59 (NL80211_CMD_FRAME) received for wlan0
+1791916147.902509: nl80211: MLME event 59 (NL80211_CMD_FRAME) on wlan0(02:00:00:00:00:00) A1=02:00:00:00:00:00 A2=02:00:00:00:01:00 on link_id=-1
+1791916147.902514: nl80211: MLME event frame - hexdump(len=123): 00 00 3a 01 02 00 00 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 30 78 30 04 05 00 00 0b 70 71 2d 73 61 65 2d 74 65 73 74 01 08 02 04 0b 16 0c 12 18 24 32 04 30 48 60 6c 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 00 00 00 0f ac 06 7f 08 04 00 4a 02 01 40 00 40 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80 f4 01 20
+1791916147.902525: nl80211: Frame event
+1791916147.902528: nl80211: RX frame da=02:00:00:00:00:00 sa=02:00:00:00:01:00 bssid=02:00:00:00:00:00 freq=2412 ssi_signal=-30 fc=0x0 seq_ctrl=0x7830 stype=0 (WLAN_FC_STYPE_ASSOC_REQ) len=123
+1791916147.902533: wlan0: Event RX_MGMT (18) received
+1791916147.902536: mgmt::assoc_req
+1791916147.902540: association request: STA=02:00:00:00:01:00 capab_info=0x430 listen_interval=5 seq_ctrl=0x7830
+1791916147.902549:   new AID 1
+1791916147.902553: 1791916147.902553: wlan0: STA 02:00:00:00:01:00 IEEE 802.11: association OK (aid 1)
+1791916147.902556: Add associated STA 02:00:00:00:01:00 (added_unassoc=1 auth_alg=3 ft_over_ds=0 reassoc=0 authorized=0 ft_tk=0 fils_tk=0)
+1791916147.902582: nl80211: NL80211_CMD_SET_STATION STA 02:00:00:00:01:00
+1791916147.902586:   * supported rates - hexdump(len=12): 02 04 0b 16 0c 12 18 24 30 48 60 6c
+1791916147.902589:   * capability=0x430
+1791916147.902592:   * aid=1
+1791916147.902595:   * listen_interval=5
+1791916147.902598:   * flags set=0xb4 mask=0xb4
+1791916147.902628: nl80211: send_mlme - da=02:00:00:00:01:00 sa=02:00:00:00:00:00 bssid=02:00:00:00:00:00 noack=0 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x10 (WLAN_FC_STYPE_ASSOC_RESP) nlmode=3
+1791916147.902634: nl80211: send_mlme - Use bss->freq=2412
+1791916147.902637: nl80211: send_mlme -> send_frame_cmd
+1791916147.902639: nl80211: CMD_FRAME freq=2412 wait=0 no_cck=0 no_ack=0 offchanok=0
+1791916147.902642: CMD_FRAME - hexdump(len=59): 10 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 02 00 00 00 00 00 00 00 11 04 00 00 01 c0 01 08 82 84 8b 96 0c 12 18 24 32 04 30 48 60 6c 7f 08 04 00 00 00 00 00 00 40 f4 01 20
+1791916147.902687: nl80211: Frame TX command accepted; cookie 0x3ac
+1791916147.902698: nl80211: Event message available
+1791916147.902704: nl80211: Drv Event 60 (NL80211_CMD_FRAME_TX_STATUS) received for wlan0
+1791916147.902707: nl80211: MLME event 60 (NL80211_CMD_FRAME_TX_STATUS) on wlan0(02:00:00:00:00:00) A1=02:00:00:00:01:00 A2=02:00:00:00:00:00 on link_id=-1
+1791916147.902711: nl80211: MLME event frame - hexdump(len=59): 10 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 02 00 00 00 00 00 00 00 11 04 00 00 01 c0 01 08 82 84 8b 96 0c 12 18 24 32 04 30 48 60 6c 7f 08 04 00 00 00 00 00 00 40 f4 01 20
+1791916147.902717: nl80211: Frame TX status event A1=02:00:00:00:01:00 stype=1 cookie=0x3ac ack=1
+1791916147.902721: wlan0: Event TX_STATUS (16) received
+1791916147.902724: mgmt::assoc_resp cb
+1791916147.902729: 1791916147.902730: wlan0: STA 02:00:00:00:01:00 IEEE 802.11: associated (aid 1)
+1791916147.902864: 1791916147.902866: wlan0: STA 02:00:00:00:01:00 MLME: MLME-ASSOCIATE.indication(02:00:00:00:01:00)
+1791916147.902893: 1791916147.902894: wlan0: STA 02:00:00:00:01:00 MLME: MLME-DELETEKEYS.request(02:00:00:00:01:00)
+1791916147.902927: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=0 addr=0x562e86218ae0 key_idx=0 set_tx=1 seq_len=0 key_len=0 key_flag=0x20 link_id=-1
+1791916147.902941: nl80211: DEL_KEY
+1791916147.902959:    addr=02:00:00:00:01:00
+1791916147.902969:    pairwise key
+1791916147.903020: 1791916147.903021: wlan0: STA 02:00:00:00:01:00 IEEE 802.11: binding station to interface 'wlan0'
+1791916147.903063: nl80211: wlan0[8]: set_sta_vlan(02:00:00:00:01:00, ifname=wlan0[8], vlan_id=0)
+1791916147.903111: nl80211: Set STA flags - ifname=wlan0 addr=02:00:00:00:01:00 total_flags=0x6c flags_or=0xc flags_and=0xfffffffc authorized=0
+1791916147.903147: 1791916147.903147: wlan0: STA 02:00:00:00:01:00 WPA: event 1 notification
+1791916147.903171: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=0 addr=0x562e86218ae0 key_idx=0 set_tx=1 seq_len=0 key_len=0 key_flag=0x20 link_id=-1
+1791916147.903179: nl80211: DEL_KEY
+1791916147.903186:    addr=02:00:00:00:01:00
+1791916147.903192:    pairwise key
+1791916147.903219: IEEE 802.1X: Ignore STA - 802.1X not enabled or forced for WPS
+1791916147.903231: 1791916147.903231: wlan0: STA 02:00:00:00:01:00 WPA: start authentication
+1791916147.903237: WPA: 02:00:00:00:01:00 WPA_PTK entering state INITIALIZE
+1791916147.903260: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=0 addr=0x562e86218ae0 key_idx=0 set_tx=1 seq_len=0 key_len=0 key_flag=0x20 link_id=-1
+1791916147.903267: nl80211: DEL_KEY
+1791916147.903276:    addr=02:00:00:00:01:00
+1791916147.903282:    pairwise key
+1791916147.903308: nl80211: Set STA flags - ifname=wlan0 addr=02:00:00:00:01:00 total_flags=0x6c flags_or=0x0 flags_and=0xfffffffe authorized=0
+1791916147.903354: 1791916147.903354: wlan0: STA 02:00:00:00:01:00 IEEE 802.1X: unauthorizing port
+1791916147.903364: WPA: 02:00:00:00:01:00 WPA_PTK_GROUP entering state IDLE
+1791916147.903371: WPA: 02:00:00:00:01:00 WPA_PTK entering state AUTHENTICATION
+1791916147.903378: WPA: 02:00:00:00:01:00 WPA_PTK entering state AUTHENTICATION2
+1791916147.903396: WPA: Re-initialize GMK/Counter on first station
+1791916147.903402: Get randomness: len=32 entropy=4
+1791916147.903448: GMK - hexdump(len=32): ea 69 84 0e 35 96 9f ca 5b 81 57 af 7b 26 73 59 fc 17 06 33 42 5f bd 8f cc 65 e7 72 d2 54 d8 13
+1791916147.903456: Get randomness: len=32 entropy=0
+1791916147.903487: Key Counter - hexdump(len=32): 72 07 6b 28 b8 12 c8 df 7e 6d f7 eb b7 61 d2 31 43 4a e9 ad 1a cf 36 8f 5e 62 3a b2 2c 8d 83 44
+1791916147.903492: Get randomness: len=16 entropy=0
+1791916147.903522: GTK - hexdump(len=16): 4c a6 e4 f4 f9 29 0e 0d 90 dc b2 6e f7 8b c4 66
+1791916147.903527: Get randomness: len=16 entropy=0
+1791916147.903555: IGTK - hexdump(len=16): 3a 43 3a 85 d6 a1 c4 5e 92 c4 e5 dd dd bd fd 22
+1791916147.903569: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=3 addr=0x562e5dbe1808 key_idx=2 set_tx=1 seq_len=0 key_len=16 key_flag=0x1a link_id=-1
+1791916147.903575: nl80211: NEW_KEY
+1791916147.903578: nl80211: KEY_DATA - hexdump(len=16): 4c a6 e4 f4 f9 29 0e 0d 90 dc b2 6e f7 8b c4 66
+1791916147.903582:    broadcast key
+1791916147.903648: nl80211: NL80211_CMD_SET_KEY - default key
+1791916147.903686: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=4 addr=0x562e5dbe1808 key_idx=5 set_tx=1 seq_len=0 key_len=16 key_flag=0x1a link_id=-1
+1791916147.903692: nl80211: NEW_KEY
+1791916147.903695: nl80211: KEY_DATA - hexdump(len=16): 3a 43 3a 85 d6 a1 c4 5e 92 c4 e5 dd dd bd fd 22
+1791916147.903703:    broadcast key
+1791916147.903755: nl80211: NL80211_CMD_SET_KEY - default key
+1791916147.903797: Get randomness: len=32 entropy=0
+1791916147.903836: WPA: Assign ANonce - hexdump(len=32): 23 4a 4e 84 fc b1 bd e5 53 4d e6 a6 52 5a ea 86 42 b2 e8 e4 74 06 7b 7d 89 e9 3f 6b e6 35 c6 99
+1791916147.903841: WPA: 02:00:00:00:01:00 WPA_PTK entering state INITPSK
+1791916147.903846: WPA: 02:00:00:00:01:00 WPA_PTK entering state PTKSTART
+1791916147.903851: 1791916147.903851: wlan0: STA 02:00:00:00:01:00 WPA: sending 1/4 msg of 4-Way Handshake
+1791916147.903854: RSN: Message 1/4 PMKID from SAE - hexdump(len=16): 13 e9 19 cb 2f 65 e2 6f 38 90 56 08 7f 8b 71 a0
+1791916147.903858: WPA: Send EAPOL(version=0 secure=0 mic=0 ack=1 install=0 pairwise=1 kde_len=22 keyidx=0 encr=0)
+1791916147.903861: WPA: Replay Counter - hexdump(len=8): 00 00 00 00 00 00 00 01
+1791916147.903865: Send EAPOL-Key msg - hexdump(len=121): 02 03 00 75 02 00 88 00 10 00 00 00 00 00 00 00 01 23 4a 4e 84 fc b1 bd e5 53 4d e6 a6 52 5a ea 86 42 b2 e8 e4 74 06 7b 7d 89 e9 3f 6b e6 35 c6 99 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 16 dd 14 00 0f ac 04 13 e9 19 cb 2f 65 e2 6f 38 90 56 08 7f 8b 71 a0
+1791916147.903877: nl80211: Send over control port dest=02:00:00:00:01:00 proto=0x888e len=121 no_encrypt=1
+1791916147.903916: nl80211: tx_control_port cookie=0x3ad
+1791916147.903921: WPA: Use EAPOL-Key timeout of 100 ms (retry counter 1)
+1791916147.903925: wlan0: hostapd_new_assoc_sta: reschedule ap_handle_timer timeout for 02:00:00:00:01:00 (300 seconds - ap_max_inactivity)
+1791916147.903933: nl80211: Event message available
+1791916147.903941: nl80211: Drv Event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) received for wlan0
+1791916147.903944: nl80211: Control port TX status (ack=1), cookie=941
+1791916147.903948: wlan0: Event EAPOL_TX_STATUS (37) received
+1791916147.903951: IEEE 802.1X: 02:00:00:00:01:00 TX status - version=2 type=3 length=117 - ack=1
+1791916147.903954: WPA: EAPOL-Key TX status for STA 02:00:00:00:01:00 ack=1
+1791916147.903957: WPA: Increase initial EAPOL-Key 1/4 timeout by 1000 ms because of acknowledged frame
+1791916147.904327: nl80211: Event message available
+1791916147.904354: nl80211: BSS Event 129 (NL80211_CMD_CONTROL_PORT_FRAME) received for wlan0
+1791916147.904359: wlan0: Event EAPOL_RX (23) received
+1791916147.904363: IEEE 802.1X: 130 bytes from 02:00:00:00:01:00 (encrypted=0)
+1791916147.904367:    IEEE 802.1X: version=1 type=3 length=126
+1791916147.904370: WPA: RX EAPOL data - hexdump(len=130): 01 03 00 7e 02 01 08 00 00 00 00 00 00 00 00 00 01 e1 bc 62 43 a9 20 66 bb 6b d1 94 b5 3b 68 ee 97 50 bb 44 e8 52 1f e0 33 35 a8 52 79 1b 5b bf a9 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7c cc a1 d4 ea 4a 8e 58 8e cf ee bb 9d 4f 7a 37 00 1f 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 00 00 00 0f ac 06 f4 01 20
+1791916147.904390: WPA: Received EAPOL-Key from 02:00:00:00:01:00 key_info=0x108 type=2 mic_len=16 key_data_length=31
+1791916147.904394: WPA: EAPOL-Key header (ending before Key MIC) - hexdump(len=77): 02 01 08 00 00 00 00 00 00 00 00 00 01 e1 bc 62 43 a9 20 66 bb 6b d1 94 b5 3b 68 ee 97 50 bb 44 e8 52 1f e0 33 35 a8 52 79 1b 5b bf a9 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791916147.904401: WPA: EAPOL-Key Key MIC - hexdump(len=16): 7c cc a1 d4 ea 4a 8e 58 8e cf ee bb 9d 4f 7a 37
+1791916147.904405: WPA: Received Key Nonce - hexdump(len=32): e1 bc 62 43 a9 20 66 bb 6b d1 94 b5 3b 68 ee 97 50 bb 44 e8 52 1f e0 33 35 a8 52 79 1b 5b bf a9
+1791916147.904409: WPA: Received Replay Counter - hexdump(len=8): 00 00 00 00 00 00 00 01
+1791916147.904418: 1791916147.904418: wlan0: STA 02:00:00:00:01:00 WPA: received EAPOL-Key frame (2/4 Pairwise)
+1791916147.904421: WPA: 02:00:00:00:01:00 WPA_PTK entering state PTKCALCNEGOTIATING
+1791916147.904428: WPA: PTK derivation using PRF(SHA256)
+1791916147.904440: WPA: PTK derivation - A1=02:00:00:00:00:00 A2=02:00:00:00:01:00
+1791916147.904443: WPA: Nonce1 - hexdump(len=32): 23 4a 4e 84 fc b1 bd e5 53 4d e6 a6 52 5a ea 86 42 b2 e8 e4 74 06 7b 7d 89 e9 3f 6b e6 35 c6 99
+1791916147.904448: WPA: Nonce2 - hexdump(len=32): e1 bc 62 43 a9 20 66 bb 6b d1 94 b5 3b 68 ee 97 50 bb 44 e8 52 1f e0 33 35 a8 52 79 1b 5b bf a9
+1791916147.904452: WPA: PMK - hexdump(len=32): c9 7b d9 52 4e 7b c3 d8 40 fb 70 bf 76 7f 47 bf 58 98 90 df 54 a6 f4 67 b6 03 e8 ee dd dc 96 e6
+1791916147.904457: WPA: PTK - hexdump(len=48): be b0 95 7e cf e1 61 ad 26 26 66 5c 8f a6 1f 51 23 71 e7 78 d3 4b 14 54 ca 36 7b 8b f6 18 64 39 08 e2 96 ba e9 e5 7c 59 3a f6 5d 60 21 fa fc 14
+1791916147.904462: WPA: KCK - hexdump(len=16): be b0 95 7e cf e1 61 ad 26 26 66 5c 8f a6 1f 51
+1791916147.904466: WPA: KEK - hexdump(len=16): 23 71 e7 78 d3 4b 14 54 ca 36 7b 8b f6 18 64 39
+1791916147.904469: WPA: TK - hexdump(len=16): 08 e2 96 ba e9 e5 7c 59 3a f6 5d 60 21 fa fc 14
+1791916147.904473: WPA: EAPOL-Key MIC using AES-CMAC (AKM-defined - SAE)
+1791916147.904484: WPA: RSN IE in EAPOL-Key - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 00 00 00 0f ac 06
+1791916147.904489: WPA: RSNXE in EAPOL-Key - hexdump(len=3): f4 01 20
+1791916147.904492: WPA: 02:00:00:00:01:00 WPA_PTK entering state PTKCALCNEGOTIATING2
+1791916147.904495: WPA: 02:00:00:00:01:00 WPA_PTK entering state PTKINITNEGOTIATING
+1791916147.904534: 1791916147.904534: wlan0: STA 02:00:00:00:01:00 WPA: sending 3/4 msg of 4-Way Handshake
+1791916147.904547: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=3 addr=0x562e86218ae0 key_idx=0 set_tx=0 seq_len=0 key_len=16 key_flag=0xa4 link_id=-1
+1791916147.904553: nl80211: set_key for the next TK for RX-only - ignored
+1791916147.904577: WPA: Send EAPOL(version=0 secure=1 mic=1 ack=1 install=1 pairwise=1 kde_len=79 keyidx=0 encr=1)
+1791916147.904581: WPA: Replay Counter - hexdump(len=8): 00 00 00 00 00 00 00 02
+1791916147.904584: Plaintext EAPOL-Key Key Data (+ padding) - hexdump(len=88): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 f4 01 20 dd 16 00 0f ac 01 02 00 4c a6 e4 f4 f9 29 0e 0d 90 dc b2 6e f7 8b c4 66 dd 1c 00 0f ac 09 05 00 00 00 00 00 00 00 3a 43 3a 85 d6 a1 c4 5e 92 c4 e5 dd dd bd fd 22 dd 00 00 00 00 00 00 00 00
+1791916147.904593: RSN: AES-WRAP using KEK - hexdump(len=16): 23 71 e7 78 d3 4b 14 54 ca 36 7b 8b f6 18 64 39
+1791916147.904615: RSN: Encrypted Key Data from AES-WRAP - hexdump(len=88): fc 4e 2f 5b 5e c2 1b 17 50 6e dd 42 1a 0a 13 1f 89 dc 12 ff 8b a0 74 98 68 77 3f 58 b7 9e 8e 91 78 4e a5 54 f2 04 17 2f 6d 18 b0 1d 79 ce ce 9a a9 37 08 62 08 82 bd 8c 3f ad dd 4f f5 77 17 b9 4d 2d 4d 86 2a 67 f0 85 34 9c fa 93 f0 da 18 79 4e 83 cd 68 ad bc da 0e
+1791916147.904630: WPA: EAPOL-Key MIC using AES-CMAC (AKM-defined - SAE)
+1791916147.904636: Send EAPOL-Key msg - hexdump(len=187): 02 03 00 b7 02 13 c8 00 10 00 00 00 00 00 00 00 02 23 4a 4e 84 fc b1 bd e5 53 4d e6 a6 52 5a ea 86 42 b2 e8 e4 74 06 7b 7d 89 e9 3f 6b e6 35 c6 99 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 b7 cf 7c ef 59 b5 0e 17 5b 77 3e 89 33 82 bd f6 00 58 fc 4e 2f 5b 5e c2 1b 17 50 6e dd 42 1a 0a 13 1f 89 dc 12 ff 8b a0 74 98 68 77 3f 58 b7 9e 8e 91 78 4e a5 54 f2 04 17 2f 6d 18 b0 1d 79 ce ce 9a a9 37 08 62 08 82 bd 8c 3f ad dd 4f f5 77 17 b9 4d 2d 4d 86 2a 67 f0 85 34 9c fa 93 f0 da 18 79 4e 83 cd 68 ad bc da 0e
+1791916147.904651: nl80211: Send over control port dest=02:00:00:00:01:00 proto=0x888e len=187 no_encrypt=1
+1791916147.904688: nl80211: tx_control_port cookie=0x3ae
+1791916147.904696: WPA: Use EAPOL-Key timeout of 100 ms (retry counter 1)
+1791916147.904721: nl80211: Event message available
+1791916147.904727: nl80211: Drv Event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) received for wlan0
+1791916147.904730: nl80211: Control port TX status (ack=1), cookie=942
+1791916147.904735: wlan0: Event EAPOL_TX_STATUS (37) received
+1791916147.904738: IEEE 802.1X: 02:00:00:00:01:00 TX status - version=2 type=3 length=183 - ack=1
+1791916147.904741: WPA: EAPOL-Key TX status for STA 02:00:00:00:01:00 ack=1
+1791916147.905011: nl80211: Event message available
+1791916147.905036: nl80211: BSS Event 129 (NL80211_CMD_CONTROL_PORT_FRAME) received for wlan0
+1791916147.905051: wlan0: Event EAPOL_RX (23) received
+1791916147.905055: IEEE 802.1X: 99 bytes from 02:00:00:00:01:00 (encrypted=0)
+1791916147.905059:    IEEE 802.1X: version=1 type=3 length=95
+1791916147.905062: WPA: RX EAPOL data - hexdump(len=99): 01 03 00 5f 02 03 08 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 b2 3f 78 d5 dd 2e ea dc f4 dd 89 87 4d 4c e0 9c 00 00
+1791916147.905072: WPA: Received EAPOL-Key from 02:00:00:00:01:00 key_info=0x308 type=2 mic_len=16 key_data_length=0
+1791916147.905075: WPA: EAPOL-Key header (ending before Key MIC) - hexdump(len=77): 02 03 08 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791916147.905083: WPA: EAPOL-Key Key MIC - hexdump(len=16): b2 3f 78 d5 dd 2e ea dc f4 dd 89 87 4d 4c e0 9c
+1791916147.905086: WPA: Received Key Nonce - hexdump(len=32): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791916147.905091: WPA: Received Replay Counter - hexdump(len=8): 00 00 00 00 00 00 00 02
+1791916147.905095: 1791916147.905095: wlan0: STA 02:00:00:00:01:00 WPA: received EAPOL-Key frame (4/4 Pairwise)
+1791916147.905098: WPA: EAPOL-Key MIC using AES-CMAC (AKM-defined - SAE)
+1791916147.905108: WPA: 02:00:00:00:01:00 WPA_PTK entering state PTKINITDONE
+1791916147.905141: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=3 addr=0x562e86218ae0 key_idx=0 set_tx=1 seq_len=0 key_len=16 key_flag=0x2c link_id=-1
+1791916147.905145: nl80211: NEW_KEY
+1791916147.905149: nl80211: KEY_DATA - hexdump(len=16): 08 e2 96 ba e9 e5 7c 59 3a f6 5d 60 21 fa fc 14
+1791916147.905152:    addr=02:00:00:00:01:00
+1791916147.905155:    pairwise key
+1791916147.905211: Added PTKSA cache entry addr=02:00:00:00:01:00 cipher=16
+1791916147.905218: nl80211: Set STA flags - ifname=wlan0 addr=02:00:00:00:01:00 total_flags=0x6d flags_or=0x1 flags_and=0xffffffff authorized=1
+1791916147.905243: wlan0: AP-STA-CONNECTED 02:00:00:00:01:00
+1791916147.905253: 1791916147.905253: wlan0: STA 02:00:00:00:01:00 IEEE 802.1X: authorizing port
+1791916147.905259: 1791916147.905259: wlan0: STA 02:00:00:00:01:00 RADIUS: starting accounting session 78D39536C5DF108C
+1791916147.905281: 1791916147.905281: wlan0: STA 02:00:00:00:01:00 WPA: pairwise key handshake completed (RSN)
+1791916147.905288: wlan0: EAPOL-4WAY-HS-COMPLETED 02:00:00:00:01:00
+1791916150.089271: RTM_NEWLINK: ifi_index=11 ifname=hwsim0 operstate=0 linkmode=0 ifi_family=0 ifi_flags=0x11043 ([UP][RUNNING][LOWER_UP])
+1791916150.165493: nl80211: Event message available
+1791916150.165521: nl80211: BSS Event 59 (NL80211_CMD_FRAME) received for wlan0
+1791916150.165527: nl80211: MLME event 59 (NL80211_CMD_FRAME) on wlan0(02:00:00:00:00:00) A1=02:00:00:00:00:00 A2=02:00:00:00:01:00 on link_id=-1
+1791916150.165531: nl80211: MLME event frame - hexdump(len=26): c0 40 3a 01 02 00 00 00 00 00 02 00 00 00 01 00 02 00 00 00 00 00 a0 78 03 00
+1791916150.165536: nl80211: Frame event
+1791916150.165540: nl80211: RX frame da=02:00:00:00:00:00 sa=02:00:00:00:01:00 bssid=02:00:00:00:00:00 freq=2412 ssi_signal=-30 fc=0x40c0 seq_ctrl=0x78a0 stype=12 (WLAN_FC_STYPE_DEAUTH) len=26
+1791916150.165546: wlan0: Event RX_MGMT (18) received
+1791916150.165551: wlan0: mgmt::deauth
+1791916150.165554: Flush PTKSA cache entry for 02:00:00:00:01:00
+1791916150.165560: wlan0: deauthentication: STA=02:00:00:00:01:00 reason_code=3
+1791916150.165565: wlan0: AP-STA-DISCONNECTED 02:00:00:00:01:00
+1791916150.165569: nl80211: Set STA flags - ifname=wlan0 addr=02:00:00:00:01:00 total_flags=0xc flags_or=0xc flags_and=0xfffffffc authorized=0
+1791916150.182428: 1791916150.182430: wlan0: STA 02:00:00:00:01:00 WPA: event 3 notification
+1791916150.182482: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=0 addr=0x562e86218ae0 key_idx=0 set_tx=1 seq_len=0 key_len=0 key_flag=0x20 link_id=-1
+1791916150.182492: nl80211: DEL_KEY
+1791916150.182501:    addr=02:00:00:00:01:00
+1791916150.182508:    pairwise key
+1791916150.191560: WPA: 02:00:00:00:01:00 WPA_PTK entering state DISCONNECTED
+1791916150.191572: WPA: 02:00:00:00:01:00 WPA_PTK entering state INITIALIZE
+1791916150.191590: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=0 addr=0x562e86218ae0 key_idx=0 set_tx=1 seq_len=0 key_len=0 key_flag=0x20 link_id=-1
+1791916150.191596: nl80211: DEL_KEY
+1791916150.191600:    addr=02:00:00:00:01:00
+1791916150.191603:    pairwise key
+1791916150.191623: nl80211: Set STA flags - ifname=wlan0 addr=02:00:00:00:01:00 total_flags=0xc flags_or=0x0 flags_and=0xfffffffe authorized=0
+1791916150.191641: 1791916150.191641: wlan0: STA 02:00:00:00:01:00 IEEE 802.1X: unauthorizing port
+1791916150.191646: 1791916150.191646: wlan0: STA 02:00:00:00:01:00 IEEE 802.11: deauthenticated
+1791916150.191652: 1791916150.191652: wlan0: STA 02:00:00:00:01:00 MLME: MLME-DEAUTHENTICATE.indication(02:00:00:00:01:00, 3)
+1791916150.191657: 1791916150.191657: wlan0: STA 02:00:00:00:01:00 MLME: MLME-DELETEKEYS.request(02:00:00:00:01:00)
+1791916150.191670: wpa_driver_nl80211_set_key: ifindex=8 (wlan0) alg=0 addr=0x562e86218ae0 key_idx=0 set_tx=1 seq_len=0 key_len=0 key_flag=0x20 link_id=-1
+1791916150.191677: nl80211: DEL_KEY
+1791916150.191680:    addr=02:00:00:00:01:00
+1791916150.191684:    pairwise key
+1791916150.191698: nl80211: Set STA flags - ifname=wlan0 addr=02:00:00:00:01:00 total_flags=0xc flags_or=0xc flags_and=0xfffffffc authorized=0
+1791916150.205607: nl80211: sta_remove -> DEL_STATION wlan0 02:00:00:00:01:00 --> 0 (Success)
+1791916150.205628: ap_free_sta: cancel ap_handle_timer for 02:00:00:00:01:00
+1791916150.205662: Signal 15 received - terminating
+1791916150.205670: hostapd_interface_deinit_free(0x562e8619dae0)
+1791916150.205676: hostapd_interface_deinit_free: num_bss=1 conf->num_bss=1
+1791916150.205682: hostapd_interface_deinit(0x562e8619dae0)
+1791916150.205688: wlan0: interface state ENABLED->DISABLED
+1791916150.205694: hostapd_bss_deinit: deinit bss wlan0
+1791916150.205702: wlan0: Deauthenticate all stations
+1791916150.205709: nl80211: send_mlme - da=ff:ff:ff:ff:ff:ff sa=02:00:00:00:00:00 bssid=02:00:00:00:00:00 noack=0 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0xc0 (WLAN_FC_STYPE_DEAUTH) nlmode=3
+1791916150.205718: nl80211: send_mlme - Use bss->freq=2412
+1791916150.205747: nl80211: send_mlme -> send_frame_cmd
+1791916150.205756: nl80211: CMD_FRAME freq=2412 wait=0 no_cck=0 no_ack=0 offchanok=0
+1791916150.205763: CMD_FRAME - hexdump(len=26): c0 00 00 00 ff ff ff ff ff ff 02 00 00 00 00 00 02 00 00 00 00 00 00 00 03 00
+1791916150.205852: nl80211: Frame TX command accepted; cookie 0x3af
+1791916150.205864: wlan0: AP-DISABLED 
+1791916150.205870: hostapd_cleanup(hapd=0x562e8619ef50 (wlan0))
+1791916150.205876: wlan0: CTRL-EVENT-TERMINATING 
+1791916150.205935: hostapd_free_hapd_data(wlan0)
+1791916150.205957: PTKSA: Deinit. n_ptksa=0
+1791916150.205973: hostapd_interface_deinit_free: driver=0x562e5dc1b840 drv_priv=0x562e861aa070 -> hapd_deinit
+1791916150.205979: nl80211: deinit ifname=wlan0 disabled_11b_rates=0
+1791916150.205986: nl80211: Remove beacon (ifindex=8)
+1791916150.214599: netlink: Operstate: ifindex=8 linkmode=0 (kernel-control), operstate=6 (IF_OPER_UP)
+1791916150.214623: nl80211: Set mode ifindex 8 iftype 2 (STATION)
+1791916150.226634: nl80211: Teardown AP(wlan0) - device_ap_sme=0
+1791916150.226644: nl80211: Unsubscribe mgmt frames handle 0x8888dea60e920b89 (AP teardown)
+1791916150.226668: hostapd_interface_free(0x562e8619dae0)
+1791916150.226672: hostapd_interface_free: free hapd 0x562e8619ef50
+1791916150.226676: hostapd_cleanup_iface(0x562e8619dae0)
+1791916150.226679: hostapd_cleanup_iface_partial(0x562e8619dae0)
+1791916150.226692: hostapd_cleanup_iface: free iface=0x562e8619dae0

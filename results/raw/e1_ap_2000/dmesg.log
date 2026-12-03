@@ -1,0 +1,150 @@
+[27350.072814] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27350.072821] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27350.615078] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27350.615085] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27351.658969] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27351.658978] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27353.684248] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27354.238287] hwsim0: left promiscuous mode
+[27355.696573] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27355.696623] wlan1: authentication with 72:20:aa:1e:49:0b timed out
+[27356.087593] hwsim0: entered promiscuous mode
+[27356.852909] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27356.852915] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27356.991740] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27356.991747] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27357.534451] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27357.534458] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27358.579510] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27358.579517] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27360.624807] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27361.172867] hwsim0: left promiscuous mode
+[27362.673712] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27362.673753] wlan1: authentication with 72:20:aa:1e:49:0b timed out
+[27363.014621] hwsim0: entered promiscuous mode
+[27364.426615] hwsim0: left promiscuous mode
+[27366.251786] hwsim0: entered promiscuous mode
+[27367.660489] hwsim0: left promiscuous mode
+[27369.518944] hwsim0: entered promiscuous mode
+[27370.931468] hwsim0: left promiscuous mode
+[27372.764862] hwsim0: entered promiscuous mode
+[27374.174613] hwsim0: left promiscuous mode
+[27376.021558] hwsim0: entered promiscuous mode
+[27377.430604] hwsim0: left promiscuous mode
+[27379.267744] hwsim0: entered promiscuous mode
+[27380.679688] hwsim0: left promiscuous mode
+[27382.520883] hwsim0: entered promiscuous mode
+[27383.929069] hwsim0: left promiscuous mode
+[27385.778829] hwsim0: entered promiscuous mode
+[27386.575904] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27386.575910] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27386.577858] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27386.577863] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27386.578035] wlan1: authenticated
+[27386.579185] wlan1: associate with 72:20:aa:1e:49:0b (try 1/3)
+[27386.579415] wlan1: RX AssocResp from 72:20:aa:1e:49:0b (capab=0x411 status=0 aid=1)
+[27386.579442] wlan1: associated
+[27391.019721] hwsim0: left promiscuous mode
+[27391.185814] wlan1: deauthenticating from 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27392.853592] hwsim0: entered promiscuous mode
+[27393.650553] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27393.650562] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27395.668641] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27397.681597] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27398.100469] hwsim0: left promiscuous mode
+[27398.268073] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27399.941612] hwsim0: entered promiscuous mode
+[27400.742197] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27400.742204] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27402.801518] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27404.849611] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27405.190907] hwsim0: left promiscuous mode
+[27405.354817] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27407.025354] hwsim0: entered promiscuous mode
+[27407.819710] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27407.819718] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27409.841803] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27411.848177] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27412.271481] hwsim0: left promiscuous mode
+[27412.438011] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27414.114015] hwsim0: entered promiscuous mode
+[27414.906905] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27414.906912] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27416.945865] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27418.993982] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27419.359388] hwsim0: left promiscuous mode
+[27419.526253] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27421.194789] hwsim0: entered promiscuous mode
+[27421.983297] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27421.983304] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27423.986155] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27426.034097] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27426.440232] hwsim0: left promiscuous mode
+[27426.608313] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27428.283840] hwsim0: entered promiscuous mode
+[27429.099412] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27429.099419] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27431.154156] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27433.202207] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27433.560591] hwsim0: left promiscuous mode
+[27433.726439] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27435.401255] hwsim0: entered promiscuous mode
+[27436.225355] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27436.225362] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27438.258322] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27440.306341] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27440.676768] hwsim0: left promiscuous mode
+[27440.839590] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27442.505652] hwsim0: entered promiscuous mode
+[27443.323971] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27443.323977] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27445.333755] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27447.346545] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27447.777508] hwsim0: left promiscuous mode
+[27447.941518] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27449.613422] hwsim0: entered promiscuous mode
+[27450.428732] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27450.428740] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27452.466588] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27454.515021] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27454.893932] hwsim0: left promiscuous mode
+[27455.043970] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27456.710961] hwsim0: entered promiscuous mode
+[27457.533987] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27457.533995] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27459.567530] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27461.615645] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27461.972947] hwsim0: left promiscuous mode
+[27462.140137] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27463.816401] hwsim0: entered promiscuous mode
+[27464.629078] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27464.629086] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27466.633350] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27468.659906] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27469.086179] hwsim0: left promiscuous mode
+[27469.250359] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27470.923402] hwsim0: entered promiscuous mode
+[27471.743001] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27471.743008] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27473.779061] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27475.827212] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27476.192519] hwsim0: left promiscuous mode
+[27476.358505] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27478.036330] hwsim0: entered promiscuous mode
+[27478.849994] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27478.850000] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27480.867261] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27482.915302] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27483.311399] hwsim0: left promiscuous mode
+[27483.474681] wlan1: aborting authentication with 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)
+[27567.869470] hwsim0: entered promiscuous mode
+[27568.628605] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27568.628611] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27568.776231] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27568.776237] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27569.319179] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27569.319186] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27570.366305] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27570.366313] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27572.405097] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27572.953827] hwsim0: left promiscuous mode

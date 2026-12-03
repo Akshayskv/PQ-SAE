@@ -1,0 +1,4 @@
+==> sudo privileges required for mac80211_hwsim / netns operations...
+sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+sudo: a password is required
+ERROR: Failed to obtain sudo privileges. Cannot continue.

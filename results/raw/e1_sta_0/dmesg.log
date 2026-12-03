@@ -1,0 +1,150 @@
+[24219.362646] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[24219.372938] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=1)
+[24219.386150] wlo1: associated
+[24219.444208] wlo1: Limiting TX power to 36 (36 - 0) dBm as advertised by c8:a6:08:98:8f:70
+[24219.527939] wlo1: deauthenticated from c8:a6:08:98:8f:70 (Reason: 23=IEEE8021X_FAILED)
+[24232.719251] wlo1: authenticate with c0:c7:0a:91:b3:50 (local address=4c:23:38:32:d1:87)
+[24232.727126] wlo1: send auth to c0:c7:0a:91:b3:50 (try 1/3)
+[24232.730499] wlo1: authenticated
+[24232.731864] wlo1: associate with c0:c7:0a:91:b3:50 (try 1/3)
+[24232.740000] wlo1: RX AssocResp from c0:c7:0a:91:b3:50 (capab=0x1511 status=0 aid=3)
+[24232.749175] wlo1: associated
+[24232.805792] wlo1: Limiting TX power to 30 (30 - 0) dBm as advertised by c0:c7:0a:91:b3:50
+[24232.812436] wlo1: deauthenticated from c0:c7:0a:91:b3:50 (Reason: 23=IEEE8021X_FAILED)
+[24246.763345] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[24246.772231] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[24246.775798] wlo1: authenticated
+[24246.776154] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[24246.784862] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=1)
+[24246.793281] wlo1: associated
+[24246.831810] wlo1: deauthenticated from c8:a6:08:98:8f:70 (Reason: 23=IEEE8021X_FAILED)
+[24271.767060] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[24271.776001] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[24271.779327] wlo1: authenticated
+[24271.780875] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[24271.789061] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=1)
+[24271.799001] wlo1: associated
+[24271.834916] wlo1: deauthenticated from c8:a6:08:98:8f:70 (Reason: 23=IEEE8021X_FAILED)
+[27241.639915] wlo1: authenticate with c8:a6:08:98:8f:70 (local address=4c:23:38:32:d1:87)
+[27241.648080] wlo1: send auth to c8:a6:08:98:8f:70 (try 1/3)
+[27241.652876] wlo1: authenticated
+[27241.653208] wlo1: associate with c8:a6:08:98:8f:70 (try 1/3)
+[27241.661838] wlo1: RX AssocResp from c8:a6:08:98:8f:70 (capab=0x1511 status=0 aid=4)
+[27241.671320] wlo1: associated
+[27241.747335] wlo1: Limiting TX power to 36 (36 - 0) dBm as advertised by c8:a6:08:98:8f:70
+[27314.587054] hwsim0: entered promiscuous mode
+[27315.348453] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27315.348459] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27315.499024] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27315.499032] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27316.040989] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27316.040997] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27317.082290] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27317.082298] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27319.087776] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27319.663285] hwsim0: left promiscuous mode
+[27321.135853] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27321.135896] wlan1: authentication with 72:20:aa:1e:49:0b timed out
+[27321.505531] hwsim0: entered promiscuous mode
+[27322.265028] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27322.265034] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27322.449631] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27322.449639] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27322.996117] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27322.996125] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27324.037756] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27324.037763] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27326.063984] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27326.598002] hwsim0: left promiscuous mode
+[27328.113013] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27328.113094] wlan1: authentication with 72:20:aa:1e:49:0b timed out
+[27328.437111] hwsim0: entered promiscuous mode
+[27329.199051] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27329.199063] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27329.348721] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27329.348727] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27329.899541] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27329.899549] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27330.941623] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27330.941631] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27332.976157] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27333.513160] hwsim0: left promiscuous mode
+[27335.025105] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27335.025135] wlan1: authentication with 72:20:aa:1e:49:0b timed out
+[27335.346861] hwsim0: entered promiscuous mode
+[27336.101470] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27336.101476] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27336.242998] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27336.243005] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27336.781929] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27336.781937] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27337.825948] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27337.825955] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27339.859901] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27340.425486] hwsim0: left promiscuous mode
+[27341.873254] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27341.873281] wlan1: authentication with 72:20:aa:1e:49:0b timed out
+[27342.253549] hwsim0: entered promiscuous mode
+[27343.013713] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27343.013719] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27343.160964] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27343.160971] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27343.699396] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27343.699404] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27344.742614] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27344.742621] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27346.800422] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27347.335114] hwsim0: left promiscuous mode
+[27348.849391] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27348.849427] wlan1: authentication with 72:20:aa:1e:49:0b timed out
+[27349.170975] hwsim0: entered promiscuous mode
+[27349.930882] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27349.930889] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27350.072814] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27350.072821] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27350.615078] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27350.615085] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27351.658969] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27351.658978] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27353.684248] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27354.238287] hwsim0: left promiscuous mode
+[27355.696573] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27355.696623] wlan1: authentication with 72:20:aa:1e:49:0b timed out
+[27356.087593] hwsim0: entered promiscuous mode
+[27356.852909] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27356.852915] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27356.991740] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27356.991747] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27357.534451] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27357.534458] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27358.579510] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27358.579517] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27360.624807] wlan1: send auth to 72:20:aa:1e:49:0b (try 2/3)
+[27361.172867] hwsim0: left promiscuous mode
+[27362.673712] wlan1: send auth to 72:20:aa:1e:49:0b (try 3/3)
+[27362.673753] wlan1: authentication with 72:20:aa:1e:49:0b timed out
+[27363.014621] hwsim0: entered promiscuous mode
+[27364.426615] hwsim0: left promiscuous mode
+[27366.251786] hwsim0: entered promiscuous mode
+[27367.660489] hwsim0: left promiscuous mode
+[27369.518944] hwsim0: entered promiscuous mode
+[27370.931468] hwsim0: left promiscuous mode
+[27372.764862] hwsim0: entered promiscuous mode
+[27374.174613] hwsim0: left promiscuous mode
+[27376.021558] hwsim0: entered promiscuous mode
+[27377.430604] hwsim0: left promiscuous mode
+[27379.267744] hwsim0: entered promiscuous mode
+[27380.679688] hwsim0: left promiscuous mode
+[27382.520883] hwsim0: entered promiscuous mode
+[27383.929069] hwsim0: left promiscuous mode
+[27385.778829] hwsim0: entered promiscuous mode
+[27386.575904] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27386.575910] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27386.577858] wlan1: authenticate with 72:20:aa:1e:49:0b (local address=02:00:00:00:01:00)
+[27386.577863] wlan1: send auth to 72:20:aa:1e:49:0b (try 1/3)
+[27386.578035] wlan1: authenticated
+[27386.579185] wlan1: associate with 72:20:aa:1e:49:0b (try 1/3)
+[27386.579415] wlan1: RX AssocResp from 72:20:aa:1e:49:0b (capab=0x411 status=0 aid=1)
+[27386.579442] wlan1: associated
+[27391.019721] hwsim0: left promiscuous mode
+[27391.185814] wlan1: deauthenticating from 72:20:aa:1e:49:0b by local choice (Reason: 3=DEAUTH_LEAVING)

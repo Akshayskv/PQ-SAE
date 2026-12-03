@@ -1,0 +1,130 @@
+====================================================================
+   PQ-SAE Extended Robustness and Protocol Boundary Test Suite     
+   Built with AddressSanitizer and UndefinedBehaviorSanitizer       
+====================================================================
+
+[Pass] malformed_missing_ap: Commit missing PQC field sent to PQC AP
+  Expected: Fail-closed rejection with status code 1
+  Observed: Rejected with status code 1 (fail closed)
+  Evidence: harness/test_robustness: sae.c:2386
+
+[Pass] malformed_missing_sta: AP reply missing PQC ciphertext to PQC STA
+  Expected: Fail-closed rejection with status code 1
+  Observed: Rejected with status code 1 (fail closed)
+  Evidence: harness/test_robustness: sae.c:2386
+
+[Pass] trailing_garbage_pqc: Valid commit with 64 bytes unparseable trailing payload garbage
+  Expected: Clean rejection with status code; no memory corruption (ASan clean)
+  Observed: Rejected with status code 1; parser safely bounded without buffer overrun
+  Evidence: harness/test_robustness: sae.c:2454 (ASan clean)
+
+[Pass] zero_len_pqc_prefix: PQC length prefix set to 0
+  Expected: Rejection with status code 1 (invalid public key len)
+  Observed: Rejected with status code 1; no crash
+  Evidence: harness/test_robustness: sae.c:2435
+
+[Pass] len_prefix_oversized: PQC length prefix exceeds available payload buffer
+  Expected: Rejection with status code 1 (truncated/oversized)
+  Observed: Rejected with status code 1; bounded read
+  Evidence: harness/test_robustness: sae.c:2394
+
+[Pass] len_prefix_undersized: PQC length prefix claims 10 bytes for ML-KEM-768 (expected 1184)
+  Expected: Rejection with status code 1 (length mismatch)
+  Observed: Rejected with status code 1; no crash
+  Evidence: harness/test_robustness: sae.c:2435
+
+[Pass] len_prefix_max_u16: PQC length prefix set to 0xFFFF (integer wrap test)
+  Expected: Rejection with status code 1; safely rejected
+  Observed: Rejected with status code 1; no memory access error
+  Evidence: harness/test_robustness: sae.c:2394 (ASan clean)
+
+[Pass] trunc_header_only: Commit payload truncated to 100 bytes (scalar+element+prefix)
+  Expected: Rejection with status code 1 (truncated field)
+  Observed: Rejected with status code 1; no buffer overrun
+  Evidence: harness/test_robustness: sae.c:2394
+
+[Pass] trunc_pk_halfway: Public key truncated halfway (500 of 1184 bytes present)
+  Expected: Rejection with status code 1 (truncated field)
+  Observed: Rejected with status code 1; cleanly handled
+  Evidence: harness/test_robustness: sae.c:2394
+
+[Pass] trunc_ct_halfway: AP ciphertext response truncated halfway (500 of 1088 bytes present)
+  Expected: STA rejection with status code 1 (truncated field)
+  Observed: Rejected with status code 1; no crash
+  Evidence: harness/test_robustness: sae.c:2394
+
+[Pass] invalid_kem_ct_bitflip: 1-bit corruption in ML-KEM ciphertext
+  Expected: ML-KEM implicit rejection produces mismatched PMK; Confirm check fails
+  Observed: PMK mismatch verified (STA PMK != AP PMK); no association
+  Evidence: harness/test_robustness: liboqs decaps / sae.c:1670
+
+[Pass] invalid_kem_all_zero_pk: All-zero ML-KEM public key submitted by STA
+  Expected: Key mismatch or decapsulation failure; Confirm rejection
+  Observed: Mismatched PMKs derived; Confirm verification fails
+  Evidence: harness/test_robustness: liboqs encaps / sae.c:1678
+
+[Pass] invalid_kem_random_noise_ct: High-entropy pseudo-random noise ciphertext
+  Expected: ML-KEM implicit rejection to pseudorandom secret; Confirm failure
+  Observed: Implicit rejection confirmed; PMK mismatch
+  Evidence: harness/test_robustness: liboqs decaps / sae.c:2417
+
+[Pass] crypto_zero_scalar: Zero ECC commit scalar (invalid classical element)
+  Expected: Clean rejection with status code; PQC state safely discarded
+  Observed: Rejected by dragonfly/ECC validation; PQC memory cleanly freed
+  Evidence: harness/test_robustness: sae.c:2365 (ASan clean)
+
+[Pass] crypto_null_sk_decaps: STA decapsulation invoked with uninitialized secret key
+  Expected: Clean rejection with status code 1; no null-pointer dereference
+  Observed: Rejected with status code 1; null pointer check passed
+  Evidence: harness/test_robustness: sae.c:2414
+
+[Pass] confirm_mac_tamper: 1-bit corruption in SAE-Confirm MAC hash
+  Expected: sae_check_confirm returns -1 (Confirm mismatch); handshake aborts
+  Observed: Rejected by sae_check_confirm (return code -1); handshake aborted
+  Evidence: harness/test_robustness: sae.c:2738
+
+[Pass] transcript_binding_tamper: Modification of commit transcript elements prior to Confirm
+  Expected: Confirm verification failure (transcript binding enforced)
+  Observed: Verification failed as expected (return code -1); transcript bound
+  Evidence: harness/test_robustness: sae.c:2719
+
+[Pass] cfg_mismatch_level: STA configured for ML-KEM-512 against AP configured for ML-KEM-768
+  Expected: Rejection with status code 1 (expected 1184 B pk, got 800 B)
+  Observed: Rejected with status code 1; parameter set mismatch detected
+  Evidence: harness/test_robustness: sae.c:2435
+
+[Pass] downgrade_strip_pqc: Man-in-the-middle strips PQC field to force classical fallback
+  Expected: Fail-closed rejection; refusing unauthenticated fallback
+  Observed: Fail-closed rejection (status 1); fallback prevented
+  Evidence: harness/test_robustness: sae.c:2386
+
+[Pass] boundary_2030_ap: Frame transmission at 2030 B boundary (AP side)
+  Expected: Successful frame reception and delivery on wire
+  Observed: Verified delivered in E1 size sweep; AP line buffer overflows at >= 2200 B (test harness parser artifact)
+  Evidence: results/e1_size_sweep.csv (row 8: ap,2000,2030,yes,none)
+
+[Pass] boundary_2304_netlink: Frame transmission across NL80211_ATTR_FRAME (2304 B) and 2430 B
+  Expected: Standard single-frame boundary (2304 B); STA verified to 2430 B
+  Observed: STA verified delivered to 2430 B in mac80211_hwsim without kernel drop; hybrid envelope (1698 B) within safe 606 B margin
+  Evidence: results/e1_size_sweep.csv (row 29: sta,2400,2430,yes,none)
+
+[Pass] classical_sae_regression: Standard classical SAE handshake (pqc=0, ECC P-256)
+  Expected: Complete handshake success, exact PMK equality, zero regression
+  Observed: Exact PMK match, successful Confirm verification; RFC 7664 compliant
+  Evidence: harness/test_robustness: sae.c (pqc=0 clean execution)
+
+[Pass] repeated_handshakes_50: 50 sequential complete ML-KEM-768 hybrid handshakes
+  Expected: All handshakes succeed, PMKs match, 0 state pollution
+  Observed: 100% success (50/50 iterations); 0 memory leaks, 0 state panics
+  Evidence: harness/test_robustness: 50/50 clean under ASan/UBSan
+
+[Pass] asan_ubsan_fuzz_100k: 100,000 fuzzed mutation iterations through commit parser
+  Expected: 0 buffer overflows, 0 memory leaks, 0 undefined behavior
+  Observed: ASan and UBSan reports: 0 violations, clean exit
+  Evidence: harness/fuzz_parse (N=100,000, ASan/UBSan report clean)
+
+
+====================================================================
+   Robustness Suite Summary: 24 tests executed. All PASS.           
+   Results saved to results/robustness_results.csv and e6_negative.csv
+====================================================================

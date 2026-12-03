@@ -1,0 +1,505 @@
+1791914200.066496: wpa_supplicant v2.13-devel
+1791914200.066533: random: Trying to read entropy from /dev/random
+1791914200.066548: Successfully initialized wpa_supplicant
+1791914200.066557: Initializing interface 'wlan1' conf '/home/akr/Dev/pq-sae/results/raw/e5_classical_snr25_run3/wpa_supplicant.conf' driver 'default' ctrl_interface 'N/A' bridge 'N/A'
+1791914200.066562: Configuration file '/home/akr/Dev/pq-sae/results/raw/e5_classical_snr25_run3/wpa_supplicant.conf' -> '/home/akr/Dev/pq-sae/results/raw/e5_classical_snr25_run3/wpa_supplicant.conf'
+1791914200.066570: Reading configuration file '/home/akr/Dev/pq-sae/results/raw/e5_classical_snr25_run3/wpa_supplicant.conf'
+1791914200.066593: ctrl_interface='/tmp/pqsae_ctrl_163855/wpa_supplicant'
+1791914200.066597: ctrl_interface_group='0'
+1791914200.066602: sae_pwe=2
+1791914200.066605: Line: 6 - start of a new network block
+1791914200.066610: ssid - hexdump_ascii(len=11):
+     70 71 2d 73 61 65 2d 74 65 73 74                  pq-sae-test     
+1791914200.066622: key_mgmt: 0x400
+1791914200.066625: proto: 0x2
+1791914200.066632: pairwise: 0x10
+1791914200.066636: group: 0x10
+1791914200.066639: PSK (ASCII passphrase) - hexdump_ascii(len=17):
+     73 65 63 72 65 74 70 61 73 73 77 6f 72 64 31 32   secretpassword12
+     33                                                3               
+1791914200.066650: ieee80211w=2 (0x2)
+1791914200.069172: PSK (from passphrase) - hexdump(len=32): 50 84 97 bc 84 e8 7e b8 91 80 76 91 d6 aa 45 dd f1 76 b9 37 be 92 c4 dd 1d dc 9e 41 96 91 25 97
+1791914200.069188: Priority group 0
+1791914200.069192:    id=0 ssid='pq-sae-test'
+1791914200.069203: nl80211: Kernel version: Linux 7.2.8-arch1-2 (#1 SMP PREEMPT_DYNAMIC Thu, 01 Oct 2026 17:24:20 +0000; x86_64)
+1791914200.069685: nl80211: Maximum supported attribute ID: 366
+1791914200.069755: nl80211: Initialize interface wlan1 (driver: mac80211_hwsim)
+1791914200.069811: nl80211: wlan1 wdev_id=0x200000001
+1791914200.070101: nl80211: TDLS supported
+1791914200.070108: nl80211: TDLS external setup
+1791914200.070111: nl80211: Supported cipher 00-0f-ac:1
+1791914200.070115: nl80211: Supported cipher 00-0f-ac:5
+1791914200.070117: nl80211: Supported cipher 00-0f-ac:2
+1791914200.070120: nl80211: Supported cipher 00-0f-ac:4
+1791914200.070123: nl80211: Supported cipher 00-0f-ac:10
+1791914200.070125: nl80211: Supported cipher 00-0f-ac:8
+1791914200.070128: nl80211: Supported cipher 00-0f-ac:9
+1791914200.070130: nl80211: Supported cipher 00-0f-ac:6
+1791914200.070133: nl80211: Supported cipher 00-0f-ac:13
+1791914200.070135: nl80211: Supported cipher 00-0f-ac:11
+1791914200.070138: nl80211: Supported cipher 00-0f-ac:12
+1791914200.070175: nl80211: Using driver-based off-channel TX
+1791914200.070182: nl80211: Driver-advertised extended capabilities (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1791914200.070186: nl80211: Driver-advertised extended capabilities mask (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1791914200.070189: nl80211: Supported vendor command: vendor_id=0x1374 subcmd=1
+1791914200.070192: nl80211: Supported vendor event: vendor_id=0x1374 subcmd=1
+1791914200.070196: mbssid: max interfaces 8, max profile periodicity 3
+1791914200.070203: nl80211: Use separate P2P group interface (driver advertised support)
+1791914200.070206: nl80211: use P2P_DEVICE support
+1791914200.070208: nl80211: key_mgmt=0x1f37ff2f enc=0xfef auth=0x7 flags=0xe5000d31fb5bfbe0 flags2=0xe0f008503 rrm_flags=0x10 probe_resp_offloads=0x0 max_stations=0 max_remain_on_chan=5000 max_scan_ssids=4
+1791914200.070212: nl80211: interface wlan1 in phy phy2
+1791914200.070242: nl80211: Set mode ifindex 9 iftype 2 (STATION)
+1791914200.070264: nl80211: Subscribe to mgmt frames with non-AP handle 0x556c0e295af0
+1791914200.070269: nl80211: Register frame type=0xb0 (WLAN_FC_STYPE_AUTH) nl_handle=0x556c0e295af0 match=0700 multicast=0
+1791914200.070283: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=0104 multicast=0
+1791914200.070295: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=040a multicast=0
+1791914200.070313: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=040b multicast=0
+1791914200.070324: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=040c multicast=0
+1791914200.070342: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=040d multicast=0
+1791914200.070355: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=090a multicast=0
+1791914200.070367: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=090b multicast=0
+1791914200.070378: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=090c multicast=0
+1791914200.070388: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=090d multicast=0
+1791914200.070400: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=0409506f9a09 multicast=0
+1791914200.070413: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=7f506f9a09 multicast=0
+1791914200.070424: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=0409506f9a1a multicast=0
+1791914200.070435: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=0801 multicast=0
+1791914200.070445: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=040e multicast=0
+1791914200.070456: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=06 multicast=0
+1791914200.070469: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=0a07 multicast=0
+1791914200.070480: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=0a11 multicast=0
+1791914200.070491: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=0a0b multicast=0
+1791914200.070502: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=0a1a multicast=0
+1791914200.070514: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=1101 multicast=0
+1791914200.070525: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=1102 multicast=0
+1791914200.070536: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=0505 multicast=0
+1791914200.070547: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=0500 multicast=0
+1791914200.070559: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=1301 multicast=0
+1791914200.070570: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=1305 multicast=0
+1791914200.070581: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e295af0 match=7e506f9a1a multicast=0
+1791914200.070773: nl80211: RFKILL status not available
+1791914200.070796: netlink: Operstate: ifindex=9 linkmode=1 (userspace-control), operstate=5 (IF_OPER_DORMANT)
+1791914200.070857: nl80211: QCA vendor test command response received
+1791914200.070862: nl80211: Received QCA vendor test command response - hexdump(len=8): 08 00 08 00 7d 00 00 00
+1791914200.070877: nl80211: QCA vendor test command returned 0 (Success)
+1791914200.071059: Add interface wlan1 to a new radio phy2
+1791914200.071067: PTKSA: Initializing
+1791914200.071353: nl80211: No channel number found for frequency 5900 MHz
+1791914200.071363: nl80211: No channel number found for frequency 5905 MHz
+1791914200.071367: nl80211: No channel number found for frequency 5910 MHz
+1791914200.071370: nl80211: No channel number found for frequency 5915 MHz
+1791914200.071373: nl80211: No channel number found for frequency 5920 MHz
+1791914200.071376: nl80211: No channel number found for frequency 5925 MHz
+1791914200.071412: nl80211: No channel number found for frequency 902 MHz
+1791914200.071417: nl80211: No channel number found for frequency 903 MHz
+1791914200.071426: nl80211: No channel number found for frequency 904 MHz
+1791914200.071429: nl80211: No channel number found for frequency 905 MHz
+1791914200.071432: nl80211: No channel number found for frequency 906 MHz
+1791914200.071435: nl80211: No channel number found for frequency 907 MHz
+1791914200.071438: nl80211: No channel number found for frequency 908 MHz
+1791914200.071441: nl80211: No channel number found for frequency 909 MHz
+1791914200.071444: nl80211: No channel number found for frequency 910 MHz
+1791914200.071447: nl80211: No channel number found for frequency 911 MHz
+1791914200.071450: nl80211: No channel number found for frequency 912 MHz
+1791914200.071453: nl80211: No channel number found for frequency 913 MHz
+1791914200.071457: nl80211: No channel number found for frequency 914 MHz
+1791914200.071460: nl80211: No channel number found for frequency 915 MHz
+1791914200.071463: nl80211: No channel number found for frequency 916 MHz
+1791914200.071466: nl80211: No channel number found for frequency 917 MHz
+1791914200.071469: nl80211: No channel number found for frequency 918 MHz
+1791914200.071472: nl80211: No channel number found for frequency 919 MHz
+1791914200.071475: nl80211: No channel number found for frequency 920 MHz
+1791914200.071481: nl80211: No channel number found for frequency 921 MHz
+1791914200.071491: nl80211: No channel number found for frequency 922 MHz
+1791914200.071494: nl80211: No channel number found for frequency 923 MHz
+1791914200.071497: nl80211: No channel number found for frequency 924 MHz
+1791914200.071501: nl80211: No channel number found for frequency 925 MHz
+1791914200.071504: nl80211: No channel number found for frequency 926 MHz
+1791914200.071507: nl80211: No channel number found for frequency 927 MHz
+1791914200.071532: nl80211: Regulatory information - country=00
+1791914200.071535: nl80211: 2402-2472 @ 40 MHz 20 mBm
+1791914200.071539: nl80211: 2457-2482 @ 20 MHz 20 mBm (no IR)
+1791914200.071544: nl80211: 2474-2494 @ 20 MHz 20 mBm (no OFDM) (no IR)
+1791914200.071547: nl80211: 5170-5250 @ 80 MHz 20 mBm (no IR)
+1791914200.071551: nl80211: 5250-5330 @ 80 MHz 20 mBm (DFS) (no IR)
+1791914200.071554: nl80211: 5490-5730 @ 160 MHz 20 mBm (DFS) (no IR)
+1791914200.071558: nl80211: 5735-5835 @ 80 MHz 20 mBm (no IR)
+1791914200.071561: nl80211: 57240-63720 @ 2160 MHz 0 mBm
+1791914200.071573: nl80211: Remove unsupported mode
+1791914200.071576: nl80211: Added 802.11b mode based on 802.11g information
+1791914200.071580: nl80211: Mode IEEE 802.11g: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1791914200.071588: nl80211: Mode IEEE 802.11a: 5180[NO_IR] 5200[NO_IR] 5220[NO_IR] 5240[NO_IR] 5260[NO_IR][RADAR] 5280[NO_IR][RADAR] 5300[NO_IR][RADAR] 5320[NO_IR][RADAR] 5500[NO_IR][RADAR] 5520[NO_IR][RADAR] 5540[NO_IR][RADAR] 5560[NO_IR][RADAR] 5580[NO_IR][RADAR] 5600[NO_IR][RADAR] 5620[NO_IR][RADAR] 5640[NO_IR][RADAR] 5660[NO_IR][RADAR] 5680[NO_IR][RADAR] 5700[NO_IR][RADAR] 5745[NO_IR] 5765[NO_IR] 5785[NO_IR] 5805[NO_IR] 5825[NO_IR] 5845[DISABLED] 5855[DISABLED] 5860[DISABLED] 5865[DISABLED] 5870[DISABLED] 5875[DISABLED] 5880[DISABLED] 5885[DISABLED] 5890[DISABLED] 5895[DISABLED] 5900[DISABLED] 5905[DISABLED] 5910[DISABLED] 5915[DISABLED] 5920[DISABLED] 5925[DISABLED]
+1791914200.071597: nl80211: Mode IEEE 802.11a: 5955[DISABLED] 5975[DISABLED] 5995[DISABLED] 6015[DISABLED] 6035[DISABLED] 6055[DISABLED] 6075[DISABLED] 6095[DISABLED] 6115[DISABLED] 6135[DISABLED] 6155[DISABLED] 6175[DISABLED] 6195[DISABLED] 6215[DISABLED] 6235[DISABLED] 6255[DISABLED] 6275[DISABLED] 6295[DISABLED] 6315[DISABLED] 6335[DISABLED] 6355[DISABLED] 6375[DISABLED] 6395[DISABLED] 6415[DISABLED] 6435[DISABLED] 6455[DISABLED] 6475[DISABLED] 6495[DISABLED] 6515[DISABLED] 6535[DISABLED] 6555[DISABLED] 6575[DISABLED] 6595[DISABLED] 6615[DISABLED] 6635[DISABLED] 6655[DISABLED] 6675[DISABLED] 6695[DISABLED] 6715[DISABLED] 6735[DISABLED] 6755[DISABLED] 6775[DISABLED] 6795[DISABLED] 6815[DISABLED] 6835[DISABLED] 6855[DISABLED] 6875[DISABLED] 6895[DISABLED] 6915[DISABLED] 6935[DISABLED] 6955[DISABLED] 6975[DISABLED] 6995[DISABLED] 7015[DISABLED] 7035[DISABLED] 7055[DISABLED] 7075[DISABLED] 7095[DISABLED] 7115[DISABLED]
+1791914200.071606: nl80211: Mode IEEE 802.11b: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1791914200.071609: Device country code set to '00' from hw feature data at init
+1791914200.071659: wlan1: Own MAC address: 02:00:00:00:01:00
+1791914200.071673: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=0 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791914200.071679: nl80211: DEL_KEY
+1791914200.071683:    broadcast key
+1791914200.071710: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=1 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791914200.071714: nl80211: DEL_KEY
+1791914200.071718:    broadcast key
+1791914200.071736: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=2 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791914200.071739: nl80211: DEL_KEY
+1791914200.071742:    broadcast key
+1791914200.071759: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=3 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791914200.071764: nl80211: DEL_KEY
+1791914200.071767:    broadcast key
+1791914200.071784: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=4 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791914200.071787: nl80211: DEL_KEY
+1791914200.071790:    broadcast key
+1791914200.071807: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=5 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791914200.071811: nl80211: DEL_KEY
+1791914200.071814:    broadcast key
+1791914200.071825: wlan1: RSN: flushing PMKID list in the driver
+1791914200.071828: nl80211: Flush PMKIDs
+1791914200.071839: wlan1: Setting scan request: 0.100000 sec
+1791914200.084377: TDLS: TDLS operation supported by driver
+1791914200.084420: TDLS: Driver uses external link setup
+1791914200.084426: TDLS: Driver does not support TDLS channel switching
+1791914200.084464: wlan1: WPS: UUID based on MAC address: 572cf82f-c957-5653-9b16-b5cfb298abf1
+1791914200.086354: ENGINE: Loading builtin engines
+1791914200.086535: ENGINE: Loading builtin engines
+1791914200.086571: EAPOL: SUPP_PAE entering state DISCONNECTED
+1791914200.086575: EAPOL: Supplicant port status: Unauthorized
+1791914200.086579: nl80211: Skip set_supp_port(unauthorized) while not associated
+1791914200.086581: EAPOL: KEY_RX entering state NO_KEY_RECEIVE
+1791914200.086584: EAPOL: SUPP_BE entering state INITIALIZE
+1791914200.086587: EAP: EAP entering state DISABLED
+1791914200.086597: Using existing control interface directory.
+1791914200.086856: ctrl_interface_group=0
+1791914200.086909: PR: Driver does not support Proximity Ranging - PR disabled
+1791914200.086918: MBO: Update non-preferred channels, non_pref_chan=N/A
+1791914200.086928: wlan1: Added interface wlan1
+1791914200.086933: wlan1: State: DISCONNECTED -> DISCONNECTED
+1791914200.086940: nl80211: Set wlan1 operstate 0->0 (DORMANT)
+1791914200.086943: netlink: Operstate: ifindex=9 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791914200.086955: nl80211: Create interface iftype 10 (P2P_DEVICE)
+1791914200.087021: nl80211: New P2P/NAN Device interface p2p-dev-wlan1 (0x2000000f4) created
+1791914200.087032: Initializing interface 'p2p-dev-wlan1' conf '/home/akr/Dev/pq-sae/results/raw/e5_classical_snr25_run3/wpa_supplicant.conf' driver 'nl80211' ctrl_interface '/tmp/pqsae_ctrl_163855/wpa_supplicant' bridge 'N/A'
+1791914200.087035: Configuration file '/home/akr/Dev/pq-sae/results/raw/e5_classical_snr25_run3/wpa_supplicant.conf' -> '/home/akr/Dev/pq-sae/results/raw/e5_classical_snr25_run3/wpa_supplicant.conf'
+1791914200.087038: Reading configuration file '/home/akr/Dev/pq-sae/results/raw/e5_classical_snr25_run3/wpa_supplicant.conf'
+1791914200.087054: ctrl_interface='/tmp/pqsae_ctrl_163855/wpa_supplicant'
+1791914200.087059: ctrl_interface_group='0'
+1791914200.087064: sae_pwe=2
+1791914200.087066: Line: 6 - start of a new network block
+1791914200.087075: ssid - hexdump_ascii(len=11):
+     70 71 2d 73 61 65 2d 74 65 73 74                  pq-sae-test     
+1791914200.087084: key_mgmt: 0x400
+1791914200.087088: proto: 0x2
+1791914200.087091: pairwise: 0x10
+1791914200.087094: group: 0x10
+1791914200.087098: PSK (ASCII passphrase) - hexdump_ascii(len=17):
+     73 65 63 72 65 74 70 61 73 73 77 6f 72 64 31 32   secretpassword12
+     33                                                3               
+1791914200.087108: ieee80211w=2 (0x2)
+1791914200.088582: PSK (from passphrase) - hexdump(len=32): 50 84 97 bc 84 e8 7e b8 91 80 76 91 d6 aa 45 dd f1 76 b9 37 be 92 c4 dd 1d dc 9e 41 96 91 25 97
+1791914200.088595: Priority group 0
+1791914200.088598:    id=1 ssid='pq-sae-test'
+1791914200.094150: nl80211: TDLS supported
+1791914200.094162: nl80211: TDLS external setup
+1791914200.094167: nl80211: Supported cipher 00-0f-ac:1
+1791914200.094171: nl80211: Supported cipher 00-0f-ac:5
+1791914200.094174: nl80211: Supported cipher 00-0f-ac:2
+1791914200.094177: nl80211: Supported cipher 00-0f-ac:4
+1791914200.094180: nl80211: Supported cipher 00-0f-ac:10
+1791914200.094184: nl80211: Supported cipher 00-0f-ac:8
+1791914200.094187: nl80211: Supported cipher 00-0f-ac:9
+1791914200.094190: nl80211: Supported cipher 00-0f-ac:6
+1791914200.094193: nl80211: Supported cipher 00-0f-ac:13
+1791914200.094196: nl80211: Supported cipher 00-0f-ac:11
+1791914200.094199: nl80211: Supported cipher 00-0f-ac:12
+1791914200.094243: nl80211: Using driver-based off-channel TX
+1791914200.094252: nl80211: Driver-advertised extended capabilities (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1791914200.094257: nl80211: Driver-advertised extended capabilities mask (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1791914200.094262: nl80211: Supported vendor command: vendor_id=0x1374 subcmd=1
+1791914200.094265: nl80211: Supported vendor event: vendor_id=0x1374 subcmd=1
+1791914200.094270: mbssid: max interfaces 8, max profile periodicity 3
+1791914200.094279: nl80211: Use separate P2P group interface (driver advertised support)
+1791914200.094282: nl80211: use P2P_DEVICE support
+1791914200.094285: nl80211: key_mgmt=0x1f37ff2f enc=0xfef auth=0x7 flags=0xe5000d31fb5bfbe0 flags2=0xe0f008503 rrm_flags=0x10 probe_resp_offloads=0x0 max_stations=0 max_remain_on_chan=5000 max_scan_ssids=4
+1791914200.094289: nl80211: interface p2p-dev-wlan1 in phy phy2
+1791914200.094326: nl80211: Set mode ifindex 0 iftype 10 (P2P_DEVICE)
+1791914200.094355: nl80211: Failed to set interface 0 to mode 10: -22 (Invalid argument)
+1791914200.094403: nl80211: Subscribe to mgmt frames with non-AP handle 0x556c0e29b510
+1791914200.094409: nl80211: Register frame type=0xb0 (WLAN_FC_STYPE_AUTH) nl_handle=0x556c0e29b510 match=0700 multicast=0
+1791914200.094428: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=0104 multicast=0
+1791914200.094445: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=040a multicast=0
+1791914200.094459: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=040b multicast=0
+1791914200.094472: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=040c multicast=0
+1791914200.094488: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=040d multicast=0
+1791914200.094501: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=090a multicast=0
+1791914200.094512: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=090b multicast=0
+1791914200.094523: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=090c multicast=0
+1791914200.094536: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=090d multicast=0
+1791914200.094547: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=0409506f9a09 multicast=0
+1791914200.094558: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=7f506f9a09 multicast=0
+1791914200.094575: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=0409506f9a1a multicast=0
+1791914200.094588: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=0801 multicast=0
+1791914200.094599: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=040e multicast=0
+1791914200.094611: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=06 multicast=0
+1791914200.094622: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=0a07 multicast=0
+1791914200.094633: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=0a11 multicast=0
+1791914200.094645: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=0a0b multicast=0
+1791914200.094657: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=0a1a multicast=0
+1791914200.094668: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=1101 multicast=0
+1791914200.094679: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=1102 multicast=0
+1791914200.094690: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=0505 multicast=0
+1791914200.094702: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=0500 multicast=0
+1791914200.094713: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=1301 multicast=0
+1791914200.094724: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=1305 multicast=0
+1791914200.094736: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x556c0e29b510 match=7e506f9a1a multicast=0
+1791914200.094786: rfkill: Cannot get wiphy information
+1791914200.094790: nl80211: RFKILL status not available
+1791914200.094827: nl80211: Start P2P Device p2p-dev-wlan1 (0x2000000f4): Success
+1791914200.095015: Add interface p2p-dev-wlan1 to existing radio phy2
+1791914200.095020: PTKSA: Initializing
+1791914200.095296: nl80211: No channel number found for frequency 5900 MHz
+1791914200.095303: nl80211: No channel number found for frequency 5905 MHz
+1791914200.095306: nl80211: No channel number found for frequency 5910 MHz
+1791914200.095309: nl80211: No channel number found for frequency 5915 MHz
+1791914200.095312: nl80211: No channel number found for frequency 5920 MHz
+1791914200.095315: nl80211: No channel number found for frequency 5925 MHz
+1791914200.095364: nl80211: No channel number found for frequency 902 MHz
+1791914200.095368: nl80211: No channel number found for frequency 903 MHz
+1791914200.095371: nl80211: No channel number found for frequency 904 MHz
+1791914200.095376: nl80211: No channel number found for frequency 905 MHz
+1791914200.095379: nl80211: No channel number found for frequency 906 MHz
+1791914200.095382: nl80211: No channel number found for frequency 907 MHz
+1791914200.095385: nl80211: No channel number found for frequency 908 MHz
+1791914200.095388: nl80211: No channel number found for frequency 909 MHz
+1791914200.095391: nl80211: No channel number found for frequency 910 MHz
+1791914200.095394: nl80211: No channel number found for frequency 911 MHz
+1791914200.095397: nl80211: No channel number found for frequency 912 MHz
+1791914200.095400: nl80211: No channel number found for frequency 913 MHz
+1791914200.095403: nl80211: No channel number found for frequency 914 MHz
+1791914200.095406: nl80211: No channel number found for frequency 915 MHz
+1791914200.095409: nl80211: No channel number found for frequency 916 MHz
+1791914200.095412: nl80211: No channel number found for frequency 917 MHz
+1791914200.095415: nl80211: No channel number found for frequency 918 MHz
+1791914200.095418: nl80211: No channel number found for frequency 919 MHz
+1791914200.095421: nl80211: No channel number found for frequency 920 MHz
+1791914200.095429: nl80211: No channel number found for frequency 921 MHz
+1791914200.095440: nl80211: No channel number found for frequency 922 MHz
+1791914200.095443: nl80211: No channel number found for frequency 923 MHz
+1791914200.095446: nl80211: No channel number found for frequency 924 MHz
+1791914200.095449: nl80211: No channel number found for frequency 925 MHz
+1791914200.095454: nl80211: No channel number found for frequency 926 MHz
+1791914200.095457: nl80211: No channel number found for frequency 927 MHz
+1791914200.095482: nl80211: Regulatory information - country=00
+1791914200.095487: nl80211: 2402-2472 @ 40 MHz 20 mBm
+1791914200.095491: nl80211: 2457-2482 @ 20 MHz 20 mBm (no IR)
+1791914200.095494: nl80211: 2474-2494 @ 20 MHz 20 mBm (no OFDM) (no IR)
+1791914200.095497: nl80211: 5170-5250 @ 80 MHz 20 mBm (no IR)
+1791914200.095501: nl80211: 5250-5330 @ 80 MHz 20 mBm (DFS) (no IR)
+1791914200.095504: nl80211: 5490-5730 @ 160 MHz 20 mBm (DFS) (no IR)
+1791914200.095507: nl80211: 5735-5835 @ 80 MHz 20 mBm (no IR)
+1791914200.095511: nl80211: 57240-63720 @ 2160 MHz 0 mBm
+1791914200.095523: nl80211: Remove unsupported mode
+1791914200.095526: nl80211: Added 802.11b mode based on 802.11g information
+1791914200.095530: nl80211: Mode IEEE 802.11g: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1791914200.095538: nl80211: Mode IEEE 802.11a: 5180[NO_IR] 5200[NO_IR] 5220[NO_IR] 5240[NO_IR] 5260[NO_IR][RADAR] 5280[NO_IR][RADAR] 5300[NO_IR][RADAR] 5320[NO_IR][RADAR] 5500[NO_IR][RADAR] 5520[NO_IR][RADAR] 5540[NO_IR][RADAR] 5560[NO_IR][RADAR] 5580[NO_IR][RADAR] 5600[NO_IR][RADAR] 5620[NO_IR][RADAR] 5640[NO_IR][RADAR] 5660[NO_IR][RADAR] 5680[NO_IR][RADAR] 5700[NO_IR][RADAR] 5745[NO_IR] 5765[NO_IR] 5785[NO_IR] 5805[NO_IR] 5825[NO_IR] 5845[DISABLED] 5855[DISABLED] 5860[DISABLED] 5865[DISABLED] 5870[DISABLED] 5875[DISABLED] 5880[DISABLED] 5885[DISABLED] 5890[DISABLED] 5895[DISABLED] 5900[DISABLED] 5905[DISABLED] 5910[DISABLED] 5915[DISABLED] 5920[DISABLED] 5925[DISABLED]
+1791914200.095548: nl80211: Mode IEEE 802.11a: 5955[DISABLED] 5975[DISABLED] 5995[DISABLED] 6015[DISABLED] 6035[DISABLED] 6055[DISABLED] 6075[DISABLED] 6095[DISABLED] 6115[DISABLED] 6135[DISABLED] 6155[DISABLED] 6175[DISABLED] 6195[DISABLED] 6215[DISABLED] 6235[DISABLED] 6255[DISABLED] 6275[DISABLED] 6295[DISABLED] 6315[DISABLED] 6335[DISABLED] 6355[DISABLED] 6375[DISABLED] 6395[DISABLED] 6415[DISABLED] 6435[DISABLED] 6455[DISABLED] 6475[DISABLED] 6495[DISABLED] 6515[DISABLED] 6535[DISABLED] 6555[DISABLED] 6575[DISABLED] 6595[DISABLED] 6615[DISABLED] 6635[DISABLED] 6655[DISABLED] 6675[DISABLED] 6695[DISABLED] 6715[DISABLED] 6735[DISABLED] 6755[DISABLED] 6775[DISABLED] 6795[DISABLED] 6815[DISABLED] 6835[DISABLED] 6855[DISABLED] 6875[DISABLED] 6895[DISABLED] 6915[DISABLED] 6935[DISABLED] 6955[DISABLED] 6975[DISABLED] 6995[DISABLED] 7015[DISABLED] 7035[DISABLED] 7055[DISABLED] 7075[DISABLED] 7095[DISABLED] 7115[DISABLED]
+1791914200.095552: nl80211: Mode IEEE 802.11b: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1791914200.095555: Device country code set to '00' from hw feature data at init
+1791914200.095560: p2p-dev-wlan1: Own MAC address: 42:00:00:00:01:00
+1791914200.095563: p2p-dev-wlan1: RSN: flushing PMKID list in the driver
+1791914200.095566: nl80211: Flush PMKIDs
+1791914200.095580: p2p-dev-wlan1: State: DISCONNECTED -> INACTIVE
+1791914200.095589: p2p-dev-wlan1: WPS: UUID from the first interface: 572cf82f-c957-5653-9b16-b5cfb298abf1
+1791914200.095733: ENGINE: Loading builtin engines
+1791914200.095895: ENGINE: Loading builtin engines
+1791914200.095930: EAPOL: SUPP_PAE entering state DISCONNECTED
+1791914200.095933: EAPOL: Supplicant port status: Unauthorized
+1791914200.095936: nl80211: Skip set_supp_port(unauthorized) while not associated
+1791914200.095938: EAPOL: KEY_RX entering state NO_KEY_RECEIVE
+1791914200.095941: EAPOL: SUPP_BE entering state INITIALIZE
+1791914200.095944: EAP: EAP entering state DISABLED
+1791914200.095950: Using existing control interface directory.
+1791914200.095991: ctrl_interface_group=0
+1791914200.096029: P2P: Add operating class 81
+1791914200.096035: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791914200.096087: P2P: Own listen channel: 81:6
+1791914200.096117: P2P: Random operating channel: 81:6
+1791914200.096174: P2P: initialized
+1791914200.096184: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1791914200.096188: P2P: cli_channels:
+1791914200.096193: PR: Driver does not support Proximity Ranging - PR disabled
+1791914200.096196: MBO: Update non-preferred channels, non_pref_chan=N/A
+1791914200.096200: p2p-dev-wlan1: Added interface p2p-dev-wlan1
+1791914200.096205: p2p-dev-wlan1: State: INACTIVE -> DISCONNECTED
+1791914200.096209: nl80211: Set p2p-dev-wlan1 operstate 0->0 (DORMANT)
+1791914200.096211: netlink: Operstate: ifindex=0 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791914200.096221: p2p-dev-wlan1: Determining shared radio frequencies (max len 1)
+1791914200.096226: p2p-dev-wlan1: Shared frequencies (len=0): completed iteration
+1791914200.096230: P2P: Add operating class 81
+1791914200.096233: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791914200.096252: P2P: Update channel list
+1791914200.096258: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1791914200.096262: P2P: cli_channels:
+1791914200.096278: random: Got 20/20 bytes from /dev/random
+1791914200.096291: RTM_NEWLINK: ifi_index=9 ifname=wlan1 operstate=2 linkmode=1 ifi_family=0 ifi_flags=0x1003 ([UP])
+1791914200.096307: nl80211: Event message available
+1791914200.096323: nl80211: Drv Event 103 (NL80211_CMD_VENDOR) received for wlan1
+1791914200.096328: nl80211: Vendor event: wiphy=2 vendor_id=0x1374 subcmd=1
+1791914200.096331: nl80211: Vendor data - hexdump(len=8): 08 00 08 00 7c 00 00 00
+1791914200.096365: nl80211: QCA test event - hexdump(len=8): 08 00 08 00 7c 00 00 00
+1791914200.172001: wlan1: State: DISCONNECTED -> SCANNING
+1791914200.172066: wlan1: Determining shared radio frequencies (max len 1)
+1791914200.172081: wlan1: Shared frequencies (len=0): completed iteration
+1791914200.172093: P2P: Add operating class 81
+1791914200.172102: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791914200.172145: P2P: Update channel list
+1791914200.172159: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1791914200.172169: P2P: cli_channels:
+1791914200.172181: wlan1: Starting AP scan for wildcard SSID
+1791914200.172193: WPS: Building WPS IE for Probe Request
+1791914200.172200: WPS:  * Version (hardcoded 0x10)
+1791914200.172206: WPS:  * Request Type
+1791914200.172212: WPS:  * Config Methods (3108)
+1791914200.172217: WPS:  * UUID-E
+1791914200.172224: WPS:  * Primary Device Type
+1791914200.172230: WPS:  * RF Bands (3)
+1791914200.172235: WPS:  * Association State
+1791914200.172241: WPS:  * Configuration Error (0)
+1791914200.172247: WPS:  * Device Password ID (0)
+1791914200.172252: WPS:  * Manufacturer
+1791914200.172258: WPS:  * Model Name
+1791914200.172267: WPS:  * Model Number
+1791914200.172273: WPS:  * Device Name
+1791914200.172279: WPS:  * Version2 (0x20)
+1791914200.172288: P2P: * P2P IE header
+1791914200.172294: P2P: * Capability dev=25 group=00
+1791914200.172300: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1791914200.172312: wlan1: Add radio work 'scan'@0x556c0e315550
+1791914200.172322: wlan1: First radio work item in the queue - schedule start immediately
+1791914200.172355: wlan1: Starting radio work 'scan'@0x556c0e315550 after 0.000033 second wait
+1791914200.172367: wlan1: nl80211: scan request
+1791914200.172383: nl80211: Scan SSID 
+1791914200.172393: nl80211: Scan co-located APs on 6 GHz
+1791914200.172399: nl80211: Scan extra IEs - hexdump(len=148): 7f 0b 04 00 4a 02 01 40 40 40 00 00 20 dd 69 00 50 f2 04 10 4a 00 01 10 10 3a 00 01 00 10 08 00 02 31 08 10 47 00 10 57 2c f8 2f c9 57 56 53 9b 16 b5 cf b2 98 ab f1 10 54 00 08 00 00 00 00 00 00 00 00 10 3c 00 01 03 10 02 00 02 00 00 10 09 00 02 00 00 10 12 00 02 00 00 10 21 00 01 20 10 23 00 01 20 10 24 00 01 20 10 11 00 01 20 10 49 00 06 00 37 2a 00 01 20 dd 11 50 6f 9a 09 02 02 00 25 00 06 05 00 58 58 04 51 06 dd 07 50 6f 9a 16 03 01 03
+1791914200.172552: Scan requested (ret=0) - scan timeout 20 seconds
+1791914200.172575: nl80211: Event message available
+1791914200.172593: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan1
+1791914200.172600: wlan1: nl80211: Scan trigger
+1791914200.172612: wlan1: Event SCAN_STARTED (47) received
+1791914200.172623: wlan1: Own scan request started a scan in 0.000054 seconds
+1791914201.087356: EAPOL: disable timer tick
+1791914201.096010: EAPOL: disable timer tick
+1791914203.951415: nl80211: Event message available
+1791914203.951447: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan1
+1791914203.951454: wlan1: nl80211: New scan results available
+1791914203.951464: nl80211: Scan probed for SSID ''
+1791914203.951471: nl80211: Scan included frequencies: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467 2472 2484 5180 5200 5220 5240 5260 5280 5300 5320 5500 5520 5540 5560 5580 5600 5620 5640 5660 5680 5700 5745 5765 5785 5805 5825
+1791914203.951477: wlan1: Event SCAN_RESULTS (3) received
+1791914203.951483: wlan1: Scan completed in 3.778861 seconds
+1791914203.951519: nl80211: Received scan results (0 BSSes)
+1791914203.951589: wlan1: BSS: Start scan result update 1
+1791914203.951598: BSS: last_scan_res_used=0/0
+1791914203.951602: wlan1: New scan results available (own=1 ext=0)
+1791914203.951613: wlan1: Radio work 'scan'@0x556c0e315550 done in 3.779258 seconds
+1791914203.951619: wlan1: radio_work_free('scan'@0x556c0e315550): num_active_works --> 0
+1791914203.951625: wlan1: No suitable network found
+1791914203.951634: wlan1: Setting scan request: 5.000000 sec
+1791914203.951650: RTM_NEWLINK: ifi_index=9 ifname=wlan1 wext ifi_family=0 ifi_flags=0x1003 ([UP])
+1791914208.956362: wlan1: Starting AP scan for wildcard SSID
+1791914208.956388: WPS: Building WPS IE for Probe Request
+1791914208.956392: WPS:  * Version (hardcoded 0x10)
+1791914208.956395: WPS:  * Request Type
+1791914208.956398: WPS:  * Config Methods (3108)
+1791914208.956401: WPS:  * UUID-E
+1791914208.956403: WPS:  * Primary Device Type
+1791914208.956406: WPS:  * RF Bands (3)
+1791914208.956408: WPS:  * Association State
+1791914208.956411: WPS:  * Configuration Error (0)
+1791914208.956413: WPS:  * Device Password ID (0)
+1791914208.956416: WPS:  * Manufacturer
+1791914208.956419: WPS:  * Model Name
+1791914208.956421: WPS:  * Model Number
+1791914208.956423: WPS:  * Device Name
+1791914208.956426: WPS:  * Version2 (0x20)
+1791914208.956431: P2P: * P2P IE header
+1791914208.956434: P2P: * Capability dev=25 group=00
+1791914208.956437: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1791914208.956441: wlan1: Determining shared radio frequencies (max len 1)
+1791914208.956446: wlan1: Shared frequencies (len=0): completed iteration
+1791914208.956453: wlan1: Add radio work 'scan'@0x556c0e315550
+1791914208.956458: wlan1: First radio work item in the queue - schedule start immediately
+1791914208.956466: wlan1: Starting radio work 'scan'@0x556c0e315550 after 0.000009 second wait
+1791914208.956472: wlan1: nl80211: scan request
+1791914208.956480: nl80211: Scan SSID 
+1791914208.956485: nl80211: Scan co-located APs on 6 GHz
+1791914208.956488: nl80211: Scan extra IEs - hexdump(len=148): 7f 0b 04 00 4a 02 01 40 40 40 00 00 20 dd 69 00 50 f2 04 10 4a 00 01 10 10 3a 00 01 00 10 08 00 02 31 08 10 47 00 10 57 2c f8 2f c9 57 56 53 9b 16 b5 cf b2 98 ab f1 10 54 00 08 00 00 00 00 00 00 00 00 10 3c 00 01 03 10 02 00 02 00 00 10 09 00 02 00 00 10 12 00 02 00 00 10 21 00 01 20 10 23 00 01 20 10 24 00 01 20 10 11 00 01 20 10 49 00 06 00 37 2a 00 01 20 dd 11 50 6f 9a 09 02 02 00 25 00 06 05 00 58 58 04 51 06 dd 07 50 6f 9a 16 03 01 03
+1791914208.956556: Scan requested (ret=0) - scan timeout 30 seconds
+1791914208.956565: nl80211: Event message available
+1791914208.956574: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan1
+1791914208.956579: wlan1: nl80211: Scan trigger
+1791914208.956584: wlan1: Event SCAN_STARTED (47) received
+1791914208.956589: wlan1: Own scan request started a scan in 0.000027 seconds
+1791914209.114552: p2p-dev-wlan1: Removing interface p2p-dev-wlan1
+1791914209.114592: nl80211: Getting wowlan status
+1791914209.114641: nl80211: Getting wowlan status failed
+1791914209.114654: p2p-dev-wlan1: Request to deauthenticate - bssid=00:00:00:00:00:00 pending_bssid=00:00:00:00:00:00 reason=3 (DEAUTH_LEAVING) state=DISCONNECTED valid_links=0x0 ap_mld_addr=00:00:00:00:00:00
+1791914209.114665: TDLS: Tear down peers
+1791914209.114786: p2p-dev-wlan1: State: DISCONNECTED -> DISCONNECTED
+1791914209.114802: nl80211: Set p2p-dev-wlan1 operstate 0->0 (DORMANT)
+1791914209.114813: netlink: Operstate: ifindex=0 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791914209.114842: EAPOL: External notification - portEnabled=0
+1791914209.114860: EAPOL: External notification - portValid=0
+1791914209.114873: QM: Clear all active DSCP policies
+1791914209.114883: p2p-dev-wlan1: CTRL-EVENT-DSCP-POLICY clear_all
+1791914209.114978: PTKSA: Deinit. n_ptksa=0
+1791914209.114993: p2p-dev-wlan1: WPA: Clear old PMK and PTK
+1791914209.115008: p2p-dev-wlan1: Cancelling scan request
+1791914209.115020: p2p-dev-wlan1: Cancelling authentication timeout
+1791914209.115039: Off-channel: Clear pending Action frame TX (pending_action_tx=(nil)
+1791914209.115102: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=0 off_channel_freq=0 roc_waiting_drv_freq=0
+1791914209.115119: QM: Clear all active DSCP policies
+1791914209.115127: p2p-dev-wlan1: CTRL-EVENT-DSCP-POLICY clear_all
+1791914209.115183: p2p-dev-wlan1: P2P: Disable P2P since removing the management interface is being removed
+1791914209.115226: P2P: All ASP advertisements flushed
+1791914209.115244: P2P: Disabling Extended Listen Timing
+1791914209.115258: P2P: Stopping find
+1791914209.115273: P2P: Clear timeout (state=IDLE)
+1791914209.115287: P2P: State IDLE -> IDLE
+1791914209.115310: P2P: p2p_stop_listen_for_freq(freq=0) pending_listen_freq=0 in_listen=0 drv_in_listen=0
+1791914209.115321: P2P: All ASP advertisements flushed
+1791914209.115328: Remove interface p2p-dev-wlan1 from radio phy2
+1791914209.115332: nl80211: deinit ifname=p2p-dev-wlan1 disabled_11b_rates=0
+1791914209.115349: netlink: Operstate: ifindex=0 linkmode=0 (kernel-control), operstate=6 (IF_OPER_UP)
+1791914209.140518: nl80211: Stop P2P Device p2p-dev-wlan1 (0x2000000f4): Success
+1791914209.140537: nl80211: Unsubscribe mgmt frames handle 0x8888dde486a13d99 (deinit)
+1791914209.156428: nl80211: Delete P2P/NAN Device p2p-dev-wlan1 (0x2000000f4): Success
+1791914209.156464: p2p-dev-wlan1: CTRL-EVENT-TERMINATING 
+1791914209.156523: Control interface directory not empty - leaving it behind
+1791914209.156536: wlan1: Removing interface wlan1
+1791914209.156545: nl80211: Getting wowlan status
+1791914209.156572: nl80211: Getting wowlan status failed
+1791914209.156592: wlan1: Request to deauthenticate - bssid=00:00:00:00:00:00 pending_bssid=00:00:00:00:00:00 reason=3 (DEAUTH_LEAVING) state=SCANNING valid_links=0x0 ap_mld_addr=00:00:00:00:00:00
+1791914209.156600: TDLS: Tear down peers
+1791914209.156634: nl80211: Data frame filter flags=0x0
+1791914209.156705: wlan1: State: SCANNING -> DISCONNECTED
+1791914209.156717: nl80211: Set wlan1 operstate 0->0 (DORMANT)
+1791914209.156722: netlink: Operstate: ifindex=9 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791914209.156737: EAPOL: External notification - portEnabled=0
+1791914209.156744: EAPOL: External notification - portValid=0
+1791914209.156750: QM: Clear all active DSCP policies
+1791914209.156754: wlan1: CTRL-EVENT-DSCP-POLICY clear_all
+1791914209.174365: PTKSA: Deinit. n_ptksa=0
+1791914209.174386: wlan1: WPA: Clear old PMK and PTK
+1791914209.174400: wlan1: Cancelling scan request
+1791914209.174406: wlan1: Cancelling authentication timeout
+1791914209.174416: Off-channel: Clear pending Action frame TX (pending_action_tx=(nil)
+1791914209.174472: nl80211: Data frame filter flags=0x0
+1791914209.174526: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=0 off_channel_freq=0 roc_waiting_drv_freq=0
+1791914209.174546: QM: Clear all active DSCP policies
+1791914209.174550: wlan1: CTRL-EVENT-DSCP-POLICY clear_all
+1791914209.174557: Remove interface wlan1 from radio phy2
+1791914209.174561: wlan1: Remove radio work 'scan'@0x556c0e315550 (started)
+1791914209.174568: wlan1: radio_work_free('scan'@0x556c0e315550): num_active_works --> 0
+1791914209.174574: Remove radio phy2
+1791914209.174578: nl80211: deinit ifname=wlan1 disabled_11b_rates=0
+1791914209.174583: netlink: Operstate: ifindex=9 linkmode=0 (kernel-control), operstate=6 (IF_OPER_UP)
+1791914209.174639: nl80211: Set mode ifindex 9 iftype 2 (STATION)
+1791914209.174658: nl80211: Unsubscribe mgmt frames handle 0x8888dde486a1d279 (mode change)
+1791914209.174705: wlan1: CTRL-EVENT-TERMINATING 

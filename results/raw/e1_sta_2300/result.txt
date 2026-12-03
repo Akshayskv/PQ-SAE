@@ -1,0 +1,5 @@
+tx_side=sta
+payload_len=2300
+frame_len=2330
+delivered=yes
+error=none

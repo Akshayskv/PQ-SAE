@@ -1,0 +1,1391 @@
+1791827307.505198: wpa_supplicant v2.13-devel
+1791827307.505239: random: Trying to read entropy from /dev/random
+1791827307.505261: Successfully initialized wpa_supplicant
+1791827307.505269: Initializing interface 'wlan1' conf '/home/akr/Dev/pq-sae/results/raw/e1_ap_1000/wpa_supplicant.conf' driver 'default' ctrl_interface 'N/A' bridge 'N/A'
+1791827307.505273: Configuration file '/home/akr/Dev/pq-sae/results/raw/e1_ap_1000/wpa_supplicant.conf' -> '/home/akr/Dev/pq-sae/results/raw/e1_ap_1000/wpa_supplicant.conf'
+1791827307.505279: Reading configuration file '/home/akr/Dev/pq-sae/results/raw/e1_ap_1000/wpa_supplicant.conf'
+1791827307.505303: ctrl_interface='/tmp/pqsae_ctrl_e1_36511/wpa_supplicant'
+1791827307.505306: ctrl_interface_group='0'
+1791827307.505314: sae_pwe=2
+1791827307.505319: Line: 5 - start of a new network block
+1791827307.505324: ssid - hexdump_ascii(len=9):
+     70 71 2d 73 61 65 2d 65 31                        pq-sae-e1       
+1791827307.505335: key_mgmt: 0x400
+1791827307.505338: proto: 0x2
+1791827307.505346: pairwise: 0x10
+1791827307.505349: group: 0x10
+1791827307.505352: PSK (ASCII passphrase) - hexdump_ascii(len=17):
+     73 65 63 72 65 74 70 61 73 73 77 6f 72 64 31 32   secretpassword12
+     33                                                3               
+1791827307.505363: ieee80211w=2 (0x2)
+1791827307.508012: PSK (from passphrase) - hexdump(len=32): ab 3c b1 96 51 61 42 b2 5c 6b 04 f0 dc 5c 4d f3 31 2b a9 9c 90 ee 24 f2 8f 33 ab 8a c8 c8 cf c3
+1791827307.508044: Priority group 0
+1791827307.508049:    id=0 ssid='pq-sae-e1'
+1791827307.508063: nl80211: Kernel version: Linux 7.2.8-arch1-2 (#1 SMP PREEMPT_DYNAMIC Thu, 01 Oct 2026 17:24:20 +0000; x86_64)
+1791827307.508626: nl80211: Maximum supported attribute ID: 366
+1791827307.508701: nl80211: Initialize interface wlan1 (driver: mac80211_hwsim)
+1791827307.508759: nl80211: wlan1 wdev_id=0x200000001
+1791827307.509050: nl80211: TDLS supported
+1791827307.509056: nl80211: TDLS external setup
+1791827307.509060: nl80211: Supported cipher 00-0f-ac:1
+1791827307.509064: nl80211: Supported cipher 00-0f-ac:5
+1791827307.509066: nl80211: Supported cipher 00-0f-ac:2
+1791827307.509069: nl80211: Supported cipher 00-0f-ac:4
+1791827307.509071: nl80211: Supported cipher 00-0f-ac:10
+1791827307.509074: nl80211: Supported cipher 00-0f-ac:8
+1791827307.509077: nl80211: Supported cipher 00-0f-ac:9
+1791827307.509079: nl80211: Supported cipher 00-0f-ac:6
+1791827307.509082: nl80211: Supported cipher 00-0f-ac:13
+1791827307.509084: nl80211: Supported cipher 00-0f-ac:11
+1791827307.509087: nl80211: Supported cipher 00-0f-ac:12
+1791827307.509123: nl80211: Using driver-based off-channel TX
+1791827307.509130: nl80211: Driver-advertised extended capabilities (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1791827307.509134: nl80211: Driver-advertised extended capabilities mask (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1791827307.509138: nl80211: Supported vendor command: vendor_id=0x1374 subcmd=1
+1791827307.509141: nl80211: Supported vendor event: vendor_id=0x1374 subcmd=1
+1791827307.509145: mbssid: max interfaces 8, max profile periodicity 3
+1791827307.509152: nl80211: Use separate P2P group interface (driver advertised support)
+1791827307.509155: nl80211: use P2P_DEVICE support
+1791827307.509158: nl80211: key_mgmt=0x1f37ff2f enc=0xfef auth=0x7 flags=0xe5000d31fb5bfbe0 flags2=0xe0f008503 rrm_flags=0x10 probe_resp_offloads=0x0 max_stations=0 max_remain_on_chan=5000 max_scan_ssids=4
+1791827307.509162: nl80211: interface wlan1 in phy phy2
+1791827307.509192: nl80211: Set mode ifindex 9 iftype 2 (STATION)
+1791827307.509215: nl80211: Subscribe to mgmt frames with non-AP handle 0x559ab7f7cb30
+1791827307.509220: nl80211: Register frame type=0xb0 (WLAN_FC_STYPE_AUTH) nl_handle=0x559ab7f7cb30 match=0700 multicast=0
+1791827307.509234: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=0104 multicast=0
+1791827307.509247: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=040a multicast=0
+1791827307.509258: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=040b multicast=0
+1791827307.509276: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=040c multicast=0
+1791827307.509289: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=040d multicast=0
+1791827307.509299: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=090a multicast=0
+1791827307.509310: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=090b multicast=0
+1791827307.509321: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=090c multicast=0
+1791827307.509333: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=090d multicast=0
+1791827307.509345: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=0409506f9a09 multicast=0
+1791827307.509356: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=7f506f9a09 multicast=0
+1791827307.509367: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=0409506f9a1a multicast=0
+1791827307.509379: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=0801 multicast=0
+1791827307.509390: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=040e multicast=0
+1791827307.509401: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=06 multicast=0
+1791827307.509419: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=0a07 multicast=0
+1791827307.509432: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=0a11 multicast=0
+1791827307.509443: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=0a0b multicast=0
+1791827307.509454: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=0a1a multicast=0
+1791827307.509466: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=1101 multicast=0
+1791827307.509477: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=1102 multicast=0
+1791827307.509488: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=0505 multicast=0
+1791827307.509499: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=0500 multicast=0
+1791827307.509511: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=1301 multicast=0
+1791827307.509523: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=1305 multicast=0
+1791827307.509534: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7f7cb30 match=7e506f9a1a multicast=0
+1791827307.509724: nl80211: RFKILL status not available
+1791827307.509748: netlink: Operstate: ifindex=9 linkmode=1 (userspace-control), operstate=5 (IF_OPER_DORMANT)
+1791827307.509811: nl80211: QCA vendor test command response received
+1791827307.509817: nl80211: Received QCA vendor test command response - hexdump(len=8): 08 00 08 00 7d 00 00 00
+1791827307.509832: nl80211: QCA vendor test command returned 0 (Success)
+1791827307.510033: Add interface wlan1 to a new radio phy2
+1791827307.510041: PTKSA: Initializing
+1791827307.510327: nl80211: No channel number found for frequency 5900 MHz
+1791827307.510337: nl80211: No channel number found for frequency 5905 MHz
+1791827307.510340: nl80211: No channel number found for frequency 5910 MHz
+1791827307.510343: nl80211: No channel number found for frequency 5915 MHz
+1791827307.510346: nl80211: No channel number found for frequency 5920 MHz
+1791827307.510349: nl80211: No channel number found for frequency 5925 MHz
+1791827307.510382: nl80211: No channel number found for frequency 902 MHz
+1791827307.510387: nl80211: No channel number found for frequency 903 MHz
+1791827307.510390: nl80211: No channel number found for frequency 904 MHz
+1791827307.510398: nl80211: No channel number found for frequency 905 MHz
+1791827307.510401: nl80211: No channel number found for frequency 906 MHz
+1791827307.510410: nl80211: No channel number found for frequency 907 MHz
+1791827307.510414: nl80211: No channel number found for frequency 908 MHz
+1791827307.510418: nl80211: No channel number found for frequency 909 MHz
+1791827307.510421: nl80211: No channel number found for frequency 910 MHz
+1791827307.510424: nl80211: No channel number found for frequency 911 MHz
+1791827307.510427: nl80211: No channel number found for frequency 912 MHz
+1791827307.510430: nl80211: No channel number found for frequency 913 MHz
+1791827307.510433: nl80211: No channel number found for frequency 914 MHz
+1791827307.510436: nl80211: No channel number found for frequency 915 MHz
+1791827307.510439: nl80211: No channel number found for frequency 916 MHz
+1791827307.510442: nl80211: No channel number found for frequency 917 MHz
+1791827307.510445: nl80211: No channel number found for frequency 918 MHz
+1791827307.510448: nl80211: No channel number found for frequency 919 MHz
+1791827307.510452: nl80211: No channel number found for frequency 920 MHz
+1791827307.510458: nl80211: No channel number found for frequency 921 MHz
+1791827307.510461: nl80211: No channel number found for frequency 922 MHz
+1791827307.510471: nl80211: No channel number found for frequency 923 MHz
+1791827307.510474: nl80211: No channel number found for frequency 924 MHz
+1791827307.510477: nl80211: No channel number found for frequency 925 MHz
+1791827307.510480: nl80211: No channel number found for frequency 926 MHz
+1791827307.510485: nl80211: No channel number found for frequency 927 MHz
+1791827307.510510: nl80211: Regulatory information - country=00
+1791827307.510513: nl80211: 2402-2472 @ 40 MHz 20 mBm
+1791827307.510517: nl80211: 2457-2482 @ 20 MHz 20 mBm (no IR)
+1791827307.510521: nl80211: 2474-2494 @ 20 MHz 20 mBm (no OFDM) (no IR)
+1791827307.510525: nl80211: 5170-5250 @ 80 MHz 20 mBm (no IR)
+1791827307.510528: nl80211: 5250-5330 @ 80 MHz 20 mBm (DFS) (no IR)
+1791827307.510532: nl80211: 5490-5730 @ 160 MHz 20 mBm (DFS) (no IR)
+1791827307.510535: nl80211: 5735-5835 @ 80 MHz 20 mBm (no IR)
+1791827307.510538: nl80211: 57240-63720 @ 2160 MHz 0 mBm
+1791827307.510550: nl80211: Remove unsupported mode
+1791827307.510555: nl80211: Added 802.11b mode based on 802.11g information
+1791827307.510559: nl80211: Mode IEEE 802.11g: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1791827307.510566: nl80211: Mode IEEE 802.11a: 5180 5200[NO_IR] 5220 5240[NO_IR] 5260[NO_IR][RADAR] 5280[NO_IR][RADAR] 5300[NO_IR][RADAR] 5320[NO_IR][RADAR] 5500[NO_IR][RADAR] 5520[NO_IR][RADAR] 5540[NO_IR][RADAR] 5560[NO_IR][RADAR] 5580[NO_IR][RADAR] 5600[NO_IR][RADAR] 5620[NO_IR][RADAR] 5640[NO_IR][RADAR] 5660[NO_IR][RADAR] 5680[NO_IR][RADAR] 5700[NO_IR][RADAR] 5745 5765[NO_IR] 5785[NO_IR] 5805[NO_IR] 5825[NO_IR] 5845[DISABLED] 5855[DISABLED] 5860[DISABLED] 5865[DISABLED] 5870[DISABLED] 5875[DISABLED] 5880[DISABLED] 5885[DISABLED] 5890[DISABLED] 5895[DISABLED] 5900[DISABLED] 5905[DISABLED] 5910[DISABLED] 5915[DISABLED] 5920[DISABLED] 5925[DISABLED]
+1791827307.510575: nl80211: Mode IEEE 802.11a: 5955[DISABLED] 5975[DISABLED] 5995[DISABLED] 6015[DISABLED] 6035[DISABLED] 6055[DISABLED] 6075[DISABLED] 6095[DISABLED] 6115[DISABLED] 6135[DISABLED] 6155[DISABLED] 6175[DISABLED] 6195[DISABLED] 6215[DISABLED] 6235[DISABLED] 6255[DISABLED] 6275[DISABLED] 6295[DISABLED] 6315[DISABLED] 6335[DISABLED] 6355[DISABLED] 6375[DISABLED] 6395[DISABLED] 6415[DISABLED] 6435[DISABLED] 6455[DISABLED] 6475[DISABLED] 6495[DISABLED] 6515[DISABLED] 6535[DISABLED] 6555[DISABLED] 6575[DISABLED] 6595[DISABLED] 6615[DISABLED] 6635[DISABLED] 6655[DISABLED] 6675[DISABLED] 6695[DISABLED] 6715[DISABLED] 6735[DISABLED] 6755[DISABLED] 6775[DISABLED] 6795[DISABLED] 6815[DISABLED] 6835[DISABLED] 6855[DISABLED] 6875[DISABLED] 6895[DISABLED] 6915[DISABLED] 6935[DISABLED] 6955[DISABLED] 6975[DISABLED] 6995[DISABLED] 7015[DISABLED] 7035[DISABLED] 7055[DISABLED] 7075[DISABLED] 7095[DISABLED] 7115[DISABLED]
+1791827307.510583: nl80211: Mode IEEE 802.11b: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1791827307.510587: Device country code set to '00' from hw feature data at init
+1791827307.510630: wlan1: Own MAC address: 02:00:00:00:01:00
+1791827307.510646: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=0 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791827307.510650: nl80211: DEL_KEY
+1791827307.510653:    broadcast key
+1791827307.510683: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=1 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791827307.510687: nl80211: DEL_KEY
+1791827307.510691:    broadcast key
+1791827307.510710: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=2 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791827307.510713: nl80211: DEL_KEY
+1791827307.510716:    broadcast key
+1791827307.510734: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=3 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791827307.510739: nl80211: DEL_KEY
+1791827307.510741:    broadcast key
+1791827307.510759: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=4 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791827307.510764: nl80211: DEL_KEY
+1791827307.510766:    broadcast key
+1791827307.510783: wpa_driver_nl80211_set_key: ifindex=9 (wlan1) alg=0 addr=(nil) key_idx=5 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1791827307.510787: nl80211: DEL_KEY
+1791827307.510789:    broadcast key
+1791827307.510802: wlan1: RSN: flushing PMKID list in the driver
+1791827307.510805: nl80211: Flush PMKIDs
+1791827307.510817: wlan1: Setting scan request: 0.100000 sec
+1791827307.522437: TDLS: TDLS operation supported by driver
+1791827307.522448: TDLS: Driver uses external link setup
+1791827307.522452: TDLS: Driver does not support TDLS channel switching
+1791827307.522477: wlan1: WPS: UUID based on MAC address: 572cf82f-c957-5653-9b16-b5cfb298abf1
+1791827307.524214: ENGINE: Loading builtin engines
+1791827307.524392: ENGINE: Loading builtin engines
+1791827307.524440: EAPOL: SUPP_PAE entering state DISCONNECTED
+1791827307.524444: EAPOL: Supplicant port status: Unauthorized
+1791827307.524448: nl80211: Skip set_supp_port(unauthorized) while not associated
+1791827307.524450: EAPOL: KEY_RX entering state NO_KEY_RECEIVE
+1791827307.524453: EAPOL: SUPP_BE entering state INITIALIZE
+1791827307.524456: EAP: EAP entering state DISABLED
+1791827307.524468: Using existing control interface directory.
+1791827307.524717: ctrl_interface_group=0
+1791827307.524762: PR: Driver does not support Proximity Ranging - PR disabled
+1791827307.524777: MBO: Update non-preferred channels, non_pref_chan=N/A
+1791827307.524793: wlan1: Added interface wlan1
+1791827307.524798: wlan1: State: DISCONNECTED -> DISCONNECTED
+1791827307.524803: nl80211: Set wlan1 operstate 0->0 (DORMANT)
+1791827307.524806: netlink: Operstate: ifindex=9 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791827307.524820: nl80211: Create interface iftype 10 (P2P_DEVICE)
+1791827307.524891: nl80211: New P2P/NAN Device interface p2p-dev-wlan1 (0x200000031) created
+1791827307.524901: Initializing interface 'p2p-dev-wlan1' conf '/home/akr/Dev/pq-sae/results/raw/e1_ap_1000/wpa_supplicant.conf' driver 'nl80211' ctrl_interface '/tmp/pqsae_ctrl_e1_36511/wpa_supplicant' bridge 'N/A'
+1791827307.524906: Configuration file '/home/akr/Dev/pq-sae/results/raw/e1_ap_1000/wpa_supplicant.conf' -> '/home/akr/Dev/pq-sae/results/raw/e1_ap_1000/wpa_supplicant.conf'
+1791827307.524909: Reading configuration file '/home/akr/Dev/pq-sae/results/raw/e1_ap_1000/wpa_supplicant.conf'
+1791827307.524925: ctrl_interface='/tmp/pqsae_ctrl_e1_36511/wpa_supplicant'
+1791827307.524928: ctrl_interface_group='0'
+1791827307.524933: sae_pwe=2
+1791827307.524936: Line: 5 - start of a new network block
+1791827307.524940: ssid - hexdump_ascii(len=9):
+     70 71 2d 73 61 65 2d 65 31                        pq-sae-e1       
+1791827307.524961: key_mgmt: 0x400
+1791827307.524965: proto: 0x2
+1791827307.524968: pairwise: 0x10
+1791827307.524971: group: 0x10
+1791827307.524974: PSK (ASCII passphrase) - hexdump_ascii(len=17):
+     73 65 63 72 65 74 70 61 73 73 77 6f 72 64 31 32   secretpassword12
+     33                                                3               
+1791827307.524985: ieee80211w=2 (0x2)
+1791827307.526437: PSK (from passphrase) - hexdump(len=32): ab 3c b1 96 51 61 42 b2 5c 6b 04 f0 dc 5c 4d f3 31 2b a9 9c 90 ee 24 f2 8f 33 ab 8a c8 c8 cf c3
+1791827307.526449: Priority group 0
+1791827307.526452:    id=1 ssid='pq-sae-e1'
+1791827307.531458: nl80211: TDLS supported
+1791827307.531471: nl80211: TDLS external setup
+1791827307.531476: nl80211: Supported cipher 00-0f-ac:1
+1791827307.531480: nl80211: Supported cipher 00-0f-ac:5
+1791827307.531483: nl80211: Supported cipher 00-0f-ac:2
+1791827307.531487: nl80211: Supported cipher 00-0f-ac:4
+1791827307.531490: nl80211: Supported cipher 00-0f-ac:10
+1791827307.531493: nl80211: Supported cipher 00-0f-ac:8
+1791827307.531496: nl80211: Supported cipher 00-0f-ac:9
+1791827307.531499: nl80211: Supported cipher 00-0f-ac:6
+1791827307.531503: nl80211: Supported cipher 00-0f-ac:13
+1791827307.531506: nl80211: Supported cipher 00-0f-ac:11
+1791827307.531509: nl80211: Supported cipher 00-0f-ac:12
+1791827307.531554: nl80211: Using driver-based off-channel TX
+1791827307.531563: nl80211: Driver-advertised extended capabilities (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1791827307.531569: nl80211: Driver-advertised extended capabilities mask (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1791827307.531575: nl80211: Supported vendor command: vendor_id=0x1374 subcmd=1
+1791827307.531579: nl80211: Supported vendor event: vendor_id=0x1374 subcmd=1
+1791827307.531584: mbssid: max interfaces 8, max profile periodicity 3
+1791827307.531593: nl80211: Use separate P2P group interface (driver advertised support)
+1791827307.531597: nl80211: use P2P_DEVICE support
+1791827307.531602: nl80211: key_mgmt=0x1f37ff2f enc=0xfef auth=0x7 flags=0xe5000d31fb5bfbe0 flags2=0xe0f008503 rrm_flags=0x10 probe_resp_offloads=0x0 max_stations=0 max_remain_on_chan=5000 max_scan_ssids=4
+1791827307.531606: nl80211: interface p2p-dev-wlan1 in phy phy2
+1791827307.531643: nl80211: Set mode ifindex 0 iftype 10 (P2P_DEVICE)
+1791827307.531660: nl80211: Failed to set interface 0 to mode 10: -22 (Invalid argument)
+1791827307.531695: nl80211: Subscribe to mgmt frames with non-AP handle 0x559ab7ffc0a0
+1791827307.531703: nl80211: Register frame type=0xb0 (WLAN_FC_STYPE_AUTH) nl_handle=0x559ab7ffc0a0 match=0700 multicast=0
+1791827307.531724: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=0104 multicast=0
+1791827307.531739: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=040a multicast=0
+1791827307.531754: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=040b multicast=0
+1791827307.531768: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=040c multicast=0
+1791827307.531782: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=040d multicast=0
+1791827307.531797: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=090a multicast=0
+1791827307.531811: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=090b multicast=0
+1791827307.531827: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=090c multicast=0
+1791827307.531841: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=090d multicast=0
+1791827307.531857: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=0409506f9a09 multicast=0
+1791827307.531872: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=7f506f9a09 multicast=0
+1791827307.531886: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=0409506f9a1a multicast=0
+1791827307.531909: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=0801 multicast=0
+1791827307.531923: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=040e multicast=0
+1791827307.531939: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=06 multicast=0
+1791827307.531953: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=0a07 multicast=0
+1791827307.531969: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=0a11 multicast=0
+1791827307.531983: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=0a0b multicast=0
+1791827307.531998: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=0a1a multicast=0
+1791827307.532013: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=1101 multicast=0
+1791827307.532028: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=1102 multicast=0
+1791827307.532042: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=0505 multicast=0
+1791827307.532056: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=0500 multicast=0
+1791827307.532071: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=1301 multicast=0
+1791827307.532086: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=1305 multicast=0
+1791827307.532101: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x559ab7ffc0a0 match=7e506f9a1a multicast=0
+1791827307.532165: rfkill: Cannot get wiphy information
+1791827307.532171: nl80211: RFKILL status not available
+1791827307.532211: nl80211: Start P2P Device p2p-dev-wlan1 (0x200000031): Success
+1791827307.532453: Add interface p2p-dev-wlan1 to existing radio phy2
+1791827307.532459: PTKSA: Initializing
+1791827307.532737: nl80211: No channel number found for frequency 5900 MHz
+1791827307.532744: nl80211: No channel number found for frequency 5905 MHz
+1791827307.532747: nl80211: No channel number found for frequency 5910 MHz
+1791827307.532750: nl80211: No channel number found for frequency 5915 MHz
+1791827307.532753: nl80211: No channel number found for frequency 5920 MHz
+1791827307.532756: nl80211: No channel number found for frequency 5925 MHz
+1791827307.532791: nl80211: No channel number found for frequency 902 MHz
+1791827307.532796: nl80211: No channel number found for frequency 903 MHz
+1791827307.532799: nl80211: No channel number found for frequency 904 MHz
+1791827307.532802: nl80211: No channel number found for frequency 905 MHz
+1791827307.532805: nl80211: No channel number found for frequency 906 MHz
+1791827307.532808: nl80211: No channel number found for frequency 907 MHz
+1791827307.532811: nl80211: No channel number found for frequency 908 MHz
+1791827307.532814: nl80211: No channel number found for frequency 909 MHz
+1791827307.532817: nl80211: No channel number found for frequency 910 MHz
+1791827307.532821: nl80211: No channel number found for frequency 911 MHz
+1791827307.532824: nl80211: No channel number found for frequency 912 MHz
+1791827307.532827: nl80211: No channel number found for frequency 913 MHz
+1791827307.532830: nl80211: No channel number found for frequency 914 MHz
+1791827307.532833: nl80211: No channel number found for frequency 915 MHz
+1791827307.532836: nl80211: No channel number found for frequency 916 MHz
+1791827307.532839: nl80211: No channel number found for frequency 917 MHz
+1791827307.532842: nl80211: No channel number found for frequency 918 MHz
+1791827307.532845: nl80211: No channel number found for frequency 919 MHz
+1791827307.532848: nl80211: No channel number found for frequency 920 MHz
+1791827307.532851: nl80211: No channel number found for frequency 921 MHz
+1791827307.532855: nl80211: No channel number found for frequency 922 MHz
+1791827307.532870: nl80211: No channel number found for frequency 923 MHz
+1791827307.532873: nl80211: No channel number found for frequency 924 MHz
+1791827307.532878: nl80211: No channel number found for frequency 925 MHz
+1791827307.532881: nl80211: No channel number found for frequency 926 MHz
+1791827307.532884: nl80211: No channel number found for frequency 927 MHz
+1791827307.532910: nl80211: Regulatory information - country=00
+1791827307.532914: nl80211: 2402-2472 @ 40 MHz 20 mBm
+1791827307.532917: nl80211: 2457-2482 @ 20 MHz 20 mBm (no IR)
+1791827307.532921: nl80211: 2474-2494 @ 20 MHz 20 mBm (no OFDM) (no IR)
+1791827307.532925: nl80211: 5170-5250 @ 80 MHz 20 mBm (no IR)
+1791827307.532929: nl80211: 5250-5330 @ 80 MHz 20 mBm (DFS) (no IR)
+1791827307.532932: nl80211: 5490-5730 @ 160 MHz 20 mBm (DFS) (no IR)
+1791827307.532935: nl80211: 5735-5835 @ 80 MHz 20 mBm (no IR)
+1791827307.532938: nl80211: 57240-63720 @ 2160 MHz 0 mBm
+1791827307.532951: nl80211: Remove unsupported mode
+1791827307.532954: nl80211: Added 802.11b mode based on 802.11g information
+1791827307.532959: nl80211: Mode IEEE 802.11g: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1791827307.532966: nl80211: Mode IEEE 802.11a: 5180 5200[NO_IR] 5220 5240[NO_IR] 5260[NO_IR][RADAR] 5280[NO_IR][RADAR] 5300[NO_IR][RADAR] 5320[NO_IR][RADAR] 5500[NO_IR][RADAR] 5520[NO_IR][RADAR] 5540[NO_IR][RADAR] 5560[NO_IR][RADAR] 5580[NO_IR][RADAR] 5600[NO_IR][RADAR] 5620[NO_IR][RADAR] 5640[NO_IR][RADAR] 5660[NO_IR][RADAR] 5680[NO_IR][RADAR] 5700[NO_IR][RADAR] 5745 5765[NO_IR] 5785[NO_IR] 5805[NO_IR] 5825[NO_IR] 5845[DISABLED] 5855[DISABLED] 5860[DISABLED] 5865[DISABLED] 5870[DISABLED] 5875[DISABLED] 5880[DISABLED] 5885[DISABLED] 5890[DISABLED] 5895[DISABLED] 5900[DISABLED] 5905[DISABLED] 5910[DISABLED] 5915[DISABLED] 5920[DISABLED] 5925[DISABLED]
+1791827307.532975: nl80211: Mode IEEE 802.11a: 5955[DISABLED] 5975[DISABLED] 5995[DISABLED] 6015[DISABLED] 6035[DISABLED] 6055[DISABLED] 6075[DISABLED] 6095[DISABLED] 6115[DISABLED] 6135[DISABLED] 6155[DISABLED] 6175[DISABLED] 6195[DISABLED] 6215[DISABLED] 6235[DISABLED] 6255[DISABLED] 6275[DISABLED] 6295[DISABLED] 6315[DISABLED] 6335[DISABLED] 6355[DISABLED] 6375[DISABLED] 6395[DISABLED] 6415[DISABLED] 6435[DISABLED] 6455[DISABLED] 6475[DISABLED] 6495[DISABLED] 6515[DISABLED] 6535[DISABLED] 6555[DISABLED] 6575[DISABLED] 6595[DISABLED] 6615[DISABLED] 6635[DISABLED] 6655[DISABLED] 6675[DISABLED] 6695[DISABLED] 6715[DISABLED] 6735[DISABLED] 6755[DISABLED] 6775[DISABLED] 6795[DISABLED] 6815[DISABLED] 6835[DISABLED] 6855[DISABLED] 6875[DISABLED] 6895[DISABLED] 6915[DISABLED] 6935[DISABLED] 6955[DISABLED] 6975[DISABLED] 6995[DISABLED] 7015[DISABLED] 7035[DISABLED] 7055[DISABLED] 7075[DISABLED] 7095[DISABLED] 7115[DISABLED]
+1791827307.532980: nl80211: Mode IEEE 802.11b: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1791827307.532982: Device country code set to '00' from hw feature data at init
+1791827307.532988: p2p-dev-wlan1: Own MAC address: 42:00:00:00:01:00
+1791827307.532993: p2p-dev-wlan1: RSN: flushing PMKID list in the driver
+1791827307.532996: nl80211: Flush PMKIDs
+1791827307.533011: p2p-dev-wlan1: State: DISCONNECTED -> INACTIVE
+1791827307.533016: p2p-dev-wlan1: WPS: UUID from the first interface: 572cf82f-c957-5653-9b16-b5cfb298abf1
+1791827307.533167: ENGINE: Loading builtin engines
+1791827307.533323: ENGINE: Loading builtin engines
+1791827307.533358: EAPOL: SUPP_PAE entering state DISCONNECTED
+1791827307.533361: EAPOL: Supplicant port status: Unauthorized
+1791827307.533364: nl80211: Skip set_supp_port(unauthorized) while not associated
+1791827307.533367: EAPOL: KEY_RX entering state NO_KEY_RECEIVE
+1791827307.533371: EAPOL: SUPP_BE entering state INITIALIZE
+1791827307.533373: EAP: EAP entering state DISABLED
+1791827307.533380: Using existing control interface directory.
+1791827307.533418: ctrl_interface_group=0
+1791827307.533453: P2P: Add operating class 81
+1791827307.533458: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827307.533468: P2P: Add operating class 115
+1791827307.533471: P2P: Channels - hexdump(len=2): 24 2c
+1791827307.533475: P2P: Add operating class 124
+1791827307.533479: P2P: Channels - hexdump(len=1): 95
+1791827307.533481: P2P: Add operating class 125
+1791827307.533484: P2P: Channels - hexdump(len=1): 95
+1791827307.533496: P2P: Add operating class 130
+1791827307.533500: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827307.533540: P2P: Own listen channel: 81:1
+1791827307.533570: P2P: Random operating channel: 81:11
+1791827307.533628: P2P: initialized
+1791827307.533638: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827307.533643: P2P: cli_channels:
+1791827307.533647: PR: Driver does not support Proximity Ranging - PR disabled
+1791827307.533651: MBO: Update non-preferred channels, non_pref_chan=N/A
+1791827307.533656: p2p-dev-wlan1: Added interface p2p-dev-wlan1
+1791827307.533660: p2p-dev-wlan1: State: INACTIVE -> DISCONNECTED
+1791827307.533664: nl80211: Set p2p-dev-wlan1 operstate 0->0 (DORMANT)
+1791827307.533667: netlink: Operstate: ifindex=0 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791827307.533677: p2p-dev-wlan1: Determining shared radio frequencies (max len 1)
+1791827307.533683: p2p-dev-wlan1: Shared frequencies (len=0): completed iteration
+1791827307.533687: P2P: Add operating class 81
+1791827307.533690: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827307.533694: P2P: Add operating class 115
+1791827307.533697: P2P: Channels - hexdump(len=2): 24 2c
+1791827307.533700: P2P: Add operating class 124
+1791827307.533702: P2P: Channels - hexdump(len=1): 95
+1791827307.533705: P2P: Add operating class 125
+1791827307.533708: P2P: Channels - hexdump(len=1): 95
+1791827307.533720: P2P: Add operating class 130
+1791827307.533724: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827307.533729: P2P: Update channel list
+1791827307.533735: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827307.533740: P2P: cli_channels:
+1791827307.533757: random: Got 20/20 bytes from /dev/random
+1791827307.533771: RTM_NEWLINK: ifi_index=9 ifname=wlan1 operstate=2 linkmode=1 ifi_family=0 ifi_flags=0x1003 ([UP])
+1791827307.533787: nl80211: Event message available
+1791827307.533800: nl80211: Drv Event 103 (NL80211_CMD_VENDOR) received for wlan1
+1791827307.533804: nl80211: Vendor event: wiphy=2 vendor_id=0x1374 subcmd=1
+1791827307.533807: nl80211: Vendor data - hexdump(len=8): 08 00 08 00 7c 00 00 00
+1791827307.533834: nl80211: QCA test event - hexdump(len=8): 08 00 08 00 7c 00 00 00
+1791827307.610969: wlan1: State: DISCONNECTED -> SCANNING
+1791827307.611014: wlan1: Determining shared radio frequencies (max len 1)
+1791827307.611029: wlan1: Shared frequencies (len=0): completed iteration
+1791827307.611040: P2P: Add operating class 81
+1791827307.611048: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827307.611058: P2P: Add operating class 115
+1791827307.611064: P2P: Channels - hexdump(len=2): 24 2c
+1791827307.611072: P2P: Add operating class 124
+1791827307.611078: P2P: Channels - hexdump(len=1): 95
+1791827307.611084: P2P: Add operating class 125
+1791827307.611090: P2P: Channels - hexdump(len=1): 95
+1791827307.611116: P2P: Add operating class 130
+1791827307.611125: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827307.611139: P2P: Update channel list
+1791827307.611154: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827307.611164: P2P: cli_channels:
+1791827307.611179: wlan1: Starting AP scan for wildcard SSID
+1791827307.611194: WPS: Building WPS IE for Probe Request
+1791827307.611201: WPS:  * Version (hardcoded 0x10)
+1791827307.611207: WPS:  * Request Type
+1791827307.611213: WPS:  * Config Methods (3108)
+1791827307.611218: WPS:  * UUID-E
+1791827307.611224: WPS:  * Primary Device Type
+1791827307.611230: WPS:  * RF Bands (3)
+1791827307.611236: WPS:  * Association State
+1791827307.611241: WPS:  * Configuration Error (0)
+1791827307.611247: WPS:  * Device Password ID (0)
+1791827307.611269: WPS:  * Manufacturer
+1791827307.611278: WPS:  * Model Name
+1791827307.611284: WPS:  * Model Number
+1791827307.611289: WPS:  * Device Name
+1791827307.611295: WPS:  * Version2 (0x20)
+1791827307.611303: P2P: * P2P IE header
+1791827307.611309: P2P: * Capability dev=25 group=00
+1791827307.611330: P2P: * Listen Channel: Regulatory Class 81 Channel 1
+1791827307.611343: wlan1: Add radio work 'scan'@0x559ab7ffc5c0
+1791827307.611354: wlan1: First radio work item in the queue - schedule start immediately
+1791827307.611372: wlan1: Starting radio work 'scan'@0x559ab7ffc5c0 after 0.000018 second wait
+1791827307.611383: wlan1: nl80211: scan request
+1791827307.611396: nl80211: Scan SSID 
+1791827307.611419: nl80211: Scan co-located APs on 6 GHz
+1791827307.611428: nl80211: Scan extra IEs - hexdump(len=148): 7f 0b 04 00 4a 02 01 40 40 40 00 00 20 dd 69 00 50 f2 04 10 4a 00 01 10 10 3a 00 01 00 10 08 00 02 31 08 10 47 00 10 57 2c f8 2f c9 57 56 53 9b 16 b5 cf b2 98 ab f1 10 54 00 08 00 00 00 00 00 00 00 00 10 3c 00 01 03 10 02 00 02 00 00 10 09 00 02 00 00 10 12 00 02 00 00 10 21 00 01 20 10 23 00 01 20 10 24 00 01 20 10 11 00 01 20 10 49 00 06 00 37 2a 00 01 20 dd 11 50 6f 9a 09 02 02 00 25 00 06 05 00 58 58 04 51 01 dd 07 50 6f 9a 16 03 01 03
+1791827307.611458: nl80211: Scan frequency 2412 MHz
+1791827307.611594: Scan requested (ret=0) - scan timeout 20 seconds
+1791827307.611615: nl80211: Event message available
+1791827307.611634: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan1
+1791827307.611643: wlan1: nl80211: Scan trigger
+1791827307.611654: wlan1: Event SCAN_STARTED (47) received
+1791827307.611668: wlan1: Own scan request started a scan in 0.000060 seconds
+1791827307.647560: RTM_NEWLINK: ifi_index=9 ifname=wlan1 wext ifi_family=0 ifi_flags=0x1003 ([UP])
+1791827307.647627: nl80211: Event message available
+1791827307.647654: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan1
+1791827307.647663: wlan1: nl80211: New scan results available
+1791827307.647677: nl80211: Scan probed for SSID ''
+1791827307.647684: nl80211: Scan included frequencies: 2412
+1791827307.647691: wlan1: Event SCAN_RESULTS (3) received
+1791827307.647702: wlan1: Scan completed in 0.036034 seconds
+1791827307.647784: nl80211: Received scan results (1 BSSes)
+1791827307.647839: wlan1: BSS: Start scan result update 1
+1791827307.647856: wlan1: MLD: No Multi-Link element
+1791827307.647868: wlan1: BSS: Add new id 0 BSSID 72:20:aa:1e:49:0b SSID 'pq-sae-e1' freq 2412
+1791827307.647883: BSS: last_scan_res_used=1/32
+1791827307.647893: wlan1: New scan results available (own=1 ext=0)
+1791827307.647911: wlan1: Radio work 'scan'@0x559ab7ffc5c0 done in 0.036538 seconds
+1791827307.647923: wlan1: radio_work_free('scan'@0x559ab7ffc5c0): num_active_works --> 0
+1791827307.647933: wlan1: Selecting BSS from priority group 0
+1791827307.647948: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827307.647966: wlan1:    selected based on RSN IE
+1791827307.647980: wlan1:    selected BSS 72:20:aa:1e:49:0b ssid='pq-sae-e1'
+1791827307.647997: wlan1: Considering connect request: reassociate: 0  selected: 72:20:aa:1e:49:0b  bssid: 00:00:00:00:00:00  pending: 00:00:00:00:00:00  wpa_state: SCANNING  ssid=0x559ab7f43480  current_ssid=(nil)
+1791827307.648009: wlan1: Request association with 72:20:aa:1e:49:0b
+1791827307.648020: SAE: Derive PT - group 19
+1791827307.648096: SAE: SSID - hexdump_ascii(len=9):
+     70 71 2d 73 61 65 2d 65 31                        pq-sae-e1       
+1791827307.648115: SAE: password - hexdump_ascii(len=17):
+     73 65 63 72 65 74 70 61 73 73 77 6f 72 64 31 32   secretpassword12
+     33                                                3               
+1791827307.648236: SAE: pwd-seed - hexdump(len=32): 77 be fa 32 c7 d0 8e dd 15 45 a2 70 dd 8a 8b a4 5f 81 a4 0a 97 50 3b 9b f0 ec 23 28 12 34 8d 2a
+1791827307.648260: SAE: pwd-value (u1 P1) - hexdump(len=48): 7e f4 9b 79 b6 6c ed ec ce 9e fa 4e 3a 4e ff 14 5d a7 73 03 66 6d 58 79 7c 2c 37 d3 e9 d8 3e 8f d9 75 41 6b 76 ca 1f fd 76 e6 c2 fa b7 90 d2 6a
+1791827307.648309: SAE: u1 - hexdump(len=32): 62 94 e8 b0 5d 7f 5f 17 46 ca ae 6d 64 cc 56 55 ce 70 7e fd ac 2b a9 63 fb f2 ab 35 41 8a 30 52
+1791827307.648345: SSWU: m - hexdump(len=32): 60 9f dc 6b 68 c7 42 6b df be 0b 4d a3 ec 1d ed 97 bc 97 de 83 33 b9 80 6d 3a 28 10 17 3e 04 52
+1791827307.648434: SSWU: t - hexdump(len=32): dd 4b fc b8 94 c7 89 a1 eb f0 d5 c2 8c 7b 3f 34 77 90 53 2d af ef 7c 73 c8 71 73 2d 34 ab f7 33
+1791827307.648455: SSWU: x1a = b / (z * a) - hexdump(len=32): a5 28 bd 86 96 bd af 99 6c 65 b9 82 d9 49 59 d3 14 6f e6 a0 20 69 30 90 bd ba 13 13 23 75 f2 24
+1791827307.648476: SSWU: x1b = (-b/a) * (1 + t) - hexdump(len=32): d7 06 da a3 42 aa 07 0a 5b e3 e5 ee 13 4e a7 b4 2d 07 2e 89 3a 5d c5 b1 47 fb 91 bf 81 76 25 d7
+1791827307.648487: SSWU: x1 = CSEL(l, x1a, x1b) - hexdump(len=32): d7 06 da a3 42 aa 07 0a 5b e3 e5 ee 13 4e a7 b4 2d 07 2e 89 3a 5d c5 b1 47 fb 91 bf 81 76 25 d7
+1791827307.648522: SSWU: gx1 = x1^3 + a * x1 + b - hexdump(len=32): 27 4f 74 df a4 67 3a ee c5 49 ae 83 19 f4 ba a4 94 4b e0 c1 f6 cf ab ff 66 84 35 cc d2 1b c3 76
+1791827307.648537: SSWU: x2 = z * u^2 * x1 - hexdump(len=32): 37 be d7 f2 c3 6e d3 b8 7b 6f 16 15 16 73 58 0a 25 28 f2 49 0d b0 7d 4e d5 26 b7 2c 38 b7 17 a1
+1791827307.648570: SSWU: gx2 = x2^3 + a * x2 + b - hexdump(len=32): 39 14 90 9f 3c 20 37 c0 84 4c aa 1e 70 1d 9a c5 73 1c 48 c3 bc f3 2b 5e c3 28 7a 46 37 ba 65 96
+1791827307.648629: SSWU: gx1^((p-1)/2) modulo p - hexdump(len=32): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01
+1791827307.648642: SSWU: v = CSEL(l, gx1, gx2) - hexdump(len=32): 27 4f 74 df a4 67 3a ee c5 49 ae 83 19 f4 ba a4 94 4b e0 c1 f6 cf ab ff 66 84 35 cc d2 1b c3 76
+1791827307.648653: SSWU: x = CSEL(l, x1, x2) - hexdump(len=32): d7 06 da a3 42 aa 07 0a 5b e3 e5 ee 13 4e a7 b4 2d 07 2e 89 3a 5d c5 b1 47 fb 91 bf 81 76 25 d7
+1791827307.648717: SSWU: y = sqrt(v) - hexdump(len=32): ec 79 13 7d 71 e1 81 a4 87 84 97 fd 4c 19 2c df ba b3 76 7a a7 25 1c 79 71 5b 27 c9 c1 22 a4 b2
+1791827307.648728: SSWU: p - y - hexdump(len=32): 13 86 ec 81 8e 1e 7e 5c 78 7b 68 02 b3 e6 d3 20 45 4c 89 86 58 da e3 86 8e a4 d8 36 3e dd 5b 4d
+1791827307.648741: SSWU: P.x - hexdump(len=32): d7 06 da a3 42 aa 07 0a 5b e3 e5 ee 13 4e a7 b4 2d 07 2e 89 3a 5d c5 b1 47 fb 91 bf 81 76 25 d7
+1791827307.648751: SSWU: P.y - hexdump(len=32): ec 79 13 7d 71 e1 81 a4 87 84 97 fd 4c 19 2c df ba b3 76 7a a7 25 1c 79 71 5b 27 c9 c1 22 a4 b2
+1791827307.648782: SAE: pwd-value (u2 P2) - hexdump(len=48): 7d 31 b7 b5 86 32 bb ef 79 e8 ec d1 33 e9 e4 0c 65 bd 81 4d fb 19 9c 00 7b 03 17 92 c6 2b 60 c2 e1 59 ea c4 67 97 75 a4 14 7e b1 23 b1 eb a2 b0
+1791827307.648796: SAE: u2 - hexdump(len=32): 96 42 f1 b4 4d 46 cb 23 77 9e a3 ed c6 0f b8 03 2d ea 89 53 6a fb e9 49 14 9a 59 e3 e2 8c bb d7
+1791827307.648815: SSWU: m - hexdump(len=32): 92 c4 90 e2 2d e8 c9 5b 88 1c dd 53 78 6b fa 20 c1 3a 7b bc eb f9 6e 8c d5 55 92 60 ba f3 a0 81
+1791827307.648875: SSWU: t - hexdump(len=32): f4 d5 2c 74 4d ff ec 01 01 4a d6 28 c8 77 95 e9 54 e4 2e b1 37 a8 26 57 9b b9 3f d7 0e 70 23 c3
+1791827307.648892: SSWU: x1a = b / (z * a) - hexdump(len=32): a5 28 bd 86 96 bd af 99 6c 65 b9 82 d9 49 59 d3 14 6f e6 a0 20 69 30 90 bd ba 13 13 23 75 f2 24
+1791827307.648909: SSWU: x1b = (-b/a) * (1 + t) - hexdump(len=32): 91 9b 9c 8d 07 99 36 c9 39 90 4b dc 1c 3a 02 6e 53 81 ae fb a9 06 81 e2 99 b3 b5 70 5c 07 5e a7
+1791827307.648919: SSWU: x1 = CSEL(l, x1a, x1b) - hexdump(len=32): 91 9b 9c 8d 07 99 36 c9 39 90 4b dc 1c 3a 02 6e 53 81 ae fb a9 06 81 e2 99 b3 b5 70 5c 07 5e a7
+1791827307.648942: SSWU: gx1 = x1^3 + a * x1 + b - hexdump(len=32): af e0 91 ff 5e eb 5b 5e 93 d6 61 45 d3 d9 b3 ef 24 30 bd 9d e2 a4 5c 7b 13 3b 9c 8c bb 54 77 bf
+1791827307.648951: SSWU: x2 = z * u^2 * x1 - hexdump(len=32): e5 86 25 b1 25 cf ce 54 87 32 b5 0b a3 2b fc f3 78 48 f4 a5 96 23 b4 83 c1 c5 63 17 67 34 b7 ed
+1791827307.648966: SSWU: gx2 = x2^3 + a * x2 + b - hexdump(len=32): b9 f3 d1 db 3b 6c 96 d5 ae 2d 8a 39 9a 9e 41 bf fb 15 b6 18 a0 51 0b 08 fc 71 4a 32 3a 9a b4 be
+1791827307.648997: SSWU: gx1^((p-1)/2) modulo p - hexdump(len=32): ff ff ff ff 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff ff ff ff ff ff ff ff fe
+1791827307.649003: SSWU: v = CSEL(l, gx1, gx2) - hexdump(len=32): b9 f3 d1 db 3b 6c 96 d5 ae 2d 8a 39 9a 9e 41 bf fb 15 b6 18 a0 51 0b 08 fc 71 4a 32 3a 9a b4 be
+1791827307.649008: SSWU: x = CSEL(l, x1, x2) - hexdump(len=32): e5 86 25 b1 25 cf ce 54 87 32 b5 0b a3 2b fc f3 78 48 f4 a5 96 23 b4 83 c1 c5 63 17 67 34 b7 ed
+1791827307.649035: SSWU: y = sqrt(v) - hexdump(len=32): c7 05 31 17 7f 9e eb b2 b7 6b 9e e6 5e b3 23 6a 3b d5 3b 72 cd d7 4e 70 e5 5e b0 58 32 0a fd 26
+1791827307.649041: SSWU: p - y - hexdump(len=32): 38 fa ce e7 80 61 14 4e 48 94 61 19 a1 4c dc 95 c4 2a c4 8e 32 28 b1 8f 1a a1 4f a7 cd f5 02 d9
+1791827307.649045: SSWU: P.x - hexdump(len=32): e5 86 25 b1 25 cf ce 54 87 32 b5 0b a3 2b fc f3 78 48 f4 a5 96 23 b4 83 c1 c5 63 17 67 34 b7 ed
+1791827307.649054: SSWU: P.y - hexdump(len=32): 38 fa ce e7 80 61 14 4e 48 94 61 19 a1 4c dc 95 c4 2a c4 8e 32 28 b1 8f 1a a1 4f a7 cd f5 02 d9
+1791827307.649072: SAE: Derive PT - group 20
+1791827307.649104: SAE: SSID - hexdump_ascii(len=9):
+     70 71 2d 73 61 65 2d 65 31                        pq-sae-e1       
+1791827307.649119: SAE: password - hexdump_ascii(len=17):
+     73 65 63 72 65 74 70 61 73 73 77 6f 72 64 31 32   secretpassword12
+     33                                                3               
+1791827307.649138: SAE: pwd-seed - hexdump(len=48): 09 e5 e7 d9 47 95 f3 4d 7f b9 37 f0 3d 7f b4 6a 92 fa c0 08 21 1a 6f ce 2f 2c 01 dc 18 fe ac f1 ca 63 2f 66 a2 53 ac 1c 31 5a 5b 15 49 87 9f f9
+1791827307.649149: SAE: pwd-value (u1 P1) - hexdump(len=72): a6 bc 6b d4 27 c9 b6 58 ea 72 87 55 ed 10 8d f9 a1 75 52 21 70 4d a7 f9 08 96 a8 b1 b5 c9 7f 8c 5c 0e 25 ab d6 67 a9 0f ba 70 fd 74 0e 07 e5 28 ce 0d 6b 03 44 e6 31 49 87 35 49 82 e2 04 76 52 e9 ff 7a bd 55 ba 58 9d
+1791827307.649159: SAE: u1 - hexdump(len=48): 08 96 a8 b1 b5 c9 7f 8d 02 ca 91 80 a4 ed cb 3c cc ad 3b 22 3e ce 8e a4 db 86 00 99 94 00 5a 66 f4 e4 ea d8 2d 9f b2 2b 1b 27 24 e5 c6 08 00 96
+1791827307.649172: SSWU: m - hexdump(len=48): 95 ff ec 62 6f 77 98 28 6d 32 8d 57 fa f7 d1 27 3c f1 10 4a 0e 1f b5 47 8d cc cf ab 2b 31 74 c7 7d 02 c9 7f 78 7f 62 80 47 7f 2b db 23 2f 09 0b
+1791827307.649233: SSWU: t - hexdump(len=48): 5d 2d ee 75 5c fe ce e1 a7 b5 31 7d 32 78 64 22 c4 40 bd a6 6b 70 71 64 fe f9 2a 95 2b 96 28 72 34 5b b4 7f 77 6d 7f 9f 0c f4 cb 40 1e ee c1 05
+1791827307.649246: SSWU: x1a = b / (z * a) - hexdump(len=48): 53 33 24 e1 1b 9e 31 1b ae e7 80 26 8d 71 8f 79 96 00 d2 91 4e 2e 41 ce b8 f9 72 03 fb 1c fc a5 c5 82 65 27 2e 81 4c ef 08 4a d3 ce 05 e3 01 31
+1791827307.649256: SSWU: x1b = (-b/a) * (1 + t) - hexdump(len=48): 25 f9 d2 91 cb 46 59 f4 c6 17 db 2d c9 cf 92 46 24 67 b0 77 e9 e1 52 47 ca 09 12 73 68 61 a8 53 c6 18 ac 34 e9 9c 6d a8 bc ad 7f 84 9b e6 8c 45
+1791827307.649262: SSWU: x1 = CSEL(l, x1a, x1b) - hexdump(len=48): 25 f9 d2 91 cb 46 59 f4 c6 17 db 2d c9 cf 92 46 24 67 b0 77 e9 e1 52 47 ca 09 12 73 68 61 a8 53 c6 18 ac 34 e9 9c 6d a8 bc ad 7f 84 9b e6 8c 45
+1791827307.649282: SSWU: gx1 = x1^3 + a * x1 + b - hexdump(len=48): ce 5b db 0c ec 62 d3 2e 64 78 36 2d 53 28 ad c8 f0 3e f0 ad b4 b7 70 30 f5 1f bc 69 07 90 fd fe 09 13 fb 18 e8 53 21 76 28 21 b7 54 6c dc a2 2e
+1791827307.649289: SSWU: x2 = z * u^2 * x1 - hexdump(len=48): ea 2e 9a 10 5b 35 f0 c5 1b 57 42 e0 bf fa 9f 42 bb 59 a1 68 34 ce 26 74 6d 2e c6 15 3c 22 fa 96 25 5e 19 28 c8 3b a7 31 fa 47 5f a2 cc 3d 0e 33
+1791827307.649309: SSWU: gx2 = x2^3 + a * x2 + b - hexdump(len=48): f2 67 2a 03 43 97 4a 0e fc 8e 0c c9 4e 41 da 02 89 34 14 d5 35 03 a5 09 c3 e3 9d 84 a6 53 44 6a bc c8 9e b7 7c 7c 05 3d d3 db a3 b9 78 3f dc 31
+1791827307.649360: SSWU: gx1^((p-1)/2) modulo p - hexdump(len=48): ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff fe ff ff ff ff 00 00 00 00 00 00 00 00 ff ff ff fe
+1791827307.649368: SSWU: v = CSEL(l, gx1, gx2) - hexdump(len=48): f2 67 2a 03 43 97 4a 0e fc 8e 0c c9 4e 41 da 02 89 34 14 d5 35 03 a5 09 c3 e3 9d 84 a6 53 44 6a bc c8 9e b7 7c 7c 05 3d d3 db a3 b9 78 3f dc 31
+1791827307.649379: SSWU: x = CSEL(l, x1, x2) - hexdump(len=48): ea 2e 9a 10 5b 35 f0 c5 1b 57 42 e0 bf fa 9f 42 bb 59 a1 68 34 ce 26 74 6d 2e c6 15 3c 22 fa 96 25 5e 19 28 c8 3b a7 31 fa 47 5f a2 cc 3d 0e 33
+1791827307.649437: SSWU: y = sqrt(v) - hexdump(len=48): 5a d8 7e 59 10 ae 20 2a d2 7b 2b 61 4b cd 87 b9 8e 6a c2 cd 0a 1a 03 13 0a 1c 56 5f 95 91 a4 4e b2 7e 7f c0 3d af c5 21 e2 d3 42 c7 00 54 b9 c3
+1791827307.649445: SSWU: p - y - hexdump(len=48): a5 27 81 a6 ef 51 df d5 2d 84 d4 9e b4 32 78 46 71 95 3d 32 f5 e5 fc ec f5 e3 a9 a0 6a 6e 5b b0 4d 81 80 3e c2 50 3a de 1d 2c bd 39 ff ab 46 3c
+1791827307.649452: SSWU: P.x - hexdump(len=48): ea 2e 9a 10 5b 35 f0 c5 1b 57 42 e0 bf fa 9f 42 bb 59 a1 68 34 ce 26 74 6d 2e c6 15 3c 22 fa 96 25 5e 19 28 c8 3b a7 31 fa 47 5f a2 cc 3d 0e 33
+1791827307.649458: SSWU: P.y - hexdump(len=48): a5 27 81 a6 ef 51 df d5 2d 84 d4 9e b4 32 78 46 71 95 3d 32 f5 e5 fc ec f5 e3 a9 a0 6a 6e 5b b0 4d 81 80 3e c2 50 3a de 1d 2c bd 39 ff ab 46 3c
+1791827307.649472: SAE: pwd-value (u2 P2) - hexdump(len=72): 33 79 a7 0a fa 66 6c f8 44 2d da 5d 82 cc a8 53 b3 2a 32 86 62 c3 f9 cb 80 1e 93 17 35 c0 ae 15 82 ab d5 a4 12 16 d7 8b 4a 75 e2 1d 42 d3 d2 65 24 b1 ca a4 bc e9 96 49 6f ee 03 f1 17 00 7a 57 9c 83 57 ad 8b 63 81 fc
+1791827307.649481: SAE: u2 - hexdump(len=48): 80 1e 93 17 35 c0 ae 15 b6 25 7c af 3f f6 eb 8e 89 0a 29 72 d6 54 ae 0b 93 bb df 91 89 10 55 35 94 13 2f c5 e6 a2 f0 24 ec e9 90 68 ee 27 7b c7
+1791827307.649489: SSWU: m - hexdump(len=48): ea 33 2e 79 a2 f3 f1 09 38 7a 39 14 20 1b 6d 9a 05 27 97 14 9e 80 e4 d0 b0 1f 68 3c dd 39 b3 b4 17 4a 2d 84 eb d1 87 db 5d f1 d6 b6 e5 8b 4c 1c
+1791827307.649541: SSWU: t - hexdump(len=48): db 03 ff c6 c7 ae 08 63 88 1e a3 4f 0d cb 09 3f d6 f8 46 b7 e1 c9 2d 86 52 b0 09 a7 a3 92 59 38 33 b5 b3 95 d1 87 5a c3 ea b8 07 6c d0 09 f3 01
+1791827307.649550: SSWU: x1a = b / (z * a) - hexdump(len=48): 53 33 24 e1 1b 9e 31 1b ae e7 80 26 8d 71 8f 79 96 00 d2 91 4e 2e 41 ce b8 f9 72 03 fb 1c fc a5 c5 82 65 27 2e 81 4c ef 08 4a d3 ce 05 e3 01 31
+1791827307.649560: SSWU: x1b = (-b/a) * (1 + t) - hexdump(len=48): 7c 69 e2 79 0c fc 4d 6f e3 78 5b 83 55 a1 b6 30 e9 66 75 6f 70 77 e9 95 a3 c4 fd 20 6b c1 93 ac 68 7a 24 0c f3 bd 2d 8e d9 5f 8b 9e bc 54 23 89
+1791827307.649566: SSWU: x1 = CSEL(l, x1a, x1b) - hexdump(len=48): 7c 69 e2 79 0c fc 4d 6f e3 78 5b 83 55 a1 b6 30 e9 66 75 6f 70 77 e9 95 a3 c4 fd 20 6b c1 93 ac 68 7a 24 0c f3 bd 2d 8e d9 5f 8b 9e bc 54 23 89
+1791827307.649586: SSWU: gx1 = x1^3 + a * x1 + b - hexdump(len=48): a3 73 0d 4f 00 2f ad 50 1c 1d d7 47 8b 85 c7 25 01 fd f9 83 ea d9 54 27 6c 43 e8 4e 24 e1 d8 59 94 4a 3b a8 e5 73 ce df 96 55 25 2c 18 9e 84 4a
+1791827307.649594: SSWU: x2 = z * u^2 * x1 - hexdump(len=48): 41 e1 10 d6 08 81 b8 a6 a9 d9 bf 65 2b 50 ac 89 ab aa 0a 36 4e e6 32 db e6 b8 47 93 2a 75 07 ec ce 96 90 b1 2f af 03 d8 9e c7 59 45 f7 9a 76 24
+1791827307.649613: SSWU: gx2 = x2^3 + a * x2 + b - hexdump(len=48): 89 67 01 5f 64 3d 4b 15 06 9e d2 a7 84 6b 5b b9 e4 ba 3b d6 6f fd f3 01 9e a0 0d eb ac 37 ec 05 bb a5 35 77 19 22 86 e1 19 52 7a c4 1c ef 18 c5
+1791827307.649663: SSWU: gx1^((p-1)/2) modulo p - hexdump(len=48): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01
+1791827307.649673: SSWU: v = CSEL(l, gx1, gx2) - hexdump(len=48): a3 73 0d 4f 00 2f ad 50 1c 1d d7 47 8b 85 c7 25 01 fd f9 83 ea d9 54 27 6c 43 e8 4e 24 e1 d8 59 94 4a 3b a8 e5 73 ce df 96 55 25 2c 18 9e 84 4a
+1791827307.649678: SSWU: x = CSEL(l, x1, x2) - hexdump(len=48): 7c 69 e2 79 0c fc 4d 6f e3 78 5b 83 55 a1 b6 30 e9 66 75 6f 70 77 e9 95 a3 c4 fd 20 6b c1 93 ac 68 7a 24 0c f3 bd 2d 8e d9 5f 8b 9e bc 54 23 89
+1791827307.649729: SSWU: y = sqrt(v) - hexdump(len=48): b7 d9 53 61 8c 60 dd 1c fa a1 31 1a d2 76 88 1a a7 37 8f 24 f0 bb fc b4 52 5e aa d9 8f 1d 96 74 9a 34 20 3f c0 50 b3 ab 1d 95 05 93 2e 21 85 65
+1791827307.649737: SSWU: p - y - hexdump(len=48): 48 26 ac 9e 73 9f 22 e3 05 5e ce e5 2d 89 77 e5 58 c8 70 db 0f 44 03 4b ad a1 55 26 70 e2 69 8a 65 cb df bf 3f af 4c 54 e2 6a fa 6d d1 de 7a 9a
+1791827307.649746: SSWU: P.x - hexdump(len=48): 7c 69 e2 79 0c fc 4d 6f e3 78 5b 83 55 a1 b6 30 e9 66 75 6f 70 77 e9 95 a3 c4 fd 20 6b c1 93 ac 68 7a 24 0c f3 bd 2d 8e d9 5f 8b 9e bc 54 23 89
+1791827307.649753: SSWU: P.y - hexdump(len=48): b7 d9 53 61 8c 60 dd 1c fa a1 31 1a d2 76 88 1a a7 37 8f 24 f0 bb fc b4 52 5e aa d9 8f 1d 96 74 9a 34 20 3f c0 50 b3 ab 1d 95 05 93 2e 21 85 65
+1791827307.649764: SAE: Derive PT - group 21
+1791827307.649785: SAE: SSID - hexdump_ascii(len=9):
+     70 71 2d 73 61 65 2d 65 31                        pq-sae-e1       
+1791827307.649793: SAE: password - hexdump_ascii(len=17):
+     73 65 63 72 65 74 70 61 73 73 77 6f 72 64 31 32   secretpassword12
+     33                                                3               
+1791827307.649806: SAE: pwd-seed - hexdump(len=64): 43 80 2e fd c6 2b 7f bf 3b 91 34 68 25 de af 86 ca cd 32 6c 12 0b 27 6e 36 b3 1f 40 b3 cd d2 36 bf ab 67 7c cb 25 50 f3 6b 47 50 64 11 51 a0 bc ac 2e 7e 94 93 64 52 4b f9 09 52 da 03 b1 cf 45
+1791827307.649818: SAE: pwd-value (u1 P1) - hexdump(len=99): 20 5a 0e 7d dd 27 5f 72 10 f5 17 88 7c e6 d1 70 17 e5 be 59 c5 a1 6d 61 71 5a 10 1e 21 55 b2 3d 95 78 d3 3f 83 ab aa 55 99 b5 b2 36 57 c0 70 be eb 67 36 2c 4e 45 d3 4c df 93 6f 95 85 18 a5 cd 8a c2 7a c3 64 31 09 e7 5a 84 4e a0 7e 87 d2 52 1f b7 47 dc 19 dc ff c2 62 69 40 6a 00 03 64 8d 02 42 18
+1791827307.649829: SAE: u1 - hexdump(len=66): 00 d3 3f 83 ab aa 55 99 b5 b2 36 57 c0 70 be eb 67 36 2c 4e 45 d3 4c df 93 6f 95 85 18 a5 cd 8a d2 a7 ca a3 1f 9d 97 13 8c c9 2c 42 c6 45 ba d7 c3 3a bb 46 bf d0 79 13 21 ed 72 0f 14 0f 66 21 0c d4
+1791827307.649840: SSWU: m - hexdump(len=66): 00 e2 a5 ca 99 89 47 fb db bd 14 0c da 2b d5 a9 89 55 3a 9a fb f0 43 98 8a d0 e1 88 27 79 94 67 0c 0a 08 bf a2 2c bf 7f 1e 7d 11 ab 21 42 96 66 16 44 96 4d 61 80 02 8d 94 7a fd b2 cb 29 2a 6c c7 4a
+1791827307.649976: SSWU: t - hexdump(len=66): 01 ae fc 44 a9 d5 14 6c 82 7b 90 75 dc 80 6a 07 89 7d 36 1c 00 e6 ff ee c0 14 ac 65 31 be 5e d9 c0 44 09 03 f2 89 c2 ab 04 b6 71 0f e4 fd a4 5c 20 e8 e6 f7 c4 d4 3b 8d 5d dc f5 89 b6 91 73 58 c1 d2
+1791827307.649989: SSWU: x1a = b / (z * a) - hexdump(len=66): 00 b1 77 1a 8f 72 cb d7 b7 82 a1 8c d8 22 b9 e0 70 13 e2 e7 89 87 a2 24 41 d4 4f 64 60 cc 21 3e c0 d2 c7 2c c4 c6 d3 b5 36 f4 ec 86 e5 65 1a 4e cf eb 44 74 52 a0 af c3 af 14 29 45 c2 a7 08 f1 5a 95
+1791827307.649999: SSWU: x1b = (-b/a) * (1 + t) - hexdump(len=66): 00 e8 e3 f6 bc 98 d1 2d ca be 23 aa 20 b5 55 3a 69 30 d0 dd e5 3d 83 30 54 a1 dd 15 b1 14 e8 dc e5 a2 5a df d7 f8 1b db 4d 8c 65 12 e7 52 fc 8d 66 61 5f 13 a1 0f 58 89 0c 95 44 4a 00 4b 22 79 49 8b
+1791827307.650007: SSWU: x1 = CSEL(l, x1a, x1b) - hexdump(len=66): 00 e8 e3 f6 bc 98 d1 2d ca be 23 aa 20 b5 55 3a 69 30 d0 dd e5 3d 83 30 54 a1 dd 15 b1 14 e8 dc e5 a2 5a df d7 f8 1b db 4d 8c 65 12 e7 52 fc 8d 66 61 5f 13 a1 0f 58 89 0c 95 44 4a 00 4b 22 79 49 8b
+1791827307.650038: SSWU: gx1 = x1^3 + a * x1 + b - hexdump(len=66): 01 1b b1 a9 52 ff 00 0d fd 76 54 94 16 05 7e 13 d0 44 71 56 8e 3d 9c 84 c0 33 c6 a4 8b 39 8f 4d aa 3d 02 99 da ce 3b 67 47 eb 89 c1 7d a7 fd 79 ae a2 ff 7c 20 4a 72 6d 58 fb 62 ee ed 78 2f 3f 71 7f
+1791827307.650047: SSWU: x2 = z * u^2 * x1 - hexdump(len=66): 00 f7 8f d7 cd dc 2e 61 56 8b b3 15 21 c6 52 bd b9 2c 3d 97 42 7e e5 5b 45 95 10 d0 be c5 d5 60 8b 7d db f2 47 e6 ef b8 17 6e ea 45 57 af a3 74 cb 88 86 ec bd 1b f1 1e c7 26 e9 d5 8f 00 95 2c a5 e8
+1791827307.650076: SSWU: gx2 = x2^3 + a * x2 + b - hexdump(len=66): 00 09 f3 b1 d7 d8 fe 75 45 dd bc ef 14 4c 43 f5 9a 3f 94 e7 d5 b4 8b ff c7 d3 b0 03 ef 49 b6 26 e3 e7 54 c8 0e 30 c3 37 d9 59 bb 97 da 83 45 23 35 60 02 90 12 fb 2c 1d fd 16 9d a9 48 3d 3b 21 ae 3e
+1791827307.650212: SSWU: gx1^((p-1)/2) modulo p - hexdump(len=66): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01
+1791827307.650222: SSWU: v = CSEL(l, gx1, gx2) - hexdump(len=66): 01 1b b1 a9 52 ff 00 0d fd 76 54 94 16 05 7e 13 d0 44 71 56 8e 3d 9c 84 c0 33 c6 a4 8b 39 8f 4d aa 3d 02 99 da ce 3b 67 47 eb 89 c1 7d a7 fd 79 ae a2 ff 7c 20 4a 72 6d 58 fb 62 ee ed 78 2f 3f 71 7f
+1791827307.650233: SSWU: x = CSEL(l, x1, x2) - hexdump(len=66): 00 e8 e3 f6 bc 98 d1 2d ca be 23 aa 20 b5 55 3a 69 30 d0 dd e5 3d 83 30 54 a1 dd 15 b1 14 e8 dc e5 a2 5a df d7 f8 1b db 4d 8c 65 12 e7 52 fc 8d 66 61 5f 13 a1 0f 58 89 0c 95 44 4a 00 4b 22 79 49 8b
+1791827307.650368: SSWU: y = sqrt(v) - hexdump(len=66): 00 cc 0c 70 5a 7a df 66 37 8f b9 62 25 89 6e a6 2a 43 60 6c 04 77 db 2e 60 ac f0 f8 20 34 9c e8 2a 63 c5 32 97 9b 2e bd e3 77 26 1a a1 f1 20 d7 1c b8 ff c8 c2 ff bb 79 99 0f fa 10 e6 1e a4 31 29 54
+1791827307.650377: SSWU: p - y - hexdump(len=66): 01 33 f3 8f a5 85 20 99 c8 70 46 9d da 76 91 59 d5 bc 9f 93 fb 88 24 d1 9f 53 0f 07 df cb 63 17 d5 9c 3a cd 68 64 d1 42 1c 88 d9 e5 5e 0e df 28 e3 47 00 37 3d 00 44 86 66 f0 05 ef 19 e1 5b ce d6 ab
+1791827307.650384: SSWU: P.x - hexdump(len=66): 00 e8 e3 f6 bc 98 d1 2d ca be 23 aa 20 b5 55 3a 69 30 d0 dd e5 3d 83 30 54 a1 dd 15 b1 14 e8 dc e5 a2 5a df d7 f8 1b db 4d 8c 65 12 e7 52 fc 8d 66 61 5f 13 a1 0f 58 89 0c 95 44 4a 00 4b 22 79 49 8b
+1791827307.650390: SSWU: P.y - hexdump(len=66): 00 cc 0c 70 5a 7a df 66 37 8f b9 62 25 89 6e a6 2a 43 60 6c 04 77 db 2e 60 ac f0 f8 20 34 9c e8 2a 63 c5 32 97 9b 2e bd e3 77 26 1a a1 f1 20 d7 1c b8 ff c8 c2 ff bb 79 99 0f fa 10 e6 1e a4 31 29 54
+1791827307.650412: SAE: pwd-value (u2 P2) - hexdump(len=99): 0b d6 8c 4b 0c f0 7b f8 44 9d bf 8a c8 31 08 e9 64 c0 b2 7a 21 45 e9 75 ef 68 80 ee a4 02 6e d5 43 54 ac 6a 1b 38 6d 2c eb 06 38 88 e4 9c 49 6e ee a6 74 68 7c 42 76 7d 09 e8 e1 7e 03 7a 8c 34 34 b1 90 23 aa 22 c6 49 3e cc 51 84 93 d3 6b 50 ae d5 95 1a 9f 56 ac ec a8 b1 d7 b6 70 0d 88 52 d2 8c 79
+1791827307.650422: SAE: u2 - hexdump(len=66): 00 ac 6a 1b 38 6d 2c eb 06 38 88 e4 9c 49 6e ee a6 74 68 7c 42 76 7d 09 e8 e1 7e 03 7a 8c 34 34 b7 7b 69 cf a9 3e 87 3a ee a0 64 59 37 83 d5 23 87 f5 73 dc 67 4f e1 63 a9 8b f6 e7 5f 89 8a 3d 2e 23
+1791827307.650432: SSWU: m - hexdump(len=66): 01 21 6c 7c 02 cc 0d 9c cf 2c 94 2e 40 6f d7 aa b7 ef 2b f8 b1 bf e5 99 5c 2f 32 9c 7e a0 3d d6 09 4c 86 88 26 9a 93 5a 44 bc 1a 51 65 e6 9e 2e e5 df 3b d2 1a 71 01 24 91 67 ed a9 af c7 1d d2 2f 17
+1791827307.650574: SSWU: t - hexdump(len=66): 01 fa f9 e6 e8 24 0e 05 dc 8d 04 ee a1 0c 83 4d 16 cb e8 15 01 23 c2 11 a4 a9 35 6d 3a 26 6a 7f cd a7 31 7f c9 47 38 c3 2a 24 53 fc 7f 4b 0a c8 a5 a7 63 78 7a 5c 37 fe b9 48 8a cc 93 ab 01 c4 e2 eb
+1791827307.650586: SSWU: x1a = b / (z * a) - hexdump(len=66): 00 b1 77 1a 8f 72 cb d7 b7 82 a1 8c d8 22 b9 e0 70 13 e2 e7 89 87 a2 24 41 d4 4f 64 60 cc 21 3e c0 d2 c7 2c c4 c6 d3 b5 36 f4 ec 86 e5 65 1a 4e cf eb 44 74 52 a0 af c3 af 14 29 45 c2 a7 08 f1 5a 95
+1791827307.650596: SSWU: x1b = (-b/a) * (1 + t) - hexdump(len=66): 00 d8 ed 08 f0 28 15 53 dc c3 e4 1a 4a 9c de b3 e6 c6 81 a1 2e a3 33 e6 1a 4c 4e 2b c7 b6 07 42 8d d1 06 e0 f0 88 ad 2a 95 4d c8 10 96 76 7e e3 62 4a 0b d2 fb f7 82 8a 2c 35 08 f7 e7 5c 3f 18 2f 55
+1791827307.650603: SSWU: x1 = CSEL(l, x1a, x1b) - hexdump(len=66): 00 d8 ed 08 f0 28 15 53 dc c3 e4 1a 4a 9c de b3 e6 c6 81 a1 2e a3 33 e6 1a 4c 4e 2b c7 b6 07 42 8d d1 06 e0 f0 88 ad 2a 95 4d c8 10 96 76 7e e3 62 4a 0b d2 fb f7 82 8a 2c 35 08 f7 e7 5c 3f 18 2f 55
+1791827307.650634: SSWU: gx1 = x1^3 + a * x1 + b - hexdump(len=66): 00 fe 30 5a e2 a8 54 5d e9 79 8b 79 ae ce 85 12 c9 1d f3 49 7a d8 c7 35 58 35 2f f3 24 68 4f ef dd f8 02 3d 15 60 43 9d ca 05 39 66 08 94 bf fb d2 01 ee 2a 1c 36 db c6 11 e9 90 61 4b 92 81 b2 a8 ce
+1791827307.650642: SSWU: x2 = z * u^2 * x1 - hexdump(len=66): 01 f4 9d fe 13 32 dd 1e 00 6c da a4 14 56 39 6b f4 92 e2 02 a0 51 a0 f2 9e 1d e8 21 f9 23 42 af b1 a9 8d 66 ab a1 53 aa fd e9 01 30 21 98 c6 13 e4 69 c2 ce 9b 51 82 29 4b 6c 29 1a 28 6c aa e3 d1 31
+1791827307.650673: SSWU: gx2 = x2^3 + a * x2 + b - hexdump(len=66): 00 eb 99 70 a6 b1 d4 61 37 55 81 12 ed 49 d6 d6 33 1d 11 e6 23 6f e2 2f 3c 1c c4 15 e6 c2 86 aa b5 85 3e bb 81 29 17 d0 8f 38 61 dd b2 b5 f3 e2 f5 db f2 f9 d7 33 26 13 64 a8 15 68 44 38 02 4e 31 87
+1791827307.650810: SSWU: gx1^((p-1)/2) modulo p - hexdump(len=66): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01
+1791827307.650819: SSWU: v = CSEL(l, gx1, gx2) - hexdump(len=66): 00 fe 30 5a e2 a8 54 5d e9 79 8b 79 ae ce 85 12 c9 1d f3 49 7a d8 c7 35 58 35 2f f3 24 68 4f ef dd f8 02 3d 15 60 43 9d ca 05 39 66 08 94 bf fb d2 01 ee 2a 1c 36 db c6 11 e9 90 61 4b 92 81 b2 a8 ce
+1791827307.650826: SSWU: x = CSEL(l, x1, x2) - hexdump(len=66): 00 d8 ed 08 f0 28 15 53 dc c3 e4 1a 4a 9c de b3 e6 c6 81 a1 2e a3 33 e6 1a 4c 4e 2b c7 b6 07 42 8d d1 06 e0 f0 88 ad 2a 95 4d c8 10 96 76 7e e3 62 4a 0b d2 fb f7 82 8a 2c 35 08 f7 e7 5c 3f 18 2f 55
+1791827307.650961: SSWU: y = sqrt(v) - hexdump(len=66): 01 c7 c0 fa e1 dd c1 22 3e 56 aa b5 fd 5f 49 c8 c3 d3 31 a3 f1 ed 9d d7 d8 5d e2 b8 af 5c 40 47 fe d1 c0 2f d6 82 be 84 0c 3e 20 9a 0a a1 54 b1 5e 41 0a 71 de 94 d0 ef 10 d8 de 24 55 cb e9 c6 85 e8
+1791827307.650970: SSWU: p - y - hexdump(len=66): 00 38 3f 05 1e 22 3e dd c1 a9 55 4a 02 a0 b6 37 3c 2c ce 5c 0e 12 62 28 27 a2 1d 47 50 a3 bf b8 01 2e 3f d0 29 7d 41 7b f3 c1 df 65 f5 5e ab 4e a1 be f5 8e 21 6b 2f 10 ef 27 21 db aa 34 16 39 7a 17
+1791827307.650977: SSWU: P.x - hexdump(len=66): 00 d8 ed 08 f0 28 15 53 dc c3 e4 1a 4a 9c de b3 e6 c6 81 a1 2e a3 33 e6 1a 4c 4e 2b c7 b6 07 42 8d d1 06 e0 f0 88 ad 2a 95 4d c8 10 96 76 7e e3 62 4a 0b d2 fb f7 82 8a 2c 35 08 f7 e7 5c 3f 18 2f 55
+1791827307.650983: SSWU: P.y - hexdump(len=66): 00 38 3f 05 1e 22 3e dd c1 a9 55 4a 02 a0 b6 37 3c 2c ce 5c 0e 12 62 28 27 a2 1d 47 50 a3 bf b8 01 2e 3f d0 29 7d 41 7b f3 c1 df 65 f5 5e ab 4e a1 be f5 8e 21 6b 2f 10 ef 27 21 db aa 34 16 39 7a 17
+1791827307.650998: TDLS: TDLS is allowed in the target BSS
+1791827307.651001: TDLS: TDLS channel switch allowed in the target BSS
+1791827307.651005: wlan1: No ongoing scan/p2p-scan found to abort
+1791827307.651011: wlan1: Add radio work 'sme-connect'@0x559ab801a010
+1791827307.651017: wlan1: First radio work item in the queue - schedule start immediately
+1791827307.651029: wlan1: Starting radio work 'sme-connect'@0x559ab801a010 after 0.000012 second wait
+1791827307.651034: wlan1: WPA: clearing own WPA/RSN IE
+1791827307.651038: wlan1: RSN: clearing own RSNXE
+1791827307.651042: SME: sme_send_authentication
+1791827307.651046: wlan1: Automatic auth_alg selection: 0x1
+1791827307.651052: wlan1: Using SAE auth_alg
+1791827307.651056: RSN: PMKSA cache search - network_ctx=(nil) try_opportunistic=0 akmp=0x0
+1791827307.651059: RSN: Search for BSSID 72:20:aa:1e:49:0b
+1791827307.651062: RSN: No PMKSA cache entry found
+1791827307.651065: wlan1: RSN: using IEEE 802.11i/D9.0
+1791827307.651070: wlan1: WPA: Selected cipher suites: group 16 pairwise 16 key_mgmt 1024 proto 2
+1791827307.651075: wlan1: WPA: Selected mgmt group cipher 32
+1791827307.651080: wlan1: WPA: clearing AP WPA IE
+1791827307.651085: WPA: set AP RSN IE - hexdump(len=22): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00
+1791827307.651089: WPA: set AP RSNXE - hexdump(len=3): f4 01 20
+1791827307.651093: wlan1: RSN: Clearing AP RSNE Override element
+1791827307.651097: wlan1: RSN: Clearing AP RSNE Override 2 element
+1791827307.651101: wlan1: RSN: Clearing AP RSNXE Override element
+1791827307.651105: wlan1: RSN: Clearing AP Security Profile element
+1791827307.651110: wlan1: WPA: AP group 0x10 network profile group 0x10; available group 0x10
+1791827307.651115: wlan1: WPA: using GTK CCMP
+1791827307.651120: wlan1: WPA: AP pairwise 0x10 network profile pairwise 0x10; available pairwise 0x10
+1791827307.651124: wlan1: WPA: using PTK CCMP
+1791827307.651129: wlan1: WPA: AP key_mgmt 0x400 network profile key_mgmt 0x400; available key_mgmt 0x400
+1791827307.651133: wlan1: RSN: using KEY_MGMT SAE
+1791827307.651138: wlan1: WPA: AP mgmt_group_cipher 0x20 network profile mgmt_group_cipher 0x0; available mgmt_group_cipher 0x20
+1791827307.651142: wlan1: WPA: using MGMT group cipher AES-128-CMAC
+1791827307.651151: WPA: Set own WPA IE default - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 00 00 00 0f ac 06
+1791827307.651158: RSN: Set own RSNXE default - hexdump(len=3): f4 01 20
+1791827307.651161: wlan1: SME: Selected AP supports MFP: require MFP
+1791827307.651166: RRM: Determining whether RRM can be used - device support: 0x10
+1791827307.651169: RRM: No RRM in network
+1791827307.651173: Cannot determine channel width
+1791827307.651202: Added supported operating classes IE - hexdump(len=25): 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80
+1791827307.651210: SME: sme_send_authentication at skip_setup: skip_auth=0 params.auth_alg=0x10
+1791827307.651213: RSN: PMKSA cache search - network_ctx=0x559ab7f43480 try_opportunistic=0 akmp=0x400
+1791827307.651216: RSN: Search for BSSID 72:20:aa:1e:49:0b
+1791827307.651220: RSN: No PMKSA cache entry found
+1791827307.651231: SAE: Selecting supported ECC group 19
+1791827307.651234: wlan1: SME: Selected SAE group 19
+1791827307.651239: SAE: Derive PWE from PT
+1791827307.651249: SAE: PT.x - hexdump(len=32): 5c 38 86 ee 5d 23 e3 c5 a4 c9 e9 43 b2 df 54 00 5f b1 98 93 cb ce d6 55 08 75 82 85 99 4b 92 51
+1791827307.651255: SAE: PT.y - hexdump(len=32): be c3 48 76 b1 45 35 6e 54 43 6c 46 82 1d 84 c5 bf e0 82 12 fc 5d 3c 58 98 38 df 50 61 97 7a 4b
+1791827307.651259: SAE: val = H(0^n, MAX(addrs) || MIN(addrs))
+1791827307.651266: SAE: val - hexdump(len=32): de c4 43 a7 32 30 94 70 44 5e 23 c2 0d 87 be 37 b1 4e 90 4d 6d c9 3e 68 6c 53 40 41 22 88 45 db
+1791827307.651272: SAE: val(reduced to 1..q-1) - hexdump(len=32): de c4 43 a7 32 30 94 70 44 5e 23 c2 0d 87 be 37 b1 4e 90 4d 6d c9 3e 68 6c 53 40 41 22 88 45 dc
+1791827307.651337: SAE: PWE.x - hexdump(len=32): fb 90 fe 82 d7 ad 42 b5 60 04 b6 69 67 7a 35 af 89 93 64 91 48 70 99 7d c7 64 6e 8e f2 f4 38 e8
+1791827307.651344: SAE: PWE.y - hexdump(len=32): 11 3c 78 67 af 9b 8c bb db 27 c5 ed 1e f8 4b 52 08 7d 7f 76 2a d1 50 b8 09 eb 77 26 71 b5 69 d3
+1791827307.651422: SAE: own commit-scalar - hexdump(len=32): 46 a4 ea 13 00 e1 8c 10 6b 4d cd 09 c2 63 89 a4 63 7c 82 0f f7 0e bc 71 bf 09 4c d9 b4 36 ff 52
+1791827307.651434: SAE: own commit-element(x) - hexdump(len=32): fa 1b b9 db 5f 16 4f c1 fa d5 6e 57 7e 5e 3e 0f d9 2c f8 66 ce e3 28 53 d5 72 52 d6 f5 d9 e6 87
+1791827307.651439: SAE: own commit-element(y) - hexdump(len=32): 6e 2b ce 9e 81 e6 9f f9 83 06 fd 4e 3d 06 be 84 65 97 ec 15 f8 36 81 f5 35 a4 a1 a3 91 c2 88 d1
+1791827307.651444: EAPOL: External notification - EAP success=0
+1791827307.651449: EAPOL: External notification - EAP fail=0
+1791827307.651451: EAPOL: External notification - portControl=Auto
+1791827307.651455: wlan1: Cancelling scan request
+1791827307.651465: wlan1: SME: Trying to authenticate with 72:20:aa:1e:49:0b (SSID='pq-sae-e1' freq=2412 MHz)
+1791827307.651469: EAPOL: External notification - portValid=0
+1791827307.651474: wlan1: State: SCANNING -> AUTHENTICATING
+1791827307.651480: wlan1: Determining shared radio frequencies (max len 1)
+1791827307.651485: wlan1: Shared frequencies (len=0): completed iteration
+1791827307.651490: P2P: Add operating class 81
+1791827307.651494: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827307.651497: P2P: Add operating class 115
+1791827307.651500: P2P: Channels - hexdump(len=2): 24 2c
+1791827307.651503: P2P: Add operating class 124
+1791827307.651507: P2P: Channels - hexdump(len=1): 95
+1791827307.651510: P2P: Add operating class 125
+1791827307.651513: P2P: Channels - hexdump(len=1): 95
+1791827307.651524: P2P: Add operating class 130
+1791827307.651528: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827307.651535: P2P: Update channel list
+1791827307.651542: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827307.651548: P2P: cli_channels:
+1791827307.651596: nl80211: Data frame filter flags=0x4
+1791827307.651645: wlan1: Determining shared radio frequencies (max len 1)
+1791827307.651653: wlan1: Shared frequencies (len=0): completed iteration
+1791827307.651657: nl80211: Authenticate (ifindex=9)
+1791827307.651666:   * bssid=72:20:aa:1e:49:0b
+1791827307.651670:   * freq=2412
+1791827307.651672:   * SSID=pq-sae-e1
+1791827307.651675:   * IEs - hexdump(len=0): [NULL]
+1791827307.651678:   * auth_data - hexdump(len=102): 01 00 7e 00 13 00 46 a4 ea 13 00 e1 8c 10 6b 4d cd 09 c2 63 89 a4 63 7c 82 0f f7 0e bc 71 bf 09 4c d9 b4 36 ff 52 fa 1b b9 db 5f 16 4f c1 fa d5 6e 57 7e 5e 3e 0f d9 2c f8 66 ce e3 28 53 d5 72 52 d6 f5 d9 e6 87 6e 2b ce 9e 81 e6 9f f9 83 06 fd 4e 3d 06 be 84 65 97 ec 15 f8 36 81 f5 35 a4 a1 a3 91 c2 88 d1
+1791827307.651687:   * Auth Type 4
+1791827307.651808: nl80211: Authentication request sent successfully
+1791827307.651820: nl80211: Event message available
+1791827307.651826: nl80211: Drv Event 19 (NL80211_CMD_NEW_STATION) received for wlan1
+1791827307.651829: nl80211: New station 72:20:aa:1e:49:0b
+1791827307.652611: nl80211: Event message available
+1791827307.652636: nl80211: Drv Event 37 (NL80211_CMD_AUTHENTICATE) received for wlan1
+1791827307.652641: nl80211: MLME event 37 (NL80211_CMD_AUTHENTICATE) on wlan1(02:00:00:00:01:00) A1=02:00:00:00:01:00 A2=72:20:aa:1e:49:0b on link_id=-1
+1791827307.652648: nl80211: MLME event frame - hexdump(len=1030): b0 00 3a 01 02 00 00 00 01 00 72 20 aa 1e 49 0b 72 20 aa 1e 49 0b 20 3f 03 00 01 00 00 00 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 6b 17 d1 f2 e1 2c 42 47 f8 bc e6 e5 63 a4 40 f2 77 03 7d 81 2d eb 33 a0 f4 a1 39 45 d8 98 c2 96 4f e3 42 e2 fe 1a 7f 9b 8e e7 eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31 5e ce cb b6 40 68 37 bf 51 f5 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791827307.652744: nl80211: Authenticate event
+1791827307.652754: wlan1: Event AUTH (10) received
+1791827307.652763: wlan1: SME: Authentication response: peer=72:20:aa:1e:49:0b auth_type=3 auth_transaction=1 status_code=0
+1791827307.652768: SME: Authentication response IEs - hexdump(len=1000): 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 6b 17 d1 f2 e1 2c 42 47 f8 bc e6 e5 63 a4 40 f2 77 03 7d 81 2d eb 33 a0 f4 a1 39 45 d8 98 c2 96 4f e3 42 e2 fe 1a 7f 9b 8e e7 eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31 5e ce cb b6 40 68 37 bf 51 f5 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791827307.652853: wlan1: SME: SAE authentication transaction 1 status code 0
+1791827307.652858: wlan1: SME SAE commit
+1791827307.652864: SAE: Unexpected use of status code 0 in SAE commit when H2E was expected
+1791827307.652870: wlan1: Radio work 'sme-connect'@0x559ab801a010 done in 0.001840 seconds
+1791827307.652876: wlan1: radio_work_free('sme-connect'@0x559ab801a010): num_active_works --> 0
+1791827307.652882: wlan1: Added BSSID 72:20:aa:1e:49:0b into ignore list, ignoring for 10 seconds
+1791827307.652888: wlan1: Scan results matching the currently selected network
+1791827307.652895: wlan1: Selecting BSS from priority group 0
+1791827307.652907: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827307.652913: wlan1:    skip - BSSID ignored (count=1 limit=0)
+1791827307.652918: wlan1: No suitable network found
+1791827307.652925: wlan1: Setting scan request: 5.000000 sec
+1791827307.652935: wlan1: Consecutive connection failures: 1 --> request scan in 100 ms
+1791827307.652940: wlan1: Rescheduling scan request: 0.100000 sec
+1791827307.652946: wlan1: State: AUTHENTICATING -> DISCONNECTED
+1791827307.652951: nl80211: Set wlan1 operstate 0->0 (DORMANT)
+1791827307.652955: netlink: Operstate: ifindex=9 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791827307.652968: wlan1: Determining shared radio frequencies (max len 1)
+1791827307.652975: wlan1: Shared frequencies (len=0): completed iteration
+1791827307.652981: P2P: Add operating class 81
+1791827307.652985: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827307.652990: P2P: Add operating class 115
+1791827307.652993: P2P: Channels - hexdump(len=2): 24 2c
+1791827307.652999: P2P: Add operating class 124
+1791827307.653002: P2P: Channels - hexdump(len=1): 95
+1791827307.653005: P2P: Add operating class 125
+1791827307.653009: P2P: Channels - hexdump(len=1): 95
+1791827307.653023: P2P: Add operating class 130
+1791827307.653028: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827307.653037: P2P: Update channel list
+1791827307.653045: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827307.653051: P2P: cli_channels:
+1791827307.753067: wlan1: State: DISCONNECTED -> SCANNING
+1791827307.753098: wlan1: Determining shared radio frequencies (max len 1)
+1791827307.753106: wlan1: Shared frequencies (len=0): completed iteration
+1791827307.753113: P2P: Add operating class 81
+1791827307.753117: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827307.753123: P2P: Add operating class 115
+1791827307.753127: P2P: Channels - hexdump(len=2): 24 2c
+1791827307.753131: P2P: Add operating class 124
+1791827307.753134: P2P: Channels - hexdump(len=1): 95
+1791827307.753138: P2P: Add operating class 125
+1791827307.753141: P2P: Channels - hexdump(len=1): 95
+1791827307.753156: P2P: Add operating class 130
+1791827307.753161: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827307.753169: P2P: Update channel list
+1791827307.753178: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827307.753186: P2P: cli_channels:
+1791827307.753193: wlan1: Starting AP scan for wildcard SSID
+1791827307.753200: WPS: Building WPS IE for Probe Request
+1791827307.753204: WPS:  * Version (hardcoded 0x10)
+1791827307.753207: WPS:  * Request Type
+1791827307.753210: WPS:  * Config Methods (3108)
+1791827307.753214: WPS:  * UUID-E
+1791827307.753217: WPS:  * Primary Device Type
+1791827307.753220: WPS:  * RF Bands (3)
+1791827307.753225: WPS:  * Association State
+1791827307.753228: WPS:  * Configuration Error (0)
+1791827307.753232: WPS:  * Device Password ID (0)
+1791827307.753235: WPS:  * Manufacturer
+1791827307.753238: WPS:  * Model Name
+1791827307.753241: WPS:  * Model Number
+1791827307.753244: WPS:  * Device Name
+1791827307.753247: WPS:  * Version2 (0x20)
+1791827307.753253: P2P: * P2P IE header
+1791827307.753256: P2P: * Capability dev=25 group=00
+1791827307.753260: P2P: * Listen Channel: Regulatory Class 81 Channel 1
+1791827307.753266: wlan1: Add radio work 'scan'@0x559ab801a010
+1791827307.753275: wlan1: First radio work item in the queue - schedule start immediately
+1791827307.753287: wlan1: Starting radio work 'scan'@0x559ab801a010 after 0.000011 second wait
+1791827307.753293: wlan1: nl80211: scan request
+1791827307.753302: nl80211: Scan SSID 
+1791827307.753306: nl80211: Scan co-located APs on 6 GHz
+1791827307.753309: nl80211: Scan extra IEs - hexdump(len=148): 7f 0b 04 00 4a 02 01 40 40 40 00 00 20 dd 69 00 50 f2 04 10 4a 00 01 10 10 3a 00 01 00 10 08 00 02 31 08 10 47 00 10 57 2c f8 2f c9 57 56 53 9b 16 b5 cf b2 98 ab f1 10 54 00 08 00 00 00 00 00 00 00 00 10 3c 00 01 03 10 02 00 02 00 00 10 09 00 02 00 00 10 12 00 02 00 00 10 21 00 01 20 10 23 00 01 20 10 24 00 01 20 10 11 00 01 20 10 49 00 06 00 37 2a 00 01 20 dd 11 50 6f 9a 09 02 02 00 25 00 06 05 00 58 58 04 51 01 dd 07 50 6f 9a 16 03 01 03
+1791827307.753338: nl80211: Scan frequency 2412 MHz
+1791827307.753453: Scan requested (ret=0) - scan timeout 30 seconds
+1791827307.753475: nl80211: Event message available
+1791827307.753488: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan1
+1791827307.753493: wlan1: nl80211: Scan trigger
+1791827307.753501: wlan1: Event SCAN_STARTED (47) received
+1791827307.753508: wlan1: Own scan request started a scan in 0.000037 seconds
+1791827307.791523: RTM_NEWLINK: ifi_index=9 ifname=wlan1 wext ifi_family=0 ifi_flags=0x1003 ([UP])
+1791827307.791585: nl80211: Event message available
+1791827307.791607: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan1
+1791827307.791615: wlan1: nl80211: New scan results available
+1791827307.791628: nl80211: Scan probed for SSID ''
+1791827307.791635: nl80211: Scan included frequencies: 2412
+1791827307.791642: wlan1: Event SCAN_RESULTS (3) received
+1791827307.791653: wlan1: Scan completed in 0.038146 seconds
+1791827307.791731: nl80211: Received scan results (1 BSSes)
+1791827307.791784: wlan1: BSS: Start scan result update 2
+1791827307.791800: BSS: last_scan_res_used=1/32
+1791827307.791810: wlan1: New scan results available (own=1 ext=0)
+1791827307.791828: wlan1: Radio work 'scan'@0x559ab801a010 done in 0.038540 seconds
+1791827307.791838: wlan1: radio_work_free('scan'@0x559ab801a010): num_active_works --> 0
+1791827307.791848: wlan1: Scan results matching the currently selected network
+1791827307.791862: wlan1: Selecting BSS from priority group 0
+1791827307.791876: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827307.791886: wlan1:    skip - BSSID ignored (count=1 limit=0)
+1791827307.791895: wlan1: No APs found - clear BSSID ignore list and try again
+1791827307.791905: wlan1: Removed BSSID 72:20:aa:1e:49:0b from ignore list (clear)
+1791827307.791914: wlan1: Scan results matching the currently selected network
+1791827307.791932: wlan1: 0: 72:20:aa:1e:49:0b freq=2412 level=-30 snr=62 est_throughput=54000
+1791827307.791944: wlan1: Selecting BSS from priority group 0
+1791827307.791955: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827307.791964: wlan1:    selected based on RSN IE
+1791827307.791976: wlan1:    selected current BSS 72:20:aa:1e:49:0b ssid='pq-sae-e1'
+1791827307.791990: wlan1: Considering connect request: reassociate: 0  selected: 72:20:aa:1e:49:0b  bssid: 00:00:00:00:00:00  pending: 72:20:aa:1e:49:0b  wpa_state: SCANNING  ssid=0x559ab7f43480  current_ssid=0x559ab7f43480
+1791827307.792001: wlan1: Request association with 72:20:aa:1e:49:0b
+1791827307.792013: wlan1: Re-association to the same ESS
+1791827307.792022: WMM AC: Save last configured tspecs
+1791827307.792030: TDLS: TDLS is allowed in the target BSS
+1791827307.792036: TDLS: TDLS channel switch allowed in the target BSS
+1791827307.792044: wlan1: No ongoing scan/p2p-scan found to abort
+1791827307.792054: wlan1: Add radio work 'sme-connect'@0x559ab801a010
+1791827307.792063: wlan1: First radio work item in the queue - schedule start immediately
+1791827307.792083: wlan1: Starting radio work 'sme-connect'@0x559ab801a010 after 0.000019 second wait
+1791827307.792095: wlan1: WPA: clearing own WPA/RSN IE
+1791827307.792104: wlan1: RSN: clearing own RSNXE
+1791827307.792113: SME: sme_send_authentication
+1791827307.792120: wlan1: Automatic auth_alg selection: 0x1
+1791827307.792130: wlan1: Using SAE auth_alg
+1791827307.792139: RSN: PMKSA cache search - network_ctx=0x559ab7f43480 try_opportunistic=0 akmp=0x0
+1791827307.792145: RSN: Search for BSSID 72:20:aa:1e:49:0b
+1791827307.792153: RSN: No PMKSA cache entry found
+1791827307.792160: wlan1: RSN: using IEEE 802.11i/D9.0
+1791827307.792170: wlan1: WPA: Selected cipher suites: group 16 pairwise 16 key_mgmt 1024 proto 2
+1791827307.792201: wlan1: WPA: Selected mgmt group cipher 32
+1791827307.792211: wlan1: WPA: clearing AP WPA IE
+1791827307.792219: WPA: set AP RSN IE - hexdump(len=22): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00
+1791827307.792232: WPA: set AP RSNXE - hexdump(len=3): f4 01 20
+1791827307.792239: wlan1: RSN: Clearing AP RSNE Override element
+1791827307.792248: wlan1: RSN: Clearing AP RSNE Override 2 element
+1791827307.792257: wlan1: RSN: Clearing AP RSNXE Override element
+1791827307.792266: wlan1: RSN: Clearing AP Security Profile element
+1791827307.792275: wlan1: WPA: AP group 0x10 network profile group 0x10; available group 0x10
+1791827307.792285: wlan1: WPA: using GTK CCMP
+1791827307.792294: wlan1: WPA: AP pairwise 0x10 network profile pairwise 0x10; available pairwise 0x10
+1791827307.792306: wlan1: WPA: using PTK CCMP
+1791827307.792315: wlan1: WPA: AP key_mgmt 0x400 network profile key_mgmt 0x400; available key_mgmt 0x400
+1791827307.792325: wlan1: RSN: using KEY_MGMT SAE
+1791827307.792335: wlan1: WPA: AP mgmt_group_cipher 0x20 network profile mgmt_group_cipher 0x0; available mgmt_group_cipher 0x20
+1791827307.792343: wlan1: WPA: using MGMT group cipher AES-128-CMAC
+1791827307.792354: WPA: Set own WPA IE default - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 00 00 00 0f ac 06
+1791827307.792365: RSN: Set own RSNXE default - hexdump(len=3): f4 01 20
+1791827307.792375: wlan1: SME: Selected AP supports MFP: require MFP
+1791827307.792385: RRM: Determining whether RRM can be used - device support: 0x10
+1791827307.792391: RRM: No RRM in network
+1791827307.792398: Cannot determine channel width
+1791827307.792479: Added supported operating classes IE - hexdump(len=25): 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80
+1791827307.792503: SME: sme_send_authentication at skip_setup: skip_auth=0 params.auth_alg=0x10
+1791827307.792509: RSN: PMKSA cache search - network_ctx=0x559ab7f43480 try_opportunistic=0 akmp=0x400
+1791827307.792514: RSN: Search for BSSID 72:20:aa:1e:49:0b
+1791827307.792520: RSN: No PMKSA cache entry found
+1791827307.792574: SAE: Selecting supported ECC group 19
+1791827307.792583: wlan1: SME: Selected SAE group 19
+1791827307.792593: SAE: Derive PWE from PT
+1791827307.792710: SAE: PT.x - hexdump(len=32): 5c 38 86 ee 5d 23 e3 c5 a4 c9 e9 43 b2 df 54 00 5f b1 98 93 cb ce d6 55 08 75 82 85 99 4b 92 51
+1791827307.792723: SAE: PT.y - hexdump(len=32): be c3 48 76 b1 45 35 6e 54 43 6c 46 82 1d 84 c5 bf e0 82 12 fc 5d 3c 58 98 38 df 50 61 97 7a 4b
+1791827307.792735: SAE: val = H(0^n, MAX(addrs) || MIN(addrs))
+1791827307.792765: SAE: val - hexdump(len=32): de c4 43 a7 32 30 94 70 44 5e 23 c2 0d 87 be 37 b1 4e 90 4d 6d c9 3e 68 6c 53 40 41 22 88 45 db
+1791827307.792782: SAE: val(reduced to 1..q-1) - hexdump(len=32): de c4 43 a7 32 30 94 70 44 5e 23 c2 0d 87 be 37 b1 4e 90 4d 6d c9 3e 68 6c 53 40 41 22 88 45 dc
+1791827307.792923: SAE: PWE.x - hexdump(len=32): fb 90 fe 82 d7 ad 42 b5 60 04 b6 69 67 7a 35 af 89 93 64 91 48 70 99 7d c7 64 6e 8e f2 f4 38 e8
+1791827307.792936: SAE: PWE.y - hexdump(len=32): 11 3c 78 67 af 9b 8c bb db 27 c5 ed 1e f8 4b 52 08 7d 7f 76 2a d1 50 b8 09 eb 77 26 71 b5 69 d3
+1791827307.793037: SAE: own commit-scalar - hexdump(len=32): 5c 6c 75 42 e3 01 73 11 98 fb 0f e6 32 9e 79 17 2e 50 5b 8b a6 e6 21 f7 da 98 2e cf ec 81 e9 a9
+1791827307.793049: SAE: own commit-element(x) - hexdump(len=32): a7 28 d7 93 02 4b 28 09 69 41 ab f4 17 e8 ca 2c 8e e5 ab d3 ee 0c 2e 52 67 7a f8 10 bd 61 7e e5
+1791827307.793053: SAE: own commit-element(y) - hexdump(len=32): 98 03 31 8d 1d 79 0b 32 c6 84 85 92 9c e1 11 38 6d 86 4b 29 2c e4 67 dd 1b 9f 08 c2 ca 82 60 2a
+1791827307.793059: EAPOL: External notification - EAP success=0
+1791827307.793063: EAPOL: External notification - EAP fail=0
+1791827307.793066: EAPOL: External notification - portControl=Auto
+1791827307.793070: wlan1: Cancelling scan request
+1791827307.793076: wlan1: SME: Trying to authenticate with 72:20:aa:1e:49:0b (SSID='pq-sae-e1' freq=2412 MHz)
+1791827307.793080: EAPOL: External notification - portValid=0
+1791827307.793089: wlan1: State: SCANNING -> AUTHENTICATING
+1791827307.793094: wlan1: Determining shared radio frequencies (max len 1)
+1791827307.793100: wlan1: Shared frequencies (len=0): completed iteration
+1791827307.793105: P2P: Add operating class 81
+1791827307.793109: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827307.793112: P2P: Add operating class 115
+1791827307.793115: P2P: Channels - hexdump(len=2): 24 2c
+1791827307.793119: P2P: Add operating class 124
+1791827307.793121: P2P: Channels - hexdump(len=1): 95
+1791827307.793124: P2P: Add operating class 125
+1791827307.793127: P2P: Channels - hexdump(len=1): 95
+1791827307.793139: P2P: Add operating class 130
+1791827307.793144: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827307.793151: P2P: Update channel list
+1791827307.793158: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827307.793163: P2P: cli_channels:
+1791827307.793191: nl80211: Data frame filter flags=0x4
+1791827307.793238: wlan1: Determining shared radio frequencies (max len 1)
+1791827307.793244: wlan1: Shared frequencies (len=0): completed iteration
+1791827307.793249: nl80211: Authenticate (ifindex=9)
+1791827307.793252:   * bssid=72:20:aa:1e:49:0b
+1791827307.793256:   * freq=2412
+1791827307.793258:   * SSID=pq-sae-e1
+1791827307.793261:   * IEs - hexdump(len=0): [NULL]
+1791827307.793264:   * auth_data - hexdump(len=102): 01 00 7e 00 13 00 5c 6c 75 42 e3 01 73 11 98 fb 0f e6 32 9e 79 17 2e 50 5b 8b a6 e6 21 f7 da 98 2e cf ec 81 e9 a9 a7 28 d7 93 02 4b 28 09 69 41 ab f4 17 e8 ca 2c 8e e5 ab d3 ee 0c 2e 52 67 7a f8 10 bd 61 7e e5 98 03 31 8d 1d 79 0b 32 c6 84 85 92 9c e1 11 38 6d 86 4b 29 2c e4 67 dd 1b 9f 08 c2 ca 82 60 2a
+1791827307.793274:   * Auth Type 4
+1791827307.793327: nl80211: Authentication request sent successfully
+1791827307.793810: nl80211: Event message available
+1791827307.793853: nl80211: Drv Event 37 (NL80211_CMD_AUTHENTICATE) received for wlan1
+1791827307.793862: nl80211: MLME event 37 (NL80211_CMD_AUTHENTICATE) on wlan1(02:00:00:00:01:00) A1=02:00:00:00:01:00 A2=72:20:aa:1e:49:0b on link_id=-1
+1791827307.793873: nl80211: MLME event frame - hexdump(len=1030): b0 00 3a 01 02 00 00 00 01 00 72 20 aa 1e 49 0b 72 20 aa 1e 49 0b 40 3f 03 00 01 00 00 00 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 6b 17 d1 f2 e1 2c 42 47 f8 bc e6 e5 63 a4 40 f2 77 03 7d 81 2d eb 33 a0 f4 a1 39 45 d8 98 c2 96 4f e3 42 e2 fe 1a 7f 9b 8e e7 eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31 5e ce cb b6 40 68 37 bf 51 f5 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791827307.794046: nl80211: Authenticate event
+1791827307.794055: wlan1: Event AUTH (10) received
+1791827307.794079: wlan1: SME: Authentication response: peer=72:20:aa:1e:49:0b auth_type=3 auth_transaction=1 status_code=0
+1791827307.794087: SME: Authentication response IEs - hexdump(len=1000): 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 6b 17 d1 f2 e1 2c 42 47 f8 bc e6 e5 63 a4 40 f2 77 03 7d 81 2d eb 33 a0 f4 a1 39 45 d8 98 c2 96 4f e3 42 e2 fe 1a 7f 9b 8e e7 eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31 5e ce cb b6 40 68 37 bf 51 f5 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791827307.794160: wlan1: SME: SAE authentication transaction 1 status code 0
+1791827307.794167: wlan1: SME SAE commit
+1791827307.794171: SAE: Unexpected use of status code 0 in SAE commit when H2E was expected
+1791827307.794175: wlan1: Radio work 'sme-connect'@0x559ab801a010 done in 0.002093 seconds
+1791827307.794180: wlan1: radio_work_free('sme-connect'@0x559ab801a010): num_active_works --> 0
+1791827307.794185: wlan1: Added BSSID 72:20:aa:1e:49:0b into ignore list, ignoring for 10 seconds
+1791827307.794190: wlan1: Scan results matching the currently selected network
+1791827307.794195: wlan1: Selecting BSS from priority group 0
+1791827307.794202: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827307.794207: wlan1:    skip - BSSID ignored (count=1 limit=0)
+1791827307.794211: wlan1: No suitable network found
+1791827307.794217: wlan1: Setting scan request: 5.000000 sec
+1791827307.794223: wlan1: Consecutive connection failures: 2 --> request scan in 500 ms
+1791827307.794227: wlan1: Rescheduling scan request: 0.500000 sec
+1791827307.794232: wlan1: State: AUTHENTICATING -> DISCONNECTED
+1791827307.794238: nl80211: Set wlan1 operstate 0->0 (DORMANT)
+1791827307.794241: netlink: Operstate: ifindex=9 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791827307.794252: wlan1: Determining shared radio frequencies (max len 1)
+1791827307.794256: wlan1: Shared frequencies (len=0): completed iteration
+1791827307.794261: P2P: Add operating class 81
+1791827307.794264: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827307.794269: P2P: Add operating class 115
+1791827307.794271: P2P: Channels - hexdump(len=2): 24 2c
+1791827307.794275: P2P: Add operating class 124
+1791827307.794277: P2P: Channels - hexdump(len=1): 95
+1791827307.794280: P2P: Add operating class 125
+1791827307.794283: P2P: Channels - hexdump(len=1): 95
+1791827307.794294: P2P: Add operating class 130
+1791827307.794298: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827307.794305: P2P: Update channel list
+1791827307.794312: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827307.794317: P2P: cli_channels:
+1791827308.294863: wlan1: State: DISCONNECTED -> SCANNING
+1791827308.294910: wlan1: Determining shared radio frequencies (max len 1)
+1791827308.294924: wlan1: Shared frequencies (len=0): completed iteration
+1791827308.294936: P2P: Add operating class 81
+1791827308.294944: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827308.294953: P2P: Add operating class 115
+1791827308.294959: P2P: Channels - hexdump(len=2): 24 2c
+1791827308.294967: P2P: Add operating class 124
+1791827308.294972: P2P: Channels - hexdump(len=1): 95
+1791827308.294978: P2P: Add operating class 125
+1791827308.294984: P2P: Channels - hexdump(len=1): 95
+1791827308.295008: P2P: Add operating class 130
+1791827308.295017: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827308.295030: P2P: Update channel list
+1791827308.295046: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827308.295056: P2P: cli_channels:
+1791827308.295067: wlan1: Starting AP scan for wildcard SSID
+1791827308.295078: WPS: Building WPS IE for Probe Request
+1791827308.295084: WPS:  * Version (hardcoded 0x10)
+1791827308.295090: WPS:  * Request Type
+1791827308.295096: WPS:  * Config Methods (3108)
+1791827308.295101: WPS:  * UUID-E
+1791827308.295106: WPS:  * Primary Device Type
+1791827308.295112: WPS:  * RF Bands (3)
+1791827308.295117: WPS:  * Association State
+1791827308.295126: WPS:  * Configuration Error (0)
+1791827308.295132: WPS:  * Device Password ID (0)
+1791827308.295153: WPS:  * Manufacturer
+1791827308.295159: WPS:  * Model Name
+1791827308.295164: WPS:  * Model Number
+1791827308.295169: WPS:  * Device Name
+1791827308.295174: WPS:  * Version2 (0x20)
+1791827308.295183: P2P: * P2P IE header
+1791827308.295189: P2P: * Capability dev=25 group=00
+1791827308.295195: P2P: * Listen Channel: Regulatory Class 81 Channel 1
+1791827308.295207: wlan1: Add radio work 'scan'@0x559ab801a010
+1791827308.295218: wlan1: First radio work item in the queue - schedule start immediately
+1791827308.295235: wlan1: Starting radio work 'scan'@0x559ab801a010 after 0.000017 second wait
+1791827308.295246: wlan1: nl80211: scan request
+1791827308.295259: nl80211: Scan SSID 
+1791827308.295265: nl80211: Scan co-located APs on 6 GHz
+1791827308.295274: nl80211: Scan extra IEs - hexdump(len=148): 7f 0b 04 00 4a 02 01 40 40 40 00 00 20 dd 69 00 50 f2 04 10 4a 00 01 10 10 3a 00 01 00 10 08 00 02 31 08 10 47 00 10 57 2c f8 2f c9 57 56 53 9b 16 b5 cf b2 98 ab f1 10 54 00 08 00 00 00 00 00 00 00 00 10 3c 00 01 03 10 02 00 02 00 00 10 09 00 02 00 00 10 12 00 02 00 00 10 21 00 01 20 10 23 00 01 20 10 24 00 01 20 10 11 00 01 20 10 49 00 06 00 37 2a 00 01 20 dd 11 50 6f 9a 09 02 02 00 25 00 06 05 00 58 58 04 51 01 dd 07 50 6f 9a 16 03 01 03
+1791827308.295303: nl80211: Scan frequency 2412 MHz
+1791827308.295464: Scan requested (ret=0) - scan timeout 30 seconds
+1791827308.295494: nl80211: Event message available
+1791827308.295514: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan1
+1791827308.295522: wlan1: nl80211: Scan trigger
+1791827308.295534: wlan1: Event SCAN_STARTED (47) received
+1791827308.295546: wlan1: Own scan request started a scan in 0.000060 seconds
+1791827308.330644: RTM_NEWLINK: ifi_index=9 ifname=wlan1 wext ifi_family=0 ifi_flags=0x1003 ([UP])
+1791827308.330728: nl80211: Event message available
+1791827308.330756: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan1
+1791827308.330766: wlan1: nl80211: New scan results available
+1791827308.330780: nl80211: Scan probed for SSID ''
+1791827308.330787: nl80211: Scan included frequencies: 2412
+1791827308.330796: wlan1: Event SCAN_RESULTS (3) received
+1791827308.330807: wlan1: Scan completed in 0.035262 seconds
+1791827308.330881: nl80211: Received scan results (1 BSSes)
+1791827308.330935: wlan1: BSS: Start scan result update 3
+1791827308.330951: BSS: last_scan_res_used=1/32
+1791827308.330960: wlan1: New scan results available (own=1 ext=0)
+1791827308.330978: wlan1: Radio work 'scan'@0x559ab801a010 done in 0.035742 seconds
+1791827308.330989: wlan1: radio_work_free('scan'@0x559ab801a010): num_active_works --> 0
+1791827308.330999: wlan1: Scan results matching the currently selected network
+1791827308.331011: wlan1: Selecting BSS from priority group 0
+1791827308.331025: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827308.331038: wlan1:    skip - BSSID ignored (count=1 limit=0)
+1791827308.331048: wlan1: No APs found - clear BSSID ignore list and try again
+1791827308.331059: wlan1: Removed BSSID 72:20:aa:1e:49:0b from ignore list (clear)
+1791827308.331068: wlan1: Scan results matching the currently selected network
+1791827308.331086: wlan1: 0: 72:20:aa:1e:49:0b freq=2412 level=-30 snr=62 est_throughput=54000
+1791827308.331096: wlan1: Selecting BSS from priority group 0
+1791827308.331110: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827308.331120: wlan1:    selected based on RSN IE
+1791827308.331132: wlan1:    selected current BSS 72:20:aa:1e:49:0b ssid='pq-sae-e1'
+1791827308.331147: wlan1: Considering connect request: reassociate: 0  selected: 72:20:aa:1e:49:0b  bssid: 00:00:00:00:00:00  pending: 72:20:aa:1e:49:0b  wpa_state: SCANNING  ssid=0x559ab7f43480  current_ssid=0x559ab7f43480
+1791827308.331158: wlan1: Request association with 72:20:aa:1e:49:0b
+1791827308.331169: wlan1: Re-association to the same ESS
+1791827308.331180: WMM AC: Save last configured tspecs
+1791827308.331189: TDLS: TDLS is allowed in the target BSS
+1791827308.331211: TDLS: TDLS channel switch allowed in the target BSS
+1791827308.331218: wlan1: No ongoing scan/p2p-scan found to abort
+1791827308.331229: wlan1: Add radio work 'sme-connect'@0x559ab801a010
+1791827308.331238: wlan1: First radio work item in the queue - schedule start immediately
+1791827308.331260: wlan1: Starting radio work 'sme-connect'@0x559ab801a010 after 0.000021 second wait
+1791827308.331273: wlan1: WPA: clearing own WPA/RSN IE
+1791827308.331282: wlan1: RSN: clearing own RSNXE
+1791827308.331291: SME: sme_send_authentication
+1791827308.331299: wlan1: Automatic auth_alg selection: 0x1
+1791827308.331308: wlan1: Using SAE auth_alg
+1791827308.331317: RSN: PMKSA cache search - network_ctx=0x559ab7f43480 try_opportunistic=0 akmp=0x0
+1791827308.331324: RSN: Search for BSSID 72:20:aa:1e:49:0b
+1791827308.331333: RSN: No PMKSA cache entry found
+1791827308.331339: wlan1: RSN: using IEEE 802.11i/D9.0
+1791827308.331349: wlan1: WPA: Selected cipher suites: group 16 pairwise 16 key_mgmt 1024 proto 2
+1791827308.331359: wlan1: WPA: Selected mgmt group cipher 32
+1791827308.331369: wlan1: WPA: clearing AP WPA IE
+1791827308.331378: WPA: set AP RSN IE - hexdump(len=22): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00
+1791827308.331389: WPA: set AP RSNXE - hexdump(len=3): f4 01 20
+1791827308.331396: wlan1: RSN: Clearing AP RSNE Override element
+1791827308.331425: wlan1: RSN: Clearing AP RSNE Override 2 element
+1791827308.331443: wlan1: RSN: Clearing AP RSNXE Override element
+1791827308.331456: wlan1: RSN: Clearing AP Security Profile element
+1791827308.331470: wlan1: WPA: AP group 0x10 network profile group 0x10; available group 0x10
+1791827308.331481: wlan1: WPA: using GTK CCMP
+1791827308.331490: wlan1: WPA: AP pairwise 0x10 network profile pairwise 0x10; available pairwise 0x10
+1791827308.331500: wlan1: WPA: using PTK CCMP
+1791827308.331513: wlan1: WPA: AP key_mgmt 0x400 network profile key_mgmt 0x400; available key_mgmt 0x400
+1791827308.331522: wlan1: RSN: using KEY_MGMT SAE
+1791827308.331533: wlan1: WPA: AP mgmt_group_cipher 0x20 network profile mgmt_group_cipher 0x0; available mgmt_group_cipher 0x20
+1791827308.331542: wlan1: WPA: using MGMT group cipher AES-128-CMAC
+1791827308.331554: WPA: Set own WPA IE default - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 00 00 00 0f ac 06
+1791827308.331565: RSN: Set own RSNXE default - hexdump(len=3): f4 01 20
+1791827308.331572: wlan1: SME: Selected AP supports MFP: require MFP
+1791827308.331583: RRM: Determining whether RRM can be used - device support: 0x10
+1791827308.331589: RRM: No RRM in network
+1791827308.331596: Cannot determine channel width
+1791827308.331660: Added supported operating classes IE - hexdump(len=25): 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80
+1791827308.331675: SME: sme_send_authentication at skip_setup: skip_auth=0 params.auth_alg=0x10
+1791827308.331684: RSN: PMKSA cache search - network_ctx=0x559ab7f43480 try_opportunistic=0 akmp=0x400
+1791827308.331690: RSN: Search for BSSID 72:20:aa:1e:49:0b
+1791827308.331695: RSN: No PMKSA cache entry found
+1791827308.331736: SAE: Selecting supported ECC group 19
+1791827308.331741: wlan1: SME: Selected SAE group 19
+1791827308.331746: SAE: Derive PWE from PT
+1791827308.331755: SAE: PT.x - hexdump(len=32): 5c 38 86 ee 5d 23 e3 c5 a4 c9 e9 43 b2 df 54 00 5f b1 98 93 cb ce d6 55 08 75 82 85 99 4b 92 51
+1791827308.331763: SAE: PT.y - hexdump(len=32): be c3 48 76 b1 45 35 6e 54 43 6c 46 82 1d 84 c5 bf e0 82 12 fc 5d 3c 58 98 38 df 50 61 97 7a 4b
+1791827308.331768: SAE: val = H(0^n, MAX(addrs) || MIN(addrs))
+1791827308.331794: SAE: val - hexdump(len=32): de c4 43 a7 32 30 94 70 44 5e 23 c2 0d 87 be 37 b1 4e 90 4d 6d c9 3e 68 6c 53 40 41 22 88 45 db
+1791827308.331802: SAE: val(reduced to 1..q-1) - hexdump(len=32): de c4 43 a7 32 30 94 70 44 5e 23 c2 0d 87 be 37 b1 4e 90 4d 6d c9 3e 68 6c 53 40 41 22 88 45 dc
+1791827308.331866: SAE: PWE.x - hexdump(len=32): fb 90 fe 82 d7 ad 42 b5 60 04 b6 69 67 7a 35 af 89 93 64 91 48 70 99 7d c7 64 6e 8e f2 f4 38 e8
+1791827308.331878: SAE: PWE.y - hexdump(len=32): 11 3c 78 67 af 9b 8c bb db 27 c5 ed 1e f8 4b 52 08 7d 7f 76 2a d1 50 b8 09 eb 77 26 71 b5 69 d3
+1791827308.331950: SAE: own commit-scalar - hexdump(len=32): a7 3e e7 21 c6 ba d9 d9 6a a6 a4 3b cd 59 c0 24 52 b6 37 ef c7 61 9f 5f d1 05 12 0a 1d 14 7e 06
+1791827308.331965: SAE: own commit-element(x) - hexdump(len=32): b3 3f c1 d4 31 8d 7d be d9 43 0a 6d e6 08 de 72 a3 f2 fa a8 a5 81 5d 31 c1 86 44 fc 16 44 42 10
+1791827308.331970: SAE: own commit-element(y) - hexdump(len=32): 9e 19 2b f2 65 56 bf 9c 19 78 84 19 53 4d 12 fd 40 0e 94 fc 2e c1 49 0c e0 77 46 da b4 ab b7 ef
+1791827308.331975: EAPOL: External notification - EAP success=0
+1791827308.331980: EAPOL: External notification - EAP fail=0
+1791827308.331983: EAPOL: External notification - portControl=Auto
+1791827308.331987: wlan1: Cancelling scan request
+1791827308.331992: wlan1: SME: Trying to authenticate with 72:20:aa:1e:49:0b (SSID='pq-sae-e1' freq=2412 MHz)
+1791827308.331997: EAPOL: External notification - portValid=0
+1791827308.332000: wlan1: State: SCANNING -> AUTHENTICATING
+1791827308.332006: wlan1: Determining shared radio frequencies (max len 1)
+1791827308.332012: wlan1: Shared frequencies (len=0): completed iteration
+1791827308.332017: P2P: Add operating class 81
+1791827308.332021: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827308.332024: P2P: Add operating class 115
+1791827308.332027: P2P: Channels - hexdump(len=2): 24 2c
+1791827308.332030: P2P: Add operating class 124
+1791827308.332033: P2P: Channels - hexdump(len=1): 95
+1791827308.332036: P2P: Add operating class 125
+1791827308.332039: P2P: Channels - hexdump(len=1): 95
+1791827308.332052: P2P: Add operating class 130
+1791827308.332056: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827308.332063: P2P: Update channel list
+1791827308.332070: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827308.332075: P2P: cli_channels:
+1791827308.332106: nl80211: Data frame filter flags=0x4
+1791827308.332156: wlan1: Determining shared radio frequencies (max len 1)
+1791827308.332163: wlan1: Shared frequencies (len=0): completed iteration
+1791827308.332168: nl80211: Authenticate (ifindex=9)
+1791827308.332172:   * bssid=72:20:aa:1e:49:0b
+1791827308.332175:   * freq=2412
+1791827308.332178:   * SSID=pq-sae-e1
+1791827308.332180:   * IEs - hexdump(len=0): [NULL]
+1791827308.332183:   * auth_data - hexdump(len=102): 01 00 7e 00 13 00 a7 3e e7 21 c6 ba d9 d9 6a a6 a4 3b cd 59 c0 24 52 b6 37 ef c7 61 9f 5f d1 05 12 0a 1d 14 7e 06 b3 3f c1 d4 31 8d 7d be d9 43 0a 6d e6 08 de 72 a3 f2 fa a8 a5 81 5d 31 c1 86 44 fc 16 44 42 10 9e 19 2b f2 65 56 bf 9c 19 78 84 19 53 4d 12 fd 40 0e 94 fc 2e c1 49 0c e0 77 46 da b4 ab b7 ef
+1791827308.332192:   * Auth Type 4
+1791827308.332257: nl80211: Authentication request sent successfully
+1791827308.332861: nl80211: Event message available
+1791827308.332892: nl80211: Drv Event 37 (NL80211_CMD_AUTHENTICATE) received for wlan1
+1791827308.332898: nl80211: MLME event 37 (NL80211_CMD_AUTHENTICATE) on wlan1(02:00:00:00:01:00) A1=02:00:00:00:01:00 A2=72:20:aa:1e:49:0b on link_id=-1
+1791827308.332903: nl80211: MLME event frame - hexdump(len=1030): b0 00 3a 01 02 00 00 00 01 00 72 20 aa 1e 49 0b 72 20 aa 1e 49 0b 60 3f 03 00 01 00 00 00 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 6b 17 d1 f2 e1 2c 42 47 f8 bc e6 e5 63 a4 40 f2 77 03 7d 81 2d eb 33 a0 f4 a1 39 45 d8 98 c2 96 4f e3 42 e2 fe 1a 7f 9b 8e e7 eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31 5e ce cb b6 40 68 37 bf 51 f5 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791827308.332980: nl80211: Authenticate event
+1791827308.332984: wlan1: Event AUTH (10) received
+1791827308.332991: wlan1: SME: Authentication response: peer=72:20:aa:1e:49:0b auth_type=3 auth_transaction=1 status_code=0
+1791827308.332995: SME: Authentication response IEs - hexdump(len=1000): 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 6b 17 d1 f2 e1 2c 42 47 f8 bc e6 e5 63 a4 40 f2 77 03 7d 81 2d eb 33 a0 f4 a1 39 45 d8 98 c2 96 4f e3 42 e2 fe 1a 7f 9b 8e e7 eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31 5e ce cb b6 40 68 37 bf 51 f5 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791827308.333067: wlan1: SME: SAE authentication transaction 1 status code 0
+1791827308.333071: wlan1: SME SAE commit
+1791827308.333076: SAE: Unexpected use of status code 0 in SAE commit when H2E was expected
+1791827308.333080: wlan1: Radio work 'sme-connect'@0x559ab801a010 done in 0.001821 seconds
+1791827308.333084: wlan1: radio_work_free('sme-connect'@0x559ab801a010): num_active_works --> 0
+1791827308.333090: wlan1: Added BSSID 72:20:aa:1e:49:0b into ignore list, ignoring for 10 seconds
+1791827308.333094: wlan1: Scan results matching the currently selected network
+1791827308.333099: wlan1: Selecting BSS from priority group 0
+1791827308.333107: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827308.333112: wlan1:    skip - BSSID ignored (count=1 limit=0)
+1791827308.333116: wlan1: No suitable network found
+1791827308.333122: wlan1: Setting scan request: 5.000000 sec
+1791827308.333128: wlan1: Consecutive connection failures: 3 --> request scan in 1000 ms
+1791827308.333133: wlan1: Rescheduling scan request: 1.000000 sec
+1791827308.333137: wlan1: State: AUTHENTICATING -> DISCONNECTED
+1791827308.333141: nl80211: Set wlan1 operstate 0->0 (DORMANT)
+1791827308.333145: netlink: Operstate: ifindex=9 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791827308.333156: wlan1: Determining shared radio frequencies (max len 1)
+1791827308.333162: wlan1: Shared frequencies (len=0): completed iteration
+1791827308.333167: P2P: Add operating class 81
+1791827308.333170: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827308.333174: P2P: Add operating class 115
+1791827308.333176: P2P: Channels - hexdump(len=2): 24 2c
+1791827308.333180: P2P: Add operating class 124
+1791827308.333182: P2P: Channels - hexdump(len=1): 95
+1791827308.333185: P2P: Add operating class 125
+1791827308.333188: P2P: Channels - hexdump(len=1): 95
+1791827308.333199: P2P: Add operating class 130
+1791827308.333203: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827308.333209: P2P: Update channel list
+1791827308.333216: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827308.333220: P2P: cli_channels:
+1791827308.524721: EAPOL: disable timer tick
+1791827308.533499: EAPOL: disable timer tick
+1791827309.333429: wlan1: State: DISCONNECTED -> SCANNING
+1791827309.333458: wlan1: Determining shared radio frequencies (max len 1)
+1791827309.333466: wlan1: Shared frequencies (len=0): completed iteration
+1791827309.333472: P2P: Add operating class 81
+1791827309.333475: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827309.333479: P2P: Add operating class 115
+1791827309.333492: P2P: Channels - hexdump(len=2): 24 2c
+1791827309.333496: P2P: Add operating class 124
+1791827309.333498: P2P: Channels - hexdump(len=1): 95
+1791827309.333501: P2P: Add operating class 125
+1791827309.333504: P2P: Channels - hexdump(len=1): 95
+1791827309.333515: P2P: Add operating class 130
+1791827309.333519: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827309.333525: P2P: Update channel list
+1791827309.333533: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827309.333537: P2P: cli_channels:
+1791827309.333545: wlan1: Starting AP scan for wildcard SSID
+1791827309.333551: WPS: Building WPS IE for Probe Request
+1791827309.333554: WPS:  * Version (hardcoded 0x10)
+1791827309.333557: WPS:  * Request Type
+1791827309.333559: WPS:  * Config Methods (3108)
+1791827309.333562: WPS:  * UUID-E
+1791827309.333564: WPS:  * Primary Device Type
+1791827309.333568: WPS:  * RF Bands (3)
+1791827309.333570: WPS:  * Association State
+1791827309.333573: WPS:  * Configuration Error (0)
+1791827309.333575: WPS:  * Device Password ID (0)
+1791827309.333578: WPS:  * Manufacturer
+1791827309.333581: WPS:  * Model Name
+1791827309.333583: WPS:  * Model Number
+1791827309.333585: WPS:  * Device Name
+1791827309.333589: WPS:  * Version2 (0x20)
+1791827309.333594: P2P: * P2P IE header
+1791827309.333597: P2P: * Capability dev=25 group=00
+1791827309.333600: P2P: * Listen Channel: Regulatory Class 81 Channel 1
+1791827309.333605: wlan1: Add radio work 'scan'@0x559ab801a010
+1791827309.333609: wlan1: First radio work item in the queue - schedule start immediately
+1791827309.333618: wlan1: Starting radio work 'scan'@0x559ab801a010 after 0.000008 second wait
+1791827309.333623: wlan1: nl80211: scan request
+1791827309.333631: nl80211: Scan SSID 
+1791827309.333635: nl80211: Scan co-located APs on 6 GHz
+1791827309.333638: nl80211: Scan extra IEs - hexdump(len=148): 7f 0b 04 00 4a 02 01 40 40 40 00 00 20 dd 69 00 50 f2 04 10 4a 00 01 10 10 3a 00 01 00 10 08 00 02 31 08 10 47 00 10 57 2c f8 2f c9 57 56 53 9b 16 b5 cf b2 98 ab f1 10 54 00 08 00 00 00 00 00 00 00 00 10 3c 00 01 03 10 02 00 02 00 00 10 09 00 02 00 00 10 12 00 02 00 00 10 21 00 01 20 10 23 00 01 20 10 24 00 01 20 10 11 00 01 20 10 49 00 06 00 37 2a 00 01 20 dd 11 50 6f 9a 09 02 02 00 25 00 06 05 00 58 58 04 51 01 dd 07 50 6f 9a 16 03 01 03
+1791827309.333651: nl80211: Scan frequency 2412 MHz
+1791827309.333726: Scan requested (ret=0) - scan timeout 30 seconds
+1791827309.333745: nl80211: Event message available
+1791827309.333755: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan1
+1791827309.333759: wlan1: nl80211: Scan trigger
+1791827309.333766: wlan1: Event SCAN_STARTED (47) received
+1791827309.333772: wlan1: Own scan request started a scan in 0.000036 seconds
+1791827309.374571: RTM_NEWLINK: ifi_index=9 ifname=wlan1 wext ifi_family=0 ifi_flags=0x1003 ([UP])
+1791827309.374652: nl80211: Event message available
+1791827309.374692: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan1
+1791827309.374703: wlan1: nl80211: New scan results available
+1791827309.374717: nl80211: Scan probed for SSID ''
+1791827309.374724: nl80211: Scan included frequencies: 2412
+1791827309.374732: wlan1: Event SCAN_RESULTS (3) received
+1791827309.374744: wlan1: Scan completed in 0.040971 seconds
+1791827309.374879: nl80211: Received scan results (1 BSSes)
+1791827309.374941: wlan1: BSS: Start scan result update 4
+1791827309.374957: BSS: last_scan_res_used=1/32
+1791827309.374967: wlan1: New scan results available (own=1 ext=0)
+1791827309.374985: wlan1: Radio work 'scan'@0x559ab801a010 done in 0.041365 seconds
+1791827309.374995: wlan1: radio_work_free('scan'@0x559ab801a010): num_active_works --> 0
+1791827309.375006: wlan1: Scan results matching the currently selected network
+1791827309.375021: wlan1: Selecting BSS from priority group 0
+1791827309.375035: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827309.375045: wlan1:    skip - BSSID ignored (count=1 limit=0)
+1791827309.375069: wlan1: No APs found - clear BSSID ignore list and try again
+1791827309.375080: wlan1: Removed BSSID 72:20:aa:1e:49:0b from ignore list (clear)
+1791827309.375093: wlan1: Scan results matching the currently selected network
+1791827309.375111: wlan1: 0: 72:20:aa:1e:49:0b freq=2412 level=-30 snr=62 est_throughput=54000
+1791827309.375121: wlan1: Selecting BSS from priority group 0
+1791827309.375132: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827309.375143: wlan1:    selected based on RSN IE
+1791827309.375155: wlan1:    selected current BSS 72:20:aa:1e:49:0b ssid='pq-sae-e1'
+1791827309.375170: wlan1: Considering connect request: reassociate: 0  selected: 72:20:aa:1e:49:0b  bssid: 00:00:00:00:00:00  pending: 72:20:aa:1e:49:0b  wpa_state: SCANNING  ssid=0x559ab7f43480  current_ssid=0x559ab7f43480
+1791827309.375183: wlan1: Request association with 72:20:aa:1e:49:0b
+1791827309.375194: wlan1: Re-association to the same ESS
+1791827309.375203: WMM AC: Save last configured tspecs
+1791827309.375212: TDLS: TDLS is allowed in the target BSS
+1791827309.375218: TDLS: TDLS channel switch allowed in the target BSS
+1791827309.375225: wlan1: No ongoing scan/p2p-scan found to abort
+1791827309.375236: wlan1: Add radio work 'sme-connect'@0x559ab801a010
+1791827309.375248: wlan1: First radio work item in the queue - schedule start immediately
+1791827309.375269: wlan1: Starting radio work 'sme-connect'@0x559ab801a010 after 0.000020 second wait
+1791827309.375280: wlan1: WPA: clearing own WPA/RSN IE
+1791827309.375289: wlan1: RSN: clearing own RSNXE
+1791827309.375298: SME: sme_send_authentication
+1791827309.375306: wlan1: Automatic auth_alg selection: 0x1
+1791827309.375316: wlan1: Using SAE auth_alg
+1791827309.375329: RSN: PMKSA cache search - network_ctx=0x559ab7f43480 try_opportunistic=0 akmp=0x0
+1791827309.375335: RSN: Search for BSSID 72:20:aa:1e:49:0b
+1791827309.375342: RSN: No PMKSA cache entry found
+1791827309.375349: wlan1: RSN: using IEEE 802.11i/D9.0
+1791827309.375359: wlan1: WPA: Selected cipher suites: group 16 pairwise 16 key_mgmt 1024 proto 2
+1791827309.375369: wlan1: WPA: Selected mgmt group cipher 32
+1791827309.375379: wlan1: WPA: clearing AP WPA IE
+1791827309.375387: WPA: set AP RSN IE - hexdump(len=22): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00
+1791827309.375401: WPA: set AP RSNXE - hexdump(len=3): f4 01 20
+1791827309.375424: wlan1: RSN: Clearing AP RSNE Override element
+1791827309.375434: wlan1: RSN: Clearing AP RSNE Override 2 element
+1791827309.375443: wlan1: RSN: Clearing AP RSNXE Override element
+1791827309.375453: wlan1: RSN: Clearing AP Security Profile element
+1791827309.375463: wlan1: WPA: AP group 0x10 network profile group 0x10; available group 0x10
+1791827309.375474: wlan1: WPA: using GTK CCMP
+1791827309.375484: wlan1: WPA: AP pairwise 0x10 network profile pairwise 0x10; available pairwise 0x10
+1791827309.375496: wlan1: WPA: using PTK CCMP
+1791827309.375506: wlan1: WPA: AP key_mgmt 0x400 network profile key_mgmt 0x400; available key_mgmt 0x400
+1791827309.375516: wlan1: RSN: using KEY_MGMT SAE
+1791827309.375526: wlan1: WPA: AP mgmt_group_cipher 0x20 network profile mgmt_group_cipher 0x0; available mgmt_group_cipher 0x20
+1791827309.375535: wlan1: WPA: using MGMT group cipher AES-128-CMAC
+1791827309.375547: WPA: Set own WPA IE default - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 08 c0 00 00 00 00 0f ac 06
+1791827309.375558: RSN: Set own RSNXE default - hexdump(len=3): f4 01 20
+1791827309.375568: wlan1: SME: Selected AP supports MFP: require MFP
+1791827309.375579: RRM: Determining whether RRM can be used - device support: 0x10
+1791827309.375585: RRM: No RRM in network
+1791827309.375592: Cannot determine channel width
+1791827309.375656: Added supported operating classes IE - hexdump(len=25): 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80
+1791827309.375672: SME: sme_send_authentication at skip_setup: skip_auth=0 params.auth_alg=0x10
+1791827309.375678: RSN: PMKSA cache search - network_ctx=0x559ab7f43480 try_opportunistic=0 akmp=0x400
+1791827309.375693: RSN: Search for BSSID 72:20:aa:1e:49:0b
+1791827309.375700: RSN: No PMKSA cache entry found
+1791827309.375743: SAE: Selecting supported ECC group 19
+1791827309.375753: wlan1: SME: Selected SAE group 19
+1791827309.375764: SAE: Derive PWE from PT
+1791827309.375773: SAE: PT.x - hexdump(len=32): 5c 38 86 ee 5d 23 e3 c5 a4 c9 e9 43 b2 df 54 00 5f b1 98 93 cb ce d6 55 08 75 82 85 99 4b 92 51
+1791827309.375779: SAE: PT.y - hexdump(len=32): be c3 48 76 b1 45 35 6e 54 43 6c 46 82 1d 84 c5 bf e0 82 12 fc 5d 3c 58 98 38 df 50 61 97 7a 4b
+1791827309.375784: SAE: val = H(0^n, MAX(addrs) || MIN(addrs))
+1791827309.375803: SAE: val - hexdump(len=32): de c4 43 a7 32 30 94 70 44 5e 23 c2 0d 87 be 37 b1 4e 90 4d 6d c9 3e 68 6c 53 40 41 22 88 45 db
+1791827309.375811: SAE: val(reduced to 1..q-1) - hexdump(len=32): de c4 43 a7 32 30 94 70 44 5e 23 c2 0d 87 be 37 b1 4e 90 4d 6d c9 3e 68 6c 53 40 41 22 88 45 dc
+1791827309.375876: SAE: PWE.x - hexdump(len=32): fb 90 fe 82 d7 ad 42 b5 60 04 b6 69 67 7a 35 af 89 93 64 91 48 70 99 7d c7 64 6e 8e f2 f4 38 e8
+1791827309.375885: SAE: PWE.y - hexdump(len=32): 11 3c 78 67 af 9b 8c bb db 27 c5 ed 1e f8 4b 52 08 7d 7f 76 2a d1 50 b8 09 eb 77 26 71 b5 69 d3
+1791827309.375958: SAE: own commit-scalar - hexdump(len=32): 64 81 87 d2 46 d6 fa f9 bf 5b d1 03 18 34 19 20 56 09 67 a1 c5 5f c1 6f 44 9b ee 5a bb a7 4c c3
+1791827309.375971: SAE: own commit-element(x) - hexdump(len=32): 5a 01 98 84 fd e2 06 7f b7 9b e3 ab e5 b0 8c f1 5a 98 9b 6a 3d e4 40 08 db 0e 8e f8 f1 c3 27 14
+1791827309.375976: SAE: own commit-element(y) - hexdump(len=32): 67 4c 72 4b f1 0c ac af 70 ec 52 b1 1f 8d e3 4c 66 b1 06 1f 17 6d 85 0a 1a 56 7b cf 3f 8c ff 87
+1791827309.375981: EAPOL: External notification - EAP success=0
+1791827309.375986: EAPOL: External notification - EAP fail=0
+1791827309.375988: EAPOL: External notification - portControl=Auto
+1791827309.375993: wlan1: Cancelling scan request
+1791827309.375998: wlan1: SME: Trying to authenticate with 72:20:aa:1e:49:0b (SSID='pq-sae-e1' freq=2412 MHz)
+1791827309.376003: EAPOL: External notification - portValid=0
+1791827309.376006: wlan1: State: SCANNING -> AUTHENTICATING
+1791827309.376011: wlan1: Determining shared radio frequencies (max len 1)
+1791827309.376017: wlan1: Shared frequencies (len=0): completed iteration
+1791827309.376023: P2P: Add operating class 81
+1791827309.376026: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827309.376030: P2P: Add operating class 115
+1791827309.376032: P2P: Channels - hexdump(len=2): 24 2c
+1791827309.376036: P2P: Add operating class 124
+1791827309.376038: P2P: Channels - hexdump(len=1): 95
+1791827309.376041: P2P: Add operating class 125
+1791827309.376045: P2P: Channels - hexdump(len=1): 95
+1791827309.376057: P2P: Add operating class 130
+1791827309.376061: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827309.376067: P2P: Update channel list
+1791827309.376074: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827309.376079: P2P: cli_channels:
+1791827309.376108: nl80211: Data frame filter flags=0x4
+1791827309.376155: wlan1: Determining shared radio frequencies (max len 1)
+1791827309.376162: wlan1: Shared frequencies (len=0): completed iteration
+1791827309.376167: nl80211: Authenticate (ifindex=9)
+1791827309.376171:   * bssid=72:20:aa:1e:49:0b
+1791827309.376174:   * freq=2412
+1791827309.376177:   * SSID=pq-sae-e1
+1791827309.376179:   * IEs - hexdump(len=0): [NULL]
+1791827309.376182:   * auth_data - hexdump(len=102): 01 00 7e 00 13 00 64 81 87 d2 46 d6 fa f9 bf 5b d1 03 18 34 19 20 56 09 67 a1 c5 5f c1 6f 44 9b ee 5a bb a7 4c c3 5a 01 98 84 fd e2 06 7f b7 9b e3 ab e5 b0 8c f1 5a 98 9b 6a 3d e4 40 08 db 0e 8e f8 f1 c3 27 14 67 4c 72 4b f1 0c ac af 70 ec 52 b1 1f 8d e3 4c 66 b1 06 1f 17 6d 85 0a 1a 56 7b cf 3f 8c ff 87
+1791827309.376191:   * Auth Type 4
+1791827309.376244: nl80211: Authentication request sent successfully
+1791827309.376871: nl80211: Event message available
+1791827309.376890: nl80211: Drv Event 37 (NL80211_CMD_AUTHENTICATE) received for wlan1
+1791827309.376902: nl80211: MLME event 37 (NL80211_CMD_AUTHENTICATE) on wlan1(02:00:00:00:01:00) A1=02:00:00:00:01:00 A2=72:20:aa:1e:49:0b on link_id=-1
+1791827309.376906: nl80211: MLME event frame - hexdump(len=1030): b0 00 3a 01 02 00 00 00 01 00 72 20 aa 1e 49 0b 72 20 aa 1e 49 0b 80 3f 03 00 01 00 00 00 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 6b 17 d1 f2 e1 2c 42 47 f8 bc e6 e5 63 a4 40 f2 77 03 7d 81 2d eb 33 a0 f4 a1 39 45 d8 98 c2 96 4f e3 42 e2 fe 1a 7f 9b 8e e7 eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31 5e ce cb b6 40 68 37 bf 51 f5 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791827309.376977: nl80211: Authenticate event
+1791827309.376981: wlan1: Event AUTH (10) received
+1791827309.376988: wlan1: SME: Authentication response: peer=72:20:aa:1e:49:0b auth_type=3 auth_transaction=1 status_code=0
+1791827309.376992: SME: Authentication response IEs - hexdump(len=1000): 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 6b 17 d1 f2 e1 2c 42 47 f8 bc e6 e5 63 a4 40 f2 77 03 7d 81 2d eb 33 a0 f4 a1 39 45 d8 98 c2 96 4f e3 42 e2 fe 1a 7f 9b 8e e7 eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31 5e ce cb b6 40 68 37 bf 51 f5 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791827309.377064: wlan1: SME: SAE authentication transaction 1 status code 0
+1791827309.377068: wlan1: SME SAE commit
+1791827309.377072: SAE: Unexpected use of status code 0 in SAE commit when H2E was expected
+1791827309.377076: wlan1: Radio work 'sme-connect'@0x559ab801a010 done in 0.001808 seconds
+1791827309.377081: wlan1: radio_work_free('sme-connect'@0x559ab801a010): num_active_works --> 0
+1791827309.377086: wlan1: Added BSSID 72:20:aa:1e:49:0b into ignore list, ignoring for 10 seconds
+1791827309.377091: wlan1: Scan results matching the currently selected network
+1791827309.377096: wlan1: Selecting BSS from priority group 0
+1791827309.377103: wlan1: 0: 72:20:aa:1e:49:0b ssid='pq-sae-e1' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-30 freq=2412 
+1791827309.377108: wlan1:    skip - BSSID ignored (count=1 limit=0)
+1791827309.377112: wlan1: No suitable network found
+1791827309.377118: wlan1: Setting scan request: 5.000000 sec
+1791827309.377123: Continuous association failures - consider temporary network disabling
+1791827309.377127: wlan1: CTRL-EVENT-SSID-TEMP-DISABLED id=0 ssid="pq-sae-e1" auth_failures=1 duration=10 reason=CONN_FAILED
+1791827309.377132: wlan1: Consecutive connection failures: 4 --> request scan in 5000 ms
+1791827309.377136: wlan1: Ignore new scan request for 5.000000 sec since an earlier request is scheduled to trigger sooner
+1791827309.377141: wlan1: State: AUTHENTICATING -> DISCONNECTED
+1791827309.377145: nl80211: Set wlan1 operstate 0->0 (DORMANT)
+1791827309.377148: netlink: Operstate: ifindex=9 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791827309.377164: wlan1: Determining shared radio frequencies (max len 1)
+1791827309.377170: wlan1: Shared frequencies (len=0): completed iteration
+1791827309.377174: P2P: Add operating class 81
+1791827309.377177: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1791827309.377181: P2P: Add operating class 115
+1791827309.377184: P2P: Channels - hexdump(len=2): 24 2c
+1791827309.377187: P2P: Add operating class 124
+1791827309.377190: P2P: Channels - hexdump(len=1): 95
+1791827309.377193: P2P: Add operating class 125
+1791827309.377197: P2P: Channels - hexdump(len=1): 95
+1791827309.377208: P2P: Add operating class 130
+1791827309.377212: P2P: Channels - hexdump(len=3): 24 2c 95
+1791827309.377218: P2P: Update channel list
+1791827309.377224: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11 115:36,44 124:149 125:149 130:36,44,149
+1791827309.377229: P2P: cli_channels:
+1791827311.410913: nl80211: Event message available
+1791827311.410976: nl80211: Drv Event 37 (NL80211_CMD_AUTHENTICATE) received for wlan1
+1791827311.410991: nl80211: MLME event 37 (NL80211_CMD_AUTHENTICATE) on wlan1(02:00:00:00:01:00) A1=02:00:00:00:01:00 A2=72:20:aa:1e:49:0b on link_id=-1
+1791827311.411001: nl80211: MLME event frame - hexdump(len=1030): b0 00 3a 01 02 00 00 00 01 00 72 20 aa 1e 49 0b 72 20 aa 1e 49 0b 90 3f 03 00 01 00 00 00 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 6b 17 d1 f2 e1 2c 42 47 f8 bc e6 e5 63 a4 40 f2 77 03 7d 81 2d eb 33 a0 f4 a1 39 45 d8 98 c2 96 4f e3 42 e2 fe 1a 7f 9b 8e e7 eb 4a 7c 0f 9e 16 2b ce 33 57 6b 31 5e ce cb b6 40 68 37 bf 51 f5 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1791827311.411185: nl80211: Authenticate event
+1791827311.411192: wlan1: Event AUTH (10) received
+1791827311.411200: wlan1: SME: Ignore authentication event when not in authenticating state
+1791827312.115927: p2p-dev-wlan1: Removing interface p2p-dev-wlan1
+1791827312.115954: nl80211: Getting wowlan status
+1791827312.115989: nl80211: Getting wowlan status failed
+1791827312.115997: p2p-dev-wlan1: Request to deauthenticate - bssid=00:00:00:00:00:00 pending_bssid=00:00:00:00:00:00 reason=3 (DEAUTH_LEAVING) state=DISCONNECTED valid_links=0x0 ap_mld_addr=00:00:00:00:00:00
+1791827312.116004: TDLS: Tear down peers
+1791827312.116034: p2p-dev-wlan1: State: DISCONNECTED -> DISCONNECTED
+1791827312.116042: nl80211: Set p2p-dev-wlan1 operstate 0->0 (DORMANT)
+1791827312.116047: netlink: Operstate: ifindex=0 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791827312.116059: EAPOL: External notification - portEnabled=0
+1791827312.116066: EAPOL: External notification - portValid=0
+1791827312.116071: QM: Clear all active DSCP policies
+1791827312.116075: p2p-dev-wlan1: CTRL-EVENT-DSCP-POLICY clear_all
+1791827312.116128: PTKSA: Deinit. n_ptksa=0
+1791827312.116135: p2p-dev-wlan1: WPA: Clear old PMK and PTK
+1791827312.116144: p2p-dev-wlan1: Cancelling scan request
+1791827312.116149: p2p-dev-wlan1: Cancelling authentication timeout
+1791827312.116159: Off-channel: Clear pending Action frame TX (pending_action_tx=(nil)
+1791827312.116194: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=0 off_channel_freq=0 roc_waiting_drv_freq=0
+1791827312.116202: QM: Clear all active DSCP policies
+1791827312.116205: p2p-dev-wlan1: CTRL-EVENT-DSCP-POLICY clear_all
+1791827312.116212: p2p-dev-wlan1: P2P: Disable P2P since removing the management interface is being removed
+1791827312.116218: P2P: All ASP advertisements flushed
+1791827312.116224: P2P: Disabling Extended Listen Timing
+1791827312.116231: P2P: Stopping find
+1791827312.116237: P2P: Clear timeout (state=IDLE)
+1791827312.116242: P2P: State IDLE -> IDLE
+1791827312.116248: P2P: p2p_stop_listen_for_freq(freq=0) pending_listen_freq=0 in_listen=0 drv_in_listen=0
+1791827312.116255: P2P: All ASP advertisements flushed
+1791827312.116269: Remove interface p2p-dev-wlan1 from radio phy2
+1791827312.116273: nl80211: deinit ifname=p2p-dev-wlan1 disabled_11b_rates=0
+1791827312.116277: netlink: Operstate: ifindex=0 linkmode=0 (kernel-control), operstate=6 (IF_OPER_UP)
+1791827312.124547: nl80211: Stop P2P Device p2p-dev-wlan1 (0x200000031): Success
+1791827312.124560: nl80211: Unsubscribe mgmt frames handle 0x8888dd123f774829 (deinit)
+1791827312.138508: nl80211: Delete P2P/NAN Device p2p-dev-wlan1 (0x200000031): Success
+1791827312.138579: p2p-dev-wlan1: CTRL-EVENT-TERMINATING 
+1791827312.138640: Control interface directory not empty - leaving it behind
+1791827312.138664: wlan1: Removing interface wlan1
+1791827312.138678: nl80211: Getting wowlan status
+1791827312.138723: nl80211: Getting wowlan status failed
+1791827312.138744: wlan1: Request to deauthenticate - bssid=00:00:00:00:00:00 pending_bssid=72:20:aa:1e:49:0b reason=3 (DEAUTH_LEAVING) state=DISCONNECTED valid_links=0x0 ap_mld_addr=00:00:00:00:00:00
+1791827312.138757: TDLS: Tear down peers
+1791827312.138801: nl80211: Data frame filter flags=0x0
+1791827312.138893: wlan1: State: DISCONNECTED -> DISCONNECTED
+1791827312.138907: nl80211: Set wlan1 operstate 0->0 (DORMANT)
+1791827312.138914: netlink: Operstate: ifindex=9 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1791827312.138942: EAPOL: External notification - portEnabled=0
+1791827312.138950: EAPOL: External notification - portValid=0
+1791827312.138958: EAPOL: External notification - EAP success=0
+1791827312.138965: QM: Clear all active DSCP policies
+1791827312.138986: wlan1: CTRL-EVENT-DSCP-POLICY clear_all
+1791827312.164433: PTKSA: Deinit. n_ptksa=0
+1791827312.164454: wlan1: WPA: Clear old PMK and PTK
+1791827312.164465: wlan1: Removed BSSID 72:20:aa:1e:49:0b from ignore list (clear)
+1791827312.164474: wlan1: BSS: Remove id 0 BSSID 72:20:aa:1e:49:0b SSID 'pq-sae-e1' due to wpa_bss_flush
+1791827312.164483: wlan1: Cancelling scan request
+1791827312.164489: wlan1: Cancelling authentication timeout
+1791827312.164501: Off-channel: Clear pending Action frame TX (pending_action_tx=(nil)
+1791827312.164551: nl80211: Data frame filter flags=0x0
+1791827312.164609: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=0 off_channel_freq=0 roc_waiting_drv_freq=0
+1791827312.164619: QM: Clear all active DSCP policies
+1791827312.164623: wlan1: CTRL-EVENT-DSCP-POLICY clear_all
+1791827312.164629: Remove interface wlan1 from radio phy2
+1791827312.164633: Remove radio phy2
+1791827312.164636: nl80211: deinit ifname=wlan1 disabled_11b_rates=0
+1791827312.164640: netlink: Operstate: ifindex=9 linkmode=0 (kernel-control), operstate=6 (IF_OPER_UP)
+1791827312.164684: nl80211: Set mode ifindex 9 iftype 2 (STATION)
+1791827312.164703: nl80211: Unsubscribe mgmt frames handle 0x8888dd123f7f43b9 (mode change)
+1791827312.164756: wlan1: CTRL-EVENT-TERMINATING 
